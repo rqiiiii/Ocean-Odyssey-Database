@@ -4,7 +4,7 @@ applied2_student.sql
 
 student id:33521204
 student name: Gan Ruiqi
-last modified date: 10/3/2025
+last modified date: 10 March 2025
 
 */
 
