@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="2FBD9EBE-FE05-58C7-875A-886CC3882454" mainViewID="19FE2C89-C240-7FA9-65E9-DEFEA8238EE2">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:35:42 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
