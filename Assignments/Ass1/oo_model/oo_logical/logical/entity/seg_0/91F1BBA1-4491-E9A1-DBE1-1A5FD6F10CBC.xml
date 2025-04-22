@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="91F1BBA1-4491-E9A1-DBE1-1A5FD6F10CBC" name="CRUISE_PORT">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:02 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="port_id" id="6109DDF4-39EC-16B7-ABF0-912C4DDC5EE5">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:16 UTC</createdTime>
+<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_id" id="8F9E51DA-6510-D0B6-5FF3-DA718118954D">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[cruise number]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date_time" id="6F036D0B-5F2C-F075-8892-37E6A20E9109">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[date and time of the departure or arrival]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="departure_arrival" id="F9715E19-6411-FF24-DADD-02CEDA831652">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[departure or arrival]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8CC3F1B6-383D-2A56-E908-B4F2A4DA9846" name="CRUISE_PORT PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:24 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6109DDF4-39EC-16B7-ABF0-912C4DDC5EE5</attributeRef>
+<attributeRef>8F9E51DA-6510-D0B6-5FF3-DA718118954D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

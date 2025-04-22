@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="63F6C788-E0DA-94D6-0843-8C89E429A864" name="ADDRESS">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:21:54 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="address_id" id="720F91F8-AFE2-DDB2-07CA-9616BE235E35">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:22:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[surrogate key for address]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="address_street" id="2579BCCA-F81B-8F7F-4A43-08990DB637A1">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:23:08 UTC</createdTime>
+<commentInRDBMS><![CDATA[the street where the passenger is from]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="address_town" id="662F97C5-EC45-3BA9-E606-D50C58C8705F">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:23:29 UTC</createdTime>
+<commentInRDBMS><![CDATA[the town where the passenger is from]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="address_postcode" id="C65492B8-6DD0-6CD6-AD67-19F088A4A4A3">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:23:48 UTC</createdTime>
+<commentInRDBMS><![CDATA[the postcode of the passenger]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="address_country" id="8916C92D-B2E2-AD12-824E-F5F79DF36F02">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:24:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[the country where the passenger is from]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B05766F1-AD05-2111-9B0A-79ED965592B6" name="ADDRESS PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:23:04 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>720F91F8-AFE2-DDB2-07CA-9616BE235E35</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
