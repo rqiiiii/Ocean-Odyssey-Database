@@ -15,34 +15,6 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="port_id" id="6109DDF4-39EC-16B7-ABF0-912C4DDC5EE5">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-22 08:33:16 UTC</createdTime>
-<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>5,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="cruise_id" id="8F9E51DA-6510-D0B6-5FF3-DA718118954D">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-22 08:33:26 UTC</createdTime>
-<commentInRDBMS><![CDATA[cruise number]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="date_time" id="6F036D0B-5F2C-F075-8892-37E6A20E9109">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:33:35 UTC</createdTime>
@@ -70,6 +42,38 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="port_id" id="D878A2DE-05F5-4820-B42B-5A1C3AA46DE1">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 07:29:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
+<generatorID>EFE90EA3-3F66-267A-2E29-47B14DCA5946</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<referedAttribute>132AC755-042E-0E9C-BEED-13FA08A009BA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_id" id="AB5F6D51-E4F9-8D63-D621-1E9F0920088B">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 08:15:29 UTC</createdTime>
+<commentInRDBMS><![CDATA[cruise number]]></commentInRDBMS>
+<generatorID>4015BA1A-F230-507C-CE2E-9B749DB58799</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<referedAttribute>58E004FD-D31F-19A0-0338-7B3445E0C22C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="8CC3F1B6-383D-2A56-E908-B4F2A4DA9846" name="CRUISE_PORT PK">
@@ -81,8 +85,8 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
-<attributeRef>6109DDF4-39EC-16B7-ABF0-912C4DDC5EE5</attributeRef>
-<attributeRef>8F9E51DA-6510-D0B6-5FF3-DA718118954D</attributeRef>
+<attributeRef>D878A2DE-05F5-4820-B42B-5A1C3AA46DE1</attributeRef>
+<attributeRef>AB5F6D51-E4F9-8D63-D621-1E9F0920088B</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="operator_ship_fk" directorySegmentName="seg_0" id="C6C55106-D4F6-7970-EC3E-59774EB1F007">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 13:37:10 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<sourcePk>ABACC4DC-26EC-20F7-FABC-F16686A9E4D5</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>operates</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>4F51C8B6-F8B7-313D-66FA-A5DE711C6F82</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E7401286-92A0-1A4F-07FF-62A4291BAA92</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -85,6 +85,38 @@
 <dataTypeSize>3</dataTypeSize>
 <ownDataTypeParameters>3,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="port_id1" id="85D2A738-8B47-7860-9181-43268AB3815E">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 08:16:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
+<generatorID>EFE90EA3-3F66-267A-2E29-47B14DCA5946</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<referedAttribute>D878A2DE-05F5-4820-B42B-5A1C3AA46DE1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_id" id="DE644498-B42D-57F9-9B09-EAC70AA2C729">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 08:16:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[cruise number]]></commentInRDBMS>
+<generatorID>EFE90EA3-3F66-267A-2E29-47B14DCA5946</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<referedAttribute>AB5F6D51-E4F9-8D63-D621-1E9F0920088B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="83D68D3F-E8A1-88EA-A9D8-3987A1B234D4" name="PORT PK">

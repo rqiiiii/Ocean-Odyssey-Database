@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="cabin_ship_fk" directorySegmentName="seg_0" id="EFD1BEBA-63DD-4CF8-781D-B3B0924037A1">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 13:25:34 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<sourcePk>204F69E2-038E-869D-DA1C-DACEBEC81D3D</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>contains </nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E7401286-92A0-1A4F-07FF-62A4291BAA92</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>FF7D98ED-9FE6-F084-C1B9-34EFB1795155</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
