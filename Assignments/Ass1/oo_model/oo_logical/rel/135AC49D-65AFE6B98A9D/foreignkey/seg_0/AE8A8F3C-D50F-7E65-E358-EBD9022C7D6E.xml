@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AE8A8F3C-D50F-7E65-E358-EBD9022C7D6E" containerWithKeyObject="7EF50BFD-14DB-BC6B-B4E5-0D54A112962B" localFKIndex="BE603E6E-AC0A-B24A-F1C3-2536709409BD" name="port_itinerary_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>E38EBAC4-7C47-E561-0764-0F819FFB88A0</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>PORT</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>610CC1AE-EE72-10CD-0AFC-D8BFEB0EF1F8</referredTableID>
+<keyObject>838022B2-334C-4F78-6048-F022A8F0422F</keyObject>
+<referredKeyID>838022B2-334C-4F78-6048-F022A8F0422F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>port_code</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

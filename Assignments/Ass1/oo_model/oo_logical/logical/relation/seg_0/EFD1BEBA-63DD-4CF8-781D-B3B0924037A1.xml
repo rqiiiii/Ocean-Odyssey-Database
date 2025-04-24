@@ -10,7 +10,7 @@
 <identifying>true</identifying>
 <nameOnSource>contains </nameOnSource>
 <nameOnTarget> </nameOnTarget>
-<optionalSource>true</optionalSource>
+<optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>E7401286-92A0-1A4F-07FF-62A4291BAA92</sourceEntity>

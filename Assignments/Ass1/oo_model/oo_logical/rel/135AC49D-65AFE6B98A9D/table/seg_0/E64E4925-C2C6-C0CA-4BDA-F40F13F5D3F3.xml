@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9DA151E8-F854-47A8-F64E-2B7F94FEAF9B" name="ADDRESS">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E64E4925-C2C6-C0CA-4BDA-F40F13F5D3F3" name="ADDRESS">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <generatorID>63F6C788-E0DA-94D6-0843-8C89E429A864</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="address_id" id="EA3B977A-6678-DE9B-DCAC-D51821AF13B8">
+<Column name="address_id" id="A45AB0DE-913B-DB35-BD8D-AB6B13137CDD">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[address identifier (surrogate key)]]></commentInRDBMS>
 <generatorID>944B1745-610A-2860-C376-95A6F551C0FC</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -21,9 +21,9 @@
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="address_street" id="06A3AA13-6FB0-FE7A-F7D2-74F6A06CF503">
+<Column name="address_street" id="A470F0D4-493C-75F0-3D2A-C3228787EBCE">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[the street where the passenger is from]]></commentInRDBMS>
 <generatorID>2579BCCA-F81B-8F7F-4A43-08990DB637A1</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -34,9 +34,9 @@
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="address_town" id="7304EDB1-7180-D954-E3B0-AAA6197213ED">
+<Column name="address_town" id="17D57463-DADC-067B-6FA0-326AE574E7C2">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[the town where the passenger is from]]></commentInRDBMS>
 <generatorID>662F97C5-EC45-3BA9-E606-D50C58C8705F</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -47,22 +47,22 @@
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="address_postcode" id="21B1D970-0D8A-9AEB-8B3C-0DBB75348200">
+<Column name="address_postcode" id="AB1E1823-5472-AD4B-2F2A-728EA6804564">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[the postcode of the passenger]]></commentInRDBMS>
 <generatorID>C65492B8-6DD0-6CD6-AD67-19F088A4A4A3</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>10</dataTypePrecision>
-<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="address_country" id="AB39007A-7760-9BBD-F4E6-057147BF400A">
+<Column name="address_country" id="14787C3D-8085-9CAB-BFD6-99D9344436EF">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[the country where the passenger is from]]></commentInRDBMS>
 <generatorID>8916C92D-B2E2-AD12-824E-F5F79DF36F02</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -73,54 +73,32 @@
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="ADDRESS_ID1" id="1A9FFFD1-5F51-2E2C-EBD1-305A2CF0BDD3">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
-<ownerDesignName>oo_logical</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<autoIncrementColumn>true</autoIncrementColumn>
-<identityColumn>true</identityColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-<isSurrogateColumn>true</isSurrogateColumn>
-</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="DA3937E3-153A-CA72-0E72-E198D34E051E" name="ADDRESS_PK">
+<ind_PK_UK id="DC69272B-541C-05BF-ADD3-515AD26A9595" name="ADDRESS_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>B05766F1-AD05-2111-9B0A-79ED965592B6</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
-<indexColumnUsage>
-<colUsage columnID="1A9FFFD1-5F51-2E2C-EBD1-305A2CF0BDD3"/>
-</indexColumnUsage>
-</ind_PK_UK>
-<ind_PK_UK id="EF6E3B16-2886-7D2D-71D0-27B35093E052" name="ADDRESS_address_id_UN">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
-<generatorID>B05766F1-AD05-2111-9B0A-79ED965592B6</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<indexState>Unique Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="EA3B977A-6678-DE9B-DCAC-D51821AF13B8"/>
+<colUsage columnID="A45AB0DE-913B-DB35-BD8D-AB6B13137CDD"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="8EE01850-9885-8658-181E-8BAF714329A3" name="ADDRESS_UQ">
+<ind_PK_UK id="E5AA158B-A000-E8EF-9BF5-62541D7E384D" name="ADDRESS_UQ">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <generatorID>F26105D6-2F25-791B-24E1-F65EF2A92495</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <indexState>Unique Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="06A3AA13-6FB0-FE7A-F7D2-74F6A06CF503"/>
-<colUsage columnID="7304EDB1-7180-D954-E3B0-AAA6197213ED"/>
-<colUsage columnID="21B1D970-0D8A-9AEB-8B3C-0DBB75348200"/>
-<colUsage columnID="AB39007A-7760-9BBD-F4E6-057147BF400A"/>
+<colUsage columnID="A470F0D4-493C-75F0-3D2A-C3228787EBCE"/>
+<colUsage columnID="17D57463-DADC-067B-6FA0-326AE574E7C2"/>
+<colUsage columnID="AB1E1823-5472-AD4B-2F2A-728EA6804564"/>
+<colUsage columnID="14787C3D-8085-9CAB-BFD6-99D9344436EF"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

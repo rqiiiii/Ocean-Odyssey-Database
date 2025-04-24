@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="91F1BBA1-4491-E9A1-DBE1-1A5FD6F10CBC" name="CRUISE_PORT">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="91F1BBA1-4491-E9A1-DBE1-1A5FD6F10CBC" name="ITINERARY">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:33:02 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -15,33 +15,6 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="date_time" id="6F036D0B-5F2C-F075-8892-37E6A20E9109">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-22 08:33:35 UTC</createdTime>
-<commentInRDBMS><![CDATA[date and time of the departure or arrival]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT007</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="departure_arrival" id="F9715E19-6411-FF24-DADD-02CEDA831652">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-22 08:33:55 UTC</createdTime>
-<commentInRDBMS><![CDATA[departure or arrival]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="cruise_id" id="AB5F6D51-E4F9-8D63-D621-1E9F0920088B">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-23 08:15:29 UTC</createdTime>
@@ -56,13 +29,45 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
-<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="port_id" id="07FFC7ED-79F5-91C7-0805-51E091D99BE1">
+<Attribute name="itinerary_date_time" id="6F036D0B-5F2C-F075-8892-37E6A20E9109">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 12:45:44 UTC</createdTime>
+<createdTime>2025-04-22 08:33:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[date and time of the departure or arrival]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="itinerary_departure_arrival" id="F9715E19-6411-FF24-DADD-02CEDA831652">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 08:33:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[Itineray for departure(D) or arrival(A)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<constraintName>chk_itinerarydepartarrival</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="A" description="Arrival"/>
+<valueDef value="D" description="Departure"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_code" id="DEEDF43D-9E30-8A68-B35C-4E6B273ECF0D">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 12:46:33 UTC</createdTime>
 <commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
-<generatorID>35273110-C567-F0AD-4970-77F620245EE3</generatorID>
+<generatorID>E38EBAC4-7C47-E561-0764-0F819FFB88A0</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
@@ -72,22 +77,6 @@
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="country_code" id="9A71A48D-52B8-CC1D-B462-C9AD4CA05628">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:02:04 UTC</createdTime>
-<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
-<generatorID>60E62347-24D8-F30B-DE27-476BFE8E1A77</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<referedAttribute>5E788C5F-8298-4B78-ED12-16C5403A1F20</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>3</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
@@ -102,7 +91,7 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>AB5F6D51-E4F9-8D63-D621-1E9F0920088B</attributeRef>
-<attributeRef>07FFC7ED-79F5-91C7-0805-51E091D99BE1</attributeRef>
+<attributeRef>6F036D0B-5F2C-F075-8892-37E6A20E9109</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

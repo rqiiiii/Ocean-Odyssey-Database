@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="610CC1AE-EE72-10CD-0AFC-D8BFEB0EF1F8" name="PORT">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>A6DE0AF5-FEB5-C96C-3804-D3A5F42AF057</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="port_code" id="81765AB2-D395-0FF0-092E-9E9522604D7C">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
+<generatorID>132AC755-042E-0E9C-BEED-13FA08A009BA</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_name" id="5AC656CD-993D-CE67-E903-B7EA7FB128FE">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[port name]]></commentInRDBMS>
+<generatorID>F414E186-ED0D-F230-B4A9-0E57200F3995</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_latitude" id="A8E36916-AF94-CD0E-ECC3-B190B58AF4E1">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[latitude of the port]]></commentInRDBMS>
+<generatorID>F6A365BD-38A5-96ED-EDCF-8AC47A940254</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,2,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_longitude" id="5B66EFBF-8768-66ED-0CA4-C615B2EE6FC8">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[longtitude of the port]]></commentInRDBMS>
+<generatorID>2C43FD07-6E07-6CD2-6EA3-5E3CECD83C55</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,3,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="country_code" id="004421E3-0D10-1339-40F0-6FB1165080FD">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>D968F62A-6CCB-7444-D256-2F8FA398564C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5417073C-5956-C93E-595D-CD56B5183922" referredColumn="0FCB590B-AE85-B063-D979-FDA68778AA5C"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="838022B2-334C-4F78-6048-F022A8F0422F" name="PORT_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>83D68D3F-E8A1-88EA-A9D8-3987A1B234D4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="81765AB2-D395-0FF0-092E-9E9522604D7C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E4A9C8A1-7A20-6CD5-B352-9546DF896533" name="country_port_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>B871AE18-DBAB-5C8E-06D2-9E0976C0F40F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="004421E3-0D10-1339-40F0-6FB1165080FD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

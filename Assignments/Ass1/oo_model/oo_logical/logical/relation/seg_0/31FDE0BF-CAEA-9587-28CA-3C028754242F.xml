@@ -8,7 +8,7 @@
 </engineerTo>
 <targetPk>F954FB95-0664-6F1B-F0FD-CE06C4BFAE96</targetPk>
 <identifying>false</identifying>
-<nameOnSource>guardian of</nameOnSource>
+<nameOnSource>guardian_of</nameOnSource>
 <nameOnTarget> </nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>true</optionalTarget>

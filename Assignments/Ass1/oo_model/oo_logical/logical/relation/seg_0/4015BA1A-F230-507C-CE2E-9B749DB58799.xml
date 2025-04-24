@@ -7,7 +7,7 @@
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
 <sourcePk>66B5809A-7C35-C179-022F-40B1E5243AF1</sourcePk>
-<identifying>false</identifying>
+<identifying>true</identifying>
 <nameOnSource>has</nameOnSource>
 <nameOnTarget> </nameOnTarget>
 <optionalSource>true</optionalSource>

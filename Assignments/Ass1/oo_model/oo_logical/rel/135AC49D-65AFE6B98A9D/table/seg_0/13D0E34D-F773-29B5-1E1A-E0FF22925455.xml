@@ -1,29 +1,28 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="51C1AA5D-9F91-6C29-4FEA-0B88447D00E7" name="OPERATOR">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="13D0E34D-F773-29B5-1E1A-E0FF22925455" name="OPERATOR">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <generatorID>4F51C8B6-F8B7-313D-66FA-A5DE711C6F82</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="operator_id" id="757A3203-D768-45C5-0281-281B341DB599">
+<Column name="operator_id" id="77887C46-29A1-A130-C6DD-1B5B4BF5F017">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[operator number]]></commentInRDBMS>
 <generatorID>645650FE-D495-5691-736D-E88478D0284C</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="operator_name" id="5311F5BE-348D-5DE2-CF42-B03DE42E180C">
+<Column name="operator_name" id="A42F811A-0110-7EC8-4229-053F19702BD4">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[company or operator name]]></commentInRDBMS>
 <generatorID>8BCDD5A9-6106-1A91-6FEB-69F718D3A9B2</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -34,9 +33,9 @@
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="operator_ceo" id="DA0496EC-1C25-9736-0F56-A809CFDF6692">
+<Column name="operator_ceo" id="E628E844-FDE0-2B40-2A12-69029646F53B">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <commentInRDBMS><![CDATA[cheif executive officer name]]></commentInRDBMS>
 <generatorID>5341A2DD-3DAC-76E4-6ECF-0709BECB12B5</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -49,16 +48,16 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="11F5B76A-F124-B7DB-A685-9C5EA69DFDFA" name="OPERATOR_PK">
+<ind_PK_UK id="8CE15737-838E-0534-1BA1-CFC249CB2435" name="OPERATOR_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
 <generatorID>ABACC4DC-26EC-20F7-FABC-F16686A9E4D5</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="757A3203-D768-45C5-0281-281B341DB599"/>
+<colUsage columnID="77887C46-29A1-A130-C6DD-1B5B4BF5F017"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

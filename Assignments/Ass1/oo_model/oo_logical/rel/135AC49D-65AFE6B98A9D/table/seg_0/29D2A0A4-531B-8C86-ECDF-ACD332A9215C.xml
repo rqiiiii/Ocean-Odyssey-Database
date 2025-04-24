@@ -1,31 +1,29 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9F36EB1F-AB46-9B27-E3E9-C24456D7FA2D" name="COUNTRY">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="29D2A0A4-531B-8C86-ECDF-ACD332A9215C" name="PASSENGER_GENDER">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
-<generatorID>EFD03616-6762-DEF8-7323-9E28989D9370</generatorID>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>0FD86C28-7C16-8B04-B09C-43CCC1C7DAD9</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="country_code" id="6CF44586-24C7-DD3A-8AB6-755DB4D33997">
+<Column name="gender_id" id="FA625913-4146-6AFA-2876-853491B417C4">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
-<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
-<generatorID>5E788C5F-8298-4B78-ED12-16C5403A1F20</generatorID>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>3209BF83-EB63-A333-CEF5-DF53B42D3AC8</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>3</dataTypeSize>
-<ownDataTypeParameters>3,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="country_name" id="F2870996-6439-6126-CDEE-C58B56D8BD3C">
+<Column name="gender_type" id="28DF6822-91C6-5BFE-EC98-C45F47E7ADD0">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
-<commentInRDBMS><![CDATA[country name]]></commentInRDBMS>
-<generatorID>DCCEFDC9-754E-2113-2B05-30FB8A3D1CD0</generatorID>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>791E580F-8307-E04F-D2DD-9BE4FFEFD093</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -37,16 +35,16 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="BDC1E117-B334-7E2D-DDB9-2E38DCCEF495" name="COUNTRY_PK">
+<ind_PK_UK id="BFA13C00-FB6B-C8C8-CC1C-FDC5E7315983" name="PASSENGER_GENDER_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 13:33:46 UTC</createdTime>
-<generatorID>F1A8A9A5-D213-776D-DE6F-1D0239543883</generatorID>
+<createdTime>2025-04-24 14:07:15 UTC</createdTime>
+<generatorID>571CAFC2-CD81-17BB-17EF-8F709759C7A0</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="6CF44586-24C7-DD3A-8AB6-755DB4D33997"/>
+<colUsage columnID="FA625913-4146-6AFA-2876-853491B417C4"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
