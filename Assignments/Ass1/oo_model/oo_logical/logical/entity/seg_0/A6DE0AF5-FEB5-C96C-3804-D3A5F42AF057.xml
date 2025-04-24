@@ -85,27 +85,11 @@
 <dataTypeSize>3</dataTypeSize>
 <ownDataTypeParameters>3,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="port_id1" id="85D2A738-8B47-7860-9181-43268AB3815E">
+<Attribute name="cruise_id" id="0F9318BB-C50B-0336-40E8-C3B85C3FAD9D">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-23 08:16:31 UTC</createdTime>
-<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
-<generatorID>EFE90EA3-3F66-267A-2E29-47B14DCA5946</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<referedAttribute>D878A2DE-05F5-4820-B42B-5A1C3AA46DE1</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="cruise_id" id="DE644498-B42D-57F9-9B09-EAC70AA2C729">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-23 08:16:33 UTC</createdTime>
+<createdTime>2025-04-23 12:46:23 UTC</createdTime>
 <commentInRDBMS><![CDATA[cruise number]]></commentInRDBMS>
-<generatorID>EFE90EA3-3F66-267A-2E29-47B14DCA5946</generatorID>
+<generatorID>35273110-C567-F0AD-4970-77F620245EE3</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
@@ -115,6 +99,22 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_id1" id="E83A95B4-A3C7-505B-9ED9-959E1E33C64F">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 12:57:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[port number]]></commentInRDBMS>
+<generatorID>35273110-C567-F0AD-4970-77F620245EE3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<referedAttribute>07FFC7ED-79F5-91C7-0805-51E091D99BE1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

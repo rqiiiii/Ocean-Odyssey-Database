@@ -1,0 +1,158 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="58E7B9F9-E125-6F1E-A06C-8DB33DA5B4EA" name="PASSENGER">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>BD6D9A4C-8EFB-CEFA-33D9-A5695B02FB24</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="passenger_id" id="0F2408C5-5574-B755-57BF-326E0FAFC36E">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger number]]></commentInRDBMS>
+<generatorID>13E1BF0E-B8F5-A8FD-F80C-188E8901F8DB</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="passenger_fname" id="5F3F2B9F-6357-A6FF-00DD-818CBADE4D8B">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger first name]]></commentInRDBMS>
+<generatorID>BADBDAFE-D5F8-E298-1686-B8149D5EEB3C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="passenger_lname" id="59D921F9-4678-D4E7-9887-D4AE602F500A">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger last name]]></commentInRDBMS>
+<generatorID>0FDB3F2E-B42F-ADAB-FF50-B796BA3B418A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="passenger_dob" id="2BB4F911-2392-A0CE-A06D-6373AAEA7ADD">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger date of birth]]></commentInRDBMS>
+<generatorID>9F5EC0E6-353B-5E15-F3EC-F3DB8C043D52</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="passenger_gender" id="4CC14CC1-F149-6DAD-A5E7-588D9AEECDB5">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger gender]]></commentInRDBMS>
+<generatorID>F55C4137-A7B8-8739-B9B4-49DF7C6F4804</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="passenger_phonenum" id="A5DE9265-2500-28AF-A80B-0EEC49F6D16D">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger phone number]]></commentInRDBMS>
+<generatorID>E11D2871-AC0A-AAE3-34CF-50EF677E1EA5</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="passenger_id1" id="48F2B6A5-213E-AF53-547C-20D31F7933C9">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger number]]></commentInRDBMS>
+<generatorID>C27EC0CD-E5A1-FF50-0264-6066130F5B8F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5D55D8C7-9FA7-E8DB-AF88-9549210FBC11" referredColumn="0F2408C5-5574-B755-57BF-326E0FAFC36E"/>
+</associations>
+</Column>
+<Column name="ADDRESS_ID1" id="56ABF6A9-70EE-1ACF-02F4-A4919ECBA392">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AA91306D-CBBB-B847-6421-6D7D2795DE16" referredColumn="1A9FFFD1-5F51-2E2C-EBD1-305A2CF0BDD3"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="67AB1784-CFBA-1AF1-A180-1EA34614FBF1" name="PASSENGER_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>F954FB95-0664-6F1B-F0FD-CE06C4BFAE96</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0F2408C5-5574-B755-57BF-326E0FAFC36E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E2D97E38-9A8C-1C5A-8E56-E8E0AD9DD27E" name="address_passenger_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>818A4171-EFB3-58A7-4929-6C17F23A924D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="56ABF6A9-70EE-1ACF-02F4-A4919ECBA392"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7AD6F355-86B9-FEBB-D629-31CB20E976A7" name="guardian">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>31FDE0BF-CAEA-9587-28CA-3C028754242F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="48F2B6A5-213E-AF53-547C-20D31F7933C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FAF3E1D2-2824-2E64-231C-83CC7BEA404D" name="CABIN">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>FF7D98ED-9FE6-F084-C1B9-34EFB1795155</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cabin_id" id="28711AFF-F558-D479-3680-20A36C02F988">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin number]]></commentInRDBMS>
+<generatorID>C646A453-7FA9-13E2-BC2D-9976A75F3A6D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cabin_class" id="6981857C-8EFA-898F-D305-3B819C0C9F44">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin class include interior, ocean view, balcony and suite]]></commentInRDBMS>
+<generatorID>02C0731D-77D7-2AB7-C4B3-7517D62BAE6A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cabin_capacity" id="A988982C-72FC-4B0C-1C53-65EBE0626C6B">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin sleeping capacity]]></commentInRDBMS>
+<generatorID>A69AFF27-19FE-B90B-88FA-26560592A8A2</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_id" id="C43D4F3A-EB90-58BF-C5BB-CB286C6B9AB0">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[ship number]]></commentInRDBMS>
+<generatorID>E2DF0227-6FA9-E3B8-780E-38F07D8465BF</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EEB23376-7D3D-3579-B2F4-4234C2DF676A" referredColumn="2B8DA22C-5C0E-D009-5152-874D949661F5"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BBA65BB5-02F8-BD98-0CB1-BD746AA10CD6" name="CABIN_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>D1391D7B-0AC7-1B6B-5B48-6AE0A655F17A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="28711AFF-F558-D479-3680-20A36C02F988"/>
+<colUsage columnID="C43D4F3A-EB90-58BF-C5BB-CB286C6B9AB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A65510E9-4759-B7E3-2767-E9CA5AF56BB6" name="cabin_ship_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:33:46 UTC</createdTime>
+<generatorID>EFD1BEBA-63DD-4CF8-781D-B3B0924037A1</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C43D4F3A-EB90-58BF-C5BB-CB286C6B9AB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

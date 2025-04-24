@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="guardian" directorySegmentName="seg_0" id="31FDE0BF-CAEA-9587-28CA-3C028754242F">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 13:09:17 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<targetPk>F954FB95-0664-6F1B-F0FD-CE06C4BFAE96</targetPk>
+<identifying>false</identifying>
+<nameOnSource>guardian of</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>BD6D9A4C-8EFB-CEFA-33D9-A5695B02FB24</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>BD6D9A4C-8EFB-CEFA-33D9-A5695B02FB24</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -15,6 +15,20 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="address_id" id="944B1745-610A-2860-C376-95A6F551C0FC">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-22 13:41:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[address identifier (surrogate key)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="address_street" id="2579BCCA-F81B-8F7F-4A43-08990DB637A1">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:23:08 UTC</createdTime>
@@ -71,20 +85,6 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="address_id" id="944B1745-610A-2860-C376-95A6F551C0FC">
-<createdBy>HP</createdBy>
-<createdTime>2025-04-22 13:41:26 UTC</createdTime>
-<commentInRDBMS><![CDATA[address number]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
-</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="B05766F1-AD05-2111-9B0A-79ED965592B6" name="ADDRESS PK">
@@ -95,8 +95,24 @@
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
 <pk>true</pk>
+<newElementsIDs>944B1745-610A-2860-C376-95A6F551C0FC</newElementsIDs>
 <usedAttributes>
 <attributeRef>944B1745-610A-2860-C376-95A6F551C0FC</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="F26105D6-2F25-791B-24E1-F65EF2A92495" name="ADDRESS_UQ">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-23 09:30:02 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+</engineerTo>
+<newElementsIDs>2579BCCA-F81B-8F7F-4A43-08990DB637A1,662F97C5-EC45-3BA9-E606-D50C58C8705F,C65492B8-6DD0-6CD6-AD67-19F088A4A4A3,8916C92D-B2E2-AD12-824E-F5F79DF36F02</newElementsIDs>
+<usedAttributes>
+<attributeRef>2579BCCA-F81B-8F7F-4A43-08990DB637A1</attributeRef>
+<attributeRef>662F97C5-EC45-3BA9-E606-D50C58C8705F</attributeRef>
+<attributeRef>C65492B8-6DD0-6CD6-AD67-19F088A4A4A3</attributeRef>
+<attributeRef>8916C92D-B2E2-AD12-824E-F5F79DF36F02</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>
