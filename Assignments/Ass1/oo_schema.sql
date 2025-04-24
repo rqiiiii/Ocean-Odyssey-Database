@@ -3,7 +3,11 @@
 --   site:      Oracle Database 12c
 --   type:      Oracle Database 12c
 
+set echo on
+spool applied7_schema_output.txt
 
+--Student ID: 33521204
+--Student Name: Gan Ruiqi
 
 DROP TABLE ADDRESS CASCADE CONSTRAINTS 
 ;
@@ -513,4 +517,7 @@ ALTER TABLE CRUISE
 -- ORDS ENABLE OBJECT                       0
 -- 
 -- ERRORS                                   0
--- WARNINGS                                 0
+-- WARNINGS     
+                            0
+spool off
+set echo off
