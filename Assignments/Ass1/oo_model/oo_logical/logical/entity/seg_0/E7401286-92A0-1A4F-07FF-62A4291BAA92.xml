@@ -26,7 +26,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_name" id="F1049E76-1573-D657-DA79-FAD183AC5099">
 <createdBy>HP</createdBy>
@@ -110,6 +111,7 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
@@ -118,8 +120,9 @@
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:15:54 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

@@ -61,7 +61,7 @@
 <Attribute name="port_longitude" id="2C43FD07-6E07-6CD2-6EA3-5E3CECD83C55">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:30:12 UTC</createdTime>
-<commentInRDBMS><![CDATA[longtitude of the port]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[longitude of the port]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
@@ -95,8 +95,9 @@
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:29:46 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

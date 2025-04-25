@@ -61,8 +61,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>2</dataTypePrecision>
-<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_id" id="E2DF0227-6FA9-E3B8-780E-38F07D8465BF">
 <createdBy>HP</createdBy>
@@ -77,8 +77,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -86,8 +86,9 @@
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 07:48:52 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

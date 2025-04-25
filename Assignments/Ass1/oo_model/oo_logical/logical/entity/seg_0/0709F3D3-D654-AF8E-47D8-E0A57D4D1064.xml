@@ -73,6 +73,7 @@
 <Attribute name="cruise_cost" id="E849278E-A0BB-7F01-81DA-9C2558F6C050">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-24 13:42:18 UTC</createdTime>
+<commentInRDBMS><![CDATA[cruise cost per person]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
@@ -80,7 +81,9 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_id" id="170B68C6-5614-A226-7C8B-39C473C72605">
 <createdBy>HP</createdBy>
@@ -95,8 +98,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -104,8 +107,9 @@
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 07:55:17 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

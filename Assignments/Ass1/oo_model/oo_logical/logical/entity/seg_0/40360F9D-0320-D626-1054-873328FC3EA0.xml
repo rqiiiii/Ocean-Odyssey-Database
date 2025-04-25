@@ -50,11 +50,12 @@
 <Attribute name="boarding_date_time" id="3B8BE0F6-B34C-5A60-3ED8-F2DCDEB8E164">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:00:20 UTC</createdTime>
-<commentInRDBMS><![CDATA[the date and time of the passanger boarding]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[the date and time of the passanger boarding if they boarded]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
@@ -74,7 +75,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_id" id="457957F3-9B83-FF41-3AD0-E9F8D44AA4F6">
 <createdBy>HP</createdBy>
@@ -89,8 +90,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -98,8 +99,9 @@
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 07:59:40 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
+<item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

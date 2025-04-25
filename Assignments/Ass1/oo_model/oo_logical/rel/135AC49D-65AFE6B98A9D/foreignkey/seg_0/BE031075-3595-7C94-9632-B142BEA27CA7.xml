@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BE031075-3595-7C94-9632-B142BEA27CA7" containerWithKeyObject="8F8D0F8D-B589-338B-FA9C-45C303E0E6AB" localFKIndex="68906937-7953-6C1B-D09B-28324DFDE60B" name="cruise_manifest_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-24 14:19:09 UTC</createdTime>
+<generatorID>85708A39-3F74-99E0-4806-262900EFE095</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>CRUISE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5540A9EE-EBF9-4C92-D3EC-521706745654</referredTableID>
+<keyObject>0ABC8D91-F26A-26CD-7AB6-130B925CCAF4</keyObject>
+<referredKeyID>0ABC8D91-F26A-26CD-7AB6-130B925CCAF4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cruise_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

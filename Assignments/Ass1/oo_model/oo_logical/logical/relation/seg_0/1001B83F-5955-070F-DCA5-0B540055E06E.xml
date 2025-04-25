@@ -8,7 +8,7 @@
 </engineerTo>
 <sourcePk>571CAFC2-CD81-17BB-17EF-8F709759C7A0</sourcePk>
 <identifying>false</identifying>
-<nameOnSource>identify as</nameOnSource>
+<nameOnSource>identify_as</nameOnSource>
 <nameOnTarget> </nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
