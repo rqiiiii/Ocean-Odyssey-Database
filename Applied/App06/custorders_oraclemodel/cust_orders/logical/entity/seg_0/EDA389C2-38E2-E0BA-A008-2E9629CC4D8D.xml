@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EDA389C2-38E2-E0BA-A008-2E9629CC4D8D" name="CUSTOMER">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:53:58 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cust_no" id="E05DEE14-3863-B63E-EA95-84135477C3C3">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:54:27 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_name" id="26D477B7-5C81-BEAE-2A6D-49C6443040F6">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:54:47 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_address" id="374A7D20-3C3A-C7C5-3FE2-11E787D86670">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:54:57 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_phone" id="DBC1DE5E-D948-BF1F-BF8F-819DB3EF65E1">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:55:05 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_level" id="D8524499-9607-C60E-35B2-D6E1627580A6">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 02:01:46 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="96B999C1-AD25-936B-2C5A-452E42E6687D" name="CUSTOMER PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 01:57:24 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E05DEE14-3863-B63E-EA95-84135477C3C3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

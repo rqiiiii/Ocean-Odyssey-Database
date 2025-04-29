@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DFB9601D-F076-A964-6FCF-1B076F4C82D0" name="PROD_CATEGORY">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 02:10:38 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pcat_id" id="1503281C-6732-706A-8823-40AAA064185D">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 02:11:02 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pcat_name" id="B24935F9-29C9-F52D-59BF-8B5B11F5DC44">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 02:11:37 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EE4FCBB9-29E9-E234-51B5-FFED750CBC81" name="PROD_CATEGORY PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-08 02:11:28 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="90795E3D-3A37-54C5-8A62-BA54D2906924" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1503281C-6732-706A-8823-40AAA064185D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
