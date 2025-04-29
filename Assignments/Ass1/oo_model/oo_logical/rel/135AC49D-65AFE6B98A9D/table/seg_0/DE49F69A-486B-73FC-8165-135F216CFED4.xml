@@ -1,28 +1,29 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="84070A6E-DEE8-7781-FB35-E757047CBF69" name="OPERATOR">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DE49F69A-486B-73FC-8165-135F216CFED4" name="OPERATOR">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-24 14:19:09 UTC</createdTime>
+<createdTime>2025-04-29 08:50:12 UTC</createdTime>
 <generatorID>4F51C8B6-F8B7-313D-66FA-A5DE711C6F82</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="operator_id" id="535CB646-2632-CCD4-5D32-77FB5C143314">
+<Column name="operator_id" id="7AB29D3C-DCE9-FD22-3F71-4304A471057B">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-24 14:19:09 UTC</createdTime>
+<createdTime>2025-04-29 08:50:12 UTC</createdTime>
 <commentInRDBMS><![CDATA[operator number]]></commentInRDBMS>
 <generatorID>645650FE-D495-5691-736D-E88478D0284C</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="operator_name" id="A413F9DB-94E8-03E0-3BC5-5D2CA797DA3A">
+<Column name="operator_name" id="ABDED54D-4349-CB06-32D5-8B6B96C0CDBC">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-24 14:19:09 UTC</createdTime>
+<createdTime>2025-04-29 08:50:12 UTC</createdTime>
 <commentInRDBMS><![CDATA[company or operator name]]></commentInRDBMS>
 <generatorID>8BCDD5A9-6106-1A91-6FEB-69F718D3A9B2</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -33,11 +34,24 @@
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="operator_ceo" id="61574321-0CEA-BF9E-4002-AE9372A8B9D8">
+<Column name="operator_ceo_fname" id="E9744364-F4BE-99D4-7C51-263091EA97AD">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-24 14:19:09 UTC</createdTime>
-<commentInRDBMS><![CDATA[cheif executive officer name]]></commentInRDBMS>
+<createdTime>2025-04-29 08:50:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[cheif executive officer first  name]]></commentInRDBMS>
 <generatorID>5341A2DD-3DAC-76E4-6ECF-0709BECB12B5</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="operator_ceo_lname" id="4F43EB76-5C99-D169-AD00-F0CD47D7F88F">
+<createdBy>HP</createdBy>
+<createdTime>2025-04-29 08:50:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[cheif executive officer last  name]]></commentInRDBMS>
+<generatorID>A2FC0117-BC52-291F-4F42-9A04F106CCB1</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -48,16 +62,16 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="973105CF-156C-2C81-34AB-54496D29570C" name="OPERATOR_PK">
+<ind_PK_UK id="D6B7739D-99CC-46DB-6EAD-8DA68273014A" name="OPERATOR_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-24 14:19:09 UTC</createdTime>
+<createdTime>2025-04-29 08:50:12 UTC</createdTime>
 <generatorID>ABACC4DC-26EC-20F7-FABC-F16686A9E4D5</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="535CB646-2632-CCD4-5D32-77FB5C143314"/>
+<colUsage columnID="7AB29D3C-DCE9-FD22-3F71-4304A471057B"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

@@ -8,9 +8,9 @@
 </engineerTo>
 <sourcePk>F1A8A9A5-D213-776D-DE6F-1D0239543883</sourcePk>
 <identifying>false</identifying>
-<nameOnSource>is_located_in</nameOnSource>
+<nameOnSource>has</nameOnSource>
 <nameOnTarget>  </nameOnTarget>
-<optionalSource>true</optionalSource>
+<optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>EFD03616-6762-DEF8-7323-9E28989D9370</sourceEntity>

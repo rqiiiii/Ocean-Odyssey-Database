@@ -25,9 +25,9 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="passenger_fname" id="BADBDAFE-D5F8-E298-1686-B8149D5EEB3C">
 <createdBy>HP</createdBy>
@@ -81,9 +81,9 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="guardian_id" id="C27EC0CD-E5A1-FF50-0264-6066130F5B8F">
 <createdBy>HP</createdBy>
@@ -98,9 +98,10 @@
 <referedAttribute>13E1BF0E-B8F5-A8FD-F80C-188E8901F8DB</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>10,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="address_id" id="6514C5E5-0EE8-DB7B-2DA4-8F74460C56C4">
 <createdBy>HP</createdBy>
@@ -116,11 +117,12 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="gender_id" id="4CBF5058-8D9D-32AA-704A-9D1809A7C8D0">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-24 13:19:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[auto generated number for different gender]]></commentInRDBMS>
 <generatorID>1001B83F-5955-070F-DCA5-0B540055E06E</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
@@ -131,7 +133,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>2</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

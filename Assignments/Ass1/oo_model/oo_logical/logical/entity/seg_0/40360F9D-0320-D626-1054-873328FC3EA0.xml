@@ -27,9 +27,10 @@
 <referedAttribute>13E1BF0E-B8F5-A8FD-F80C-188E8901F8DB</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="cruise_id" id="562E180A-B7A6-964E-A2E0-DA19AE7950C9">
 <createdBy>HP</createdBy>
@@ -44,8 +45,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>10</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="boarding_date_time" id="3B8BE0F6-B34C-5A60-3ED8-F2DCDEB8E164">
 <createdBy>HP</createdBy>
@@ -75,7 +76,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_id" id="457957F3-9B83-FF41-3AD0-E9F8D44AA4F6">
 <createdBy>HP</createdBy>
@@ -91,7 +92,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

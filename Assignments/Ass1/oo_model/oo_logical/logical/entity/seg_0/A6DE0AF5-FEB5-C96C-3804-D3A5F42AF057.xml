@@ -54,9 +54,9 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>2</dataTypePrecision>
+<dataTypePrecision>8</dataTypePrecision>
 <dataTypeScale>6</dataTypeScale>
-<ownDataTypeParameters>,2,6</ownDataTypeParameters>
+<ownDataTypeParameters>,8,6</ownDataTypeParameters>
 </Attribute>
 <Attribute name="port_longitude" id="2C43FD07-6E07-6CD2-6EA3-5E3CECD83C55">
 <createdBy>HP</createdBy>
@@ -69,9 +69,9 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>3</dataTypePrecision>
+<dataTypePrecision>9</dataTypePrecision>
 <dataTypeScale>6</dataTypeScale>
-<ownDataTypeParameters>,3,6</ownDataTypeParameters>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
 </Attribute>
 <Attribute name="country_code" id="D968F62A-6CCB-7444-D256-2F8FA398564C">
 <createdBy>HP</createdBy>
@@ -87,7 +87,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>3</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

@@ -28,7 +28,7 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>10</dataTypePrecision>
+<dataTypePrecision>4</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="itinerary_date_time" id="6F036D0B-5F2C-F075-8892-37E6A20E9109">
@@ -44,7 +44,7 @@
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="itinerary_departure_arrival" id="F9715E19-6411-FF24-DADD-02CEDA831652">
+<Attribute name="itinerary_type" id="F9715E19-6411-FF24-DADD-02CEDA831652">
 <createdBy>HP</createdBy>
 <createdTime>2025-04-22 08:33:55 UTC</createdTime>
 <commentInRDBMS><![CDATA[Itineray for departure(D) or arrival(A)]]></commentInRDBMS>
@@ -52,7 +52,7 @@
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
-<constraintName>chk_itinerarydepartarrival</constraintName>
+<constraintName>chk_itinerarytype</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
@@ -77,7 +77,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
