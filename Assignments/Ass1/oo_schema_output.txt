@@ -1,6 +1,6 @@
 SQL> 
-SQL> -- Student ID: 33521204
-SQL> -- Student Name: Gan Ruiqi
+SQL> --Student ID: 33521204
+SQL> --Student Name: Gan Ruiqi
 SQL> 
 SQL> DROP TABLE ADDRESS CASCADE CONSTRAINTS 
   2  ;
@@ -78,7 +78,7 @@ SQL> CREATE TABLE ADDRESS
   4       address_street   VARCHAR2 (50)  NOT NULL , 
   5       address_town     VARCHAR2 (50)  NOT NULL , 
   6       address_postcode VARCHAR2 (10)  NOT NULL , 
-  7       address_country  VARCHAR2 (50)  NOT NULL 
+  7       country_code     CHAR (3)  NOT NULL 
   8      ) 
   9  ;
 
@@ -109,7 +109,7 @@ SQL> COMMENT ON COLUMN ADDRESS.address_postcode IS 'the postcode of the passenge
 Comment created.
 
 SQL> 
-SQL> COMMENT ON COLUMN ADDRESS.address_country IS 'the country where the passenger is from' 
+SQL> COMMENT ON COLUMN ADDRESS.country_code IS 'country code' 
   2  ;
 
 Comment created.
@@ -122,7 +122,7 @@ Table ADDRESS altered.
 
 SQL> 
 SQL> ALTER TABLE ADDRESS 
-  2      ADD CONSTRAINT ADDRESS_UQ UNIQUE ( address_street , address_town , address_postcode , address_country ) ;
+  2      ADD CONSTRAINT ADDRESS_UQ UNIQUE ( address_street , address_town , address_postcode , country_code ) ;
 
 Table ADDRESS altered.
 
@@ -556,8 +556,8 @@ SQL> CREATE TABLE SHIP
   5       ship_commisioned DATE  NOT NULL , 
   6       ship_tonnage     NUMBER (8,2)  NOT NULL , 
   7       ship_capacity    NUMBER (7)  NOT NULL , 
-  8       ship_country     VARCHAR2 (50)  NOT NULL , 
-  9       operator_id      NUMBER (7)  NOT NULL 
+  8       operator_id      NUMBER (7)  NOT NULL , 
+  9       country_code     CHAR (3)  NOT NULL 
  10      ) 
  11  ;
 
@@ -594,13 +594,13 @@ SQL> COMMENT ON COLUMN SHIP.ship_capacity IS 'the maximum capacity of the ship'
 Comment created.
 
 SQL> 
-SQL> COMMENT ON COLUMN SHIP.ship_country IS 'the country the ship is from' 
+SQL> COMMENT ON COLUMN SHIP.operator_id IS 'operator number' 
   2  ;
 
 Comment created.
 
 SQL> 
-SQL> COMMENT ON COLUMN SHIP.operator_id IS 'operator number' 
+SQL> COMMENT ON COLUMN SHIP.country_code IS 'country code' 
   2  ;
 
 Comment created.
@@ -610,6 +610,20 @@ SQL> ALTER TABLE SHIP
   2      ADD CONSTRAINT SHIP_PK PRIMARY KEY ( ship_id ) ;
 
 Table SHIP altered.
+
+SQL> 
+SQL> ALTER TABLE ADDRESS 
+  2      ADD CONSTRAINT address_country_fk FOREIGN KEY 
+  3      ( 
+  4       country_code
+  5      ) 
+  6      REFERENCES COUNTRY 
+  7      ( 
+  8       country_code
+  9      ) 
+ 10  ;
+
+Table ADDRESS altered.
 
 SQL> 
 SQL> ALTER TABLE PASSENGER 
@@ -654,6 +668,20 @@ SQL> ALTER TABLE PORT
  10  ;
 
 Table PORT altered.
+
+SQL> 
+SQL> ALTER TABLE SHIP 
+  2      ADD CONSTRAINT country_ship_fk FOREIGN KEY 
+  3      ( 
+  4       country_code
+  5      ) 
+  6      REFERENCES COUNTRY 
+  7      ( 
+  8       country_code
+  9      ) 
+ 10  ;
+
+Table SHIP altered.
 
 SQL> 
 SQL> ALTER TABLE ITINERARY 
@@ -788,7 +816,7 @@ SQL> -- Oracle SQL Developer Data Modeler Summary Report:
 SQL> -- 
 SQL> -- CREATE TABLE                            11
 SQL> -- CREATE INDEX                             0
-SQL> -- ALTER TABLE                             26
+SQL> -- ALTER TABLE                             28
 SQL> -- CREATE VIEW                              0
 SQL> -- ALTER VIEW                               0
 SQL> -- CREATE PACKAGE                           0
@@ -828,4 +856,4 @@ SQL> --
 SQL> -- ERRORS                                   0
 SQL> -- WARNINGS                                 0
 SQL> 
-SQL> SPOOL OFF
+SQL> SPOOL off

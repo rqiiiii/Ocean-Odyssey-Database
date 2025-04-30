@@ -71,19 +71,21 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="address_country" id="8916C92D-B2E2-AD12-824E-F5F79DF36F02">
+<Attribute name="country_code" id="34089FD6-CD48-A72C-8E0F-E26BEDAA976F">
 <createdBy>HP</createdBy>
-<createdTime>2025-04-22 08:24:11 UTC</createdTime>
-<commentInRDBMS><![CDATA[the country where the passenger is from]]></commentInRDBMS>
+<createdTime>2025-04-30 01:55:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>29B7B54D-84F4-F0D7-0F1B-46ACAAF7371D</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
+<referedAttribute>5E788C5F-8298-4B78-ED12-16C5403A1F20</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -107,12 +109,12 @@
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
-<newElementsIDs>2579BCCA-F81B-8F7F-4A43-08990DB637A1,662F97C5-EC45-3BA9-E606-D50C58C8705F,C65492B8-6DD0-6CD6-AD67-19F088A4A4A3,8916C92D-B2E2-AD12-824E-F5F79DF36F02</newElementsIDs>
+<newElementsIDs>2579BCCA-F81B-8F7F-4A43-08990DB637A1,662F97C5-EC45-3BA9-E606-D50C58C8705F,C65492B8-6DD0-6CD6-AD67-19F088A4A4A3,34089FD6-CD48-A72C-8E0F-E26BEDAA976F</newElementsIDs>
 <usedAttributes>
 <attributeRef>2579BCCA-F81B-8F7F-4A43-08990DB637A1</attributeRef>
 <attributeRef>662F97C5-EC45-3BA9-E606-D50C58C8705F</attributeRef>
 <attributeRef>C65492B8-6DD0-6CD6-AD67-19F088A4A4A3</attributeRef>
-<attributeRef>8916C92D-B2E2-AD12-824E-F5F79DF36F02</attributeRef>
+<attributeRef>34089FD6-CD48-A72C-8E0F-E26BEDAA976F</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

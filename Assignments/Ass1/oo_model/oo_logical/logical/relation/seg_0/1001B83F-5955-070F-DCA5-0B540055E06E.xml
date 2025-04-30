@@ -10,7 +10,7 @@
 <identifying>false</identifying>
 <nameOnSource>identified_by</nameOnSource>
 <nameOnTarget> </nameOnTarget>
-<optionalSource>false</optionalSource>
+<optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>0FD86C28-7C16-8B04-B09C-43CCC1C7DAD9</sourceEntity>
