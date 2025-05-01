@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_1" id="3855AC73-EA0A-D5F3-4F5E-A027BB47242C" containerWithKeyObject="9C5B3BB1-2E07-89B3-03B8-1D53FEA3F9E3" localFKIndex="F8CC85E4-558D-2C87-678D-DCB7988B5D9A" name="cabin_manifest_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<generatorID>1C6E9774-A67E-8634-781E-0B9F0E9DE4FA</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>CABIN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A5DE5FB0-FB66-97B8-848E-EE92EE85A771</referredTableID>
+<keyObject>5F9686A5-0C87-C622-16F1-0D0A6174B550</keyObject>
+<referredKeyID>5F9686A5-0C87-C622-16F1-0D0A6174B550</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cabin_id,ship_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

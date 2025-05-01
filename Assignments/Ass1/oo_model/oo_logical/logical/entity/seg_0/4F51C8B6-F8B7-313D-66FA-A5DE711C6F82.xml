@@ -51,6 +51,7 @@
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
@@ -65,6 +66,7 @@
 <engineerTo>
 <item key="135AC49D-0849-7503-CD28-65AFE6B98A9D" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
