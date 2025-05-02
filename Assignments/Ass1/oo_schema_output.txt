@@ -1,71 +1,112 @@
 SQL> 
-SQL> --Student ID: 33521204
-SQL> --Student Name: Gan Ruiqi
-SQL> 
 SQL> DROP TABLE ADDRESS CASCADE CONSTRAINTS 
   2  ;
 
-Table ADDRESS dropped.
+Error starting at line : 9 in command -
+DROP TABLE ADDRESS CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE CABIN CASCADE CONSTRAINTS 
   2  ;
 
-Table CABIN dropped.
+Error starting at line : 12 in command -
+DROP TABLE CABIN CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE COUNTRY CASCADE CONSTRAINTS 
   2  ;
 
-Table COUNTRY dropped.
+Error starting at line : 15 in command -
+DROP TABLE COUNTRY CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE CRUISE CASCADE CONSTRAINTS 
   2  ;
 
-Table CRUISE dropped.
+Error starting at line : 18 in command -
+DROP TABLE CRUISE CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE ITINERARY CASCADE CONSTRAINTS 
   2  ;
 
-Table ITINERARY dropped.
+Error starting at line : 21 in command -
+DROP TABLE ITINERARY CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE MANIFEST CASCADE CONSTRAINTS 
   2  ;
 
-Table MANIFEST dropped.
+Error starting at line : 24 in command -
+DROP TABLE MANIFEST CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE OPERATOR CASCADE CONSTRAINTS 
   2  ;
 
-Table OPERATOR dropped.
+Error starting at line : 27 in command -
+DROP TABLE OPERATOR CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE PASSENGER CASCADE CONSTRAINTS 
   2  ;
 
-Table PASSENGER dropped.
+Error starting at line : 30 in command -
+DROP TABLE PASSENGER CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE PASSENGER_GENDER CASCADE CONSTRAINTS 
   2  ;
 
-Table PASSENGER_GENDER dropped.
+Error starting at line : 33 in command -
+DROP TABLE PASSENGER_GENDER CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE PORT CASCADE CONSTRAINTS 
   2  ;
 
-Table PORT dropped.
+Error starting at line : 36 in command -
+DROP TABLE PORT CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> DROP TABLE SHIP CASCADE CONSTRAINTS 
   2  ;
 
-Table SHIP dropped.
+Error starting at line : 39 in command -
+DROP TABLE SHIP CASCADE CONSTRAINTS
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> -- predefined type, no DDL - MDSYS.SDO_GEOMETRY
@@ -82,49 +123,90 @@ SQL> CREATE TABLE ADDRESS
   8      ) 
   9  ;
 
-Table ADDRESS created.
+Error starting at line : 46 in command -
+CREATE TABLE ADDRESS 
+    ( 
+     address_id       NUMBER (7)  NOT NULL , 
+     address_street   VARCHAR2 (50)  NOT NULL , 
+     address_town     VARCHAR2 (50)  NOT NULL , 
+     address_postcode VARCHAR2 (10)  NOT NULL , 
+     country_code     CHAR (3)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ADDRESS.address_id IS 'address identifier (surrogate key)' 
   2  ;
 
-Comment created.
+Error starting at line : 56 in command -
+COMMENT ON COLUMN ADDRESS.address_id IS 'address identifier (surrogate key)'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ADDRESS.address_street IS 'the street where the passenger is from' 
   2  ;
 
-Comment created.
+Error starting at line : 59 in command -
+COMMENT ON COLUMN ADDRESS.address_street IS 'the street where the passenger is from'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ADDRESS.address_town IS 'the town where the passenger is from' 
   2  ;
 
-Comment created.
+Error starting at line : 62 in command -
+COMMENT ON COLUMN ADDRESS.address_town IS 'the town where the passenger is from'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ADDRESS.address_postcode IS 'the postcode of the passenger' 
   2  ;
 
-Comment created.
+Error starting at line : 65 in command -
+COMMENT ON COLUMN ADDRESS.address_postcode IS 'the postcode of the passenger'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ADDRESS.country_code IS 'country code' 
   2  ;
 
-Comment created.
+Error starting at line : 68 in command -
+COMMENT ON COLUMN ADDRESS.country_code IS 'country code'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ADDRESS 
   2      ADD CONSTRAINT ADDRESS_PK PRIMARY KEY ( address_id ) ;
 
-Table ADDRESS altered.
+Error starting at line : 71 in command -
+ALTER TABLE ADDRESS 
+    ADD CONSTRAINT ADDRESS_PK PRIMARY KEY ( address_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ADDRESS 
   2      ADD CONSTRAINT ADDRESS_UQ UNIQUE ( address_street , address_town , address_postcode , country_code ) ;
 
-Table ADDRESS altered.
+Error starting at line : 74 in command -
+ALTER TABLE ADDRESS 
+    ADD CONSTRAINT ADDRESS_UQ UNIQUE ( address_street , address_town , address_postcode , country_code )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE CABIN 
@@ -136,7 +218,17 @@ SQL> CREATE TABLE CABIN
   7      ) 
   8  ;
 
-Table CABIN created.
+Error starting at line : 77 in command -
+CREATE TABLE CABIN 
+    ( 
+     ship_id        NUMBER (7)  NOT NULL , 
+     cabin_id       VARCHAR2 (7)  NOT NULL , 
+     cabin_class    CHAR (1)  NOT NULL , 
+     cabin_capacity NUMBER (2)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE CABIN 
@@ -144,37 +236,64 @@ SQL> ALTER TABLE CABIN
   3      CHECK (cabin_class IN ('B', 'I', 'O', 'S')) 
   4  ;
 
-Table CABIN altered.
+Error starting at line : 86 in command -
+ALTER TABLE CABIN 
+    ADD CONSTRAINT chk_cabinclass 
+    CHECK (cabin_class IN ('B', 'I', 'O', 'S'))
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CABIN.ship_id IS 'ship number' 
   2  ;
 
-Comment created.
+Error starting at line : 91 in command -
+COMMENT ON COLUMN CABIN.ship_id IS 'ship number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CABIN.cabin_id IS 'cabin number' 
   2  ;
 
-Comment created.
+Error starting at line : 94 in command -
+COMMENT ON COLUMN CABIN.cabin_id IS 'cabin number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CABIN.cabin_class IS 'cabin class includes interior(I), ocean view(O), balcony(B) and suite(S)' 
   2  ;
 
-Comment created.
+Error starting at line : 97 in command -
+COMMENT ON COLUMN CABIN.cabin_class IS 'cabin class includes interior(I), ocean view(O), balcony(B) and suite(S)'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CABIN.cabin_capacity IS 'cabin sleeping capacity' 
   2  ;
 
-Comment created.
+Error starting at line : 100 in command -
+COMMENT ON COLUMN CABIN.cabin_capacity IS 'cabin sleeping capacity'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE CABIN 
   2      ADD CONSTRAINT CABIN_PK PRIMARY KEY ( cabin_id, ship_id ) ;
 
-Table CABIN altered.
+Error starting at line : 103 in command -
+ALTER TABLE CABIN 
+    ADD CONSTRAINT CABIN_PK PRIMARY KEY ( cabin_id, ship_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE COUNTRY 
@@ -184,25 +303,46 @@ SQL> CREATE TABLE COUNTRY
   5      ) 
   6  ;
 
-Table COUNTRY created.
+Error starting at line : 106 in command -
+CREATE TABLE COUNTRY 
+    ( 
+     country_code CHAR (3)  NOT NULL , 
+     country_name VARCHAR2 (50)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN COUNTRY.country_code IS 'country code' 
   2  ;
 
-Comment created.
+Error starting at line : 113 in command -
+COMMENT ON COLUMN COUNTRY.country_code IS 'country code'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN COUNTRY.country_name IS 'country name' 
   2  ;
 
-Comment created.
+Error starting at line : 116 in command -
+COMMENT ON COLUMN COUNTRY.country_name IS 'country name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE COUNTRY 
   2      ADD CONSTRAINT COUNTRY_PK PRIMARY KEY ( country_code ) ;
 
-Table COUNTRY altered.
+Error starting at line : 119 in command -
+ALTER TABLE COUNTRY 
+    ADD CONSTRAINT COUNTRY_PK PRIMARY KEY ( country_code )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE CRUISE 
@@ -216,49 +356,90 @@ SQL> CREATE TABLE CRUISE
   9      ) 
  10  ;
 
-Table CRUISE created.
+Error starting at line : 122 in command -
+CREATE TABLE CRUISE 
+    ( 
+     cruise_id            NUMBER (4)  NOT NULL , 
+     cruise_name          VARCHAR2 (50)  NOT NULL , 
+     cruise_description   VARCHAR2 (150)  NOT NULL , 
+     cruise_dep_date_time DATE  NOT NULL , 
+     cruise_cost          NUMBER (10,2)  NOT NULL , 
+     ship_id              NUMBER (7)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CRUISE.cruise_id IS 'cruise number' 
   2  ;
 
-Comment created.
+Error starting at line : 133 in command -
+COMMENT ON COLUMN CRUISE.cruise_id IS 'cruise number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CRUISE.cruise_name IS 'cruise name' 
   2  ;
 
-Comment created.
+Error starting at line : 136 in command -
+COMMENT ON COLUMN CRUISE.cruise_name IS 'cruise name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CRUISE.cruise_description IS 'cruise description' 
   2  ;
 
-Comment created.
+Error starting at line : 139 in command -
+COMMENT ON COLUMN CRUISE.cruise_description IS 'cruise description'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CRUISE.cruise_dep_date_time IS 'the cruise departure date and time' 
   2  ;
 
-Comment created.
+Error starting at line : 142 in command -
+COMMENT ON COLUMN CRUISE.cruise_dep_date_time IS 'the cruise departure date and time'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CRUISE.cruise_cost IS 'cruise cost per person' 
   2  ;
 
-Comment created.
+Error starting at line : 145 in command -
+COMMENT ON COLUMN CRUISE.cruise_cost IS 'cruise cost per person'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN CRUISE.ship_id IS 'ship number' 
   2  ;
 
-Comment created.
+Error starting at line : 148 in command -
+COMMENT ON COLUMN CRUISE.ship_id IS 'ship number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE CRUISE 
   2      ADD CONSTRAINT CRUISE_PK PRIMARY KEY ( cruise_id ) ;
 
-Table CRUISE altered.
+Error starting at line : 151 in command -
+ALTER TABLE CRUISE 
+    ADD CONSTRAINT CRUISE_PK PRIMARY KEY ( cruise_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE ITINERARY 
@@ -270,7 +451,17 @@ SQL> CREATE TABLE ITINERARY
   7      ) 
   8  ;
 
-Table ITINERARY created.
+Error starting at line : 154 in command -
+CREATE TABLE ITINERARY 
+    ( 
+     cruise_id           NUMBER (4)  NOT NULL , 
+     itinerary_date_time DATE  NOT NULL , 
+     itinerary_type      CHAR (1)  NOT NULL , 
+     port_code           CHAR (5)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ITINERARY 
@@ -278,37 +469,64 @@ SQL> ALTER TABLE ITINERARY
   3      CHECK (itinerary_type IN ('A', 'D')) 
   4  ;
 
-Table ITINERARY altered.
+Error starting at line : 163 in command -
+ALTER TABLE ITINERARY 
+    ADD CONSTRAINT chk_itinerarytype 
+    CHECK (itinerary_type IN ('A', 'D'))
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ITINERARY.cruise_id IS 'cruise number' 
   2  ;
 
-Comment created.
+Error starting at line : 168 in command -
+COMMENT ON COLUMN ITINERARY.cruise_id IS 'cruise number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ITINERARY.itinerary_date_time IS 'date and time of the departure or arrival' 
   2  ;
 
-Comment created.
+Error starting at line : 171 in command -
+COMMENT ON COLUMN ITINERARY.itinerary_date_time IS 'date and time of the departure or arrival'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ITINERARY.itinerary_type IS 'Itineray for departure(D) or arrival(A)' 
   2  ;
 
-Comment created.
+Error starting at line : 174 in command -
+COMMENT ON COLUMN ITINERARY.itinerary_type IS 'Itineray for departure(D) or arrival(A)'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN ITINERARY.port_code IS 'port number' 
   2  ;
 
-Comment created.
+Error starting at line : 177 in command -
+COMMENT ON COLUMN ITINERARY.port_code IS 'port number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ITINERARY 
   2      ADD CONSTRAINT CRUISE_PORT_PK PRIMARY KEY ( cruise_id, itinerary_date_time ) ;
 
-Table ITINERARY altered.
+Error starting at line : 180 in command -
+ALTER TABLE ITINERARY 
+    ADD CONSTRAINT CRUISE_PORT_PK PRIMARY KEY ( cruise_id, itinerary_date_time )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE MANIFEST 
@@ -321,92 +539,159 @@ SQL> CREATE TABLE MANIFEST
   8      ) 
   9  ;
 
-Table MANIFEST created.
+Error starting at line : 183 in command -
+CREATE TABLE MANIFEST 
+    ( 
+     passenger_id       NUMBER (7)  NOT NULL , 
+     cruise_id          NUMBER (4)  NOT NULL , 
+     boarding_date_time DATE , 
+     cabin_id           VARCHAR2 (7)  NOT NULL , 
+     ship_id            NUMBER (7)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN MANIFEST.passenger_id IS 'passenger number' 
   2  ;
 
-Comment created.
+Error starting at line : 193 in command -
+COMMENT ON COLUMN MANIFEST.passenger_id IS 'passenger number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN MANIFEST.cruise_id IS 'cruise number' 
   2  ;
 
-Comment created.
+Error starting at line : 196 in command -
+COMMENT ON COLUMN MANIFEST.cruise_id IS 'cruise number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN MANIFEST.boarding_date_time IS 'the date and time of the passanger boarding if they boarded' 
   2  ;
 
-Comment created.
+Error starting at line : 199 in command -
+COMMENT ON COLUMN MANIFEST.boarding_date_time IS 'the date and time of the passanger boarding if they boarded'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN MANIFEST.cabin_id IS 'cabin number' 
   2  ;
 
-Comment created.
+Error starting at line : 202 in command -
+COMMENT ON COLUMN MANIFEST.cabin_id IS 'cabin number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN MANIFEST.ship_id IS 'ship number' 
   2  ;
 
-Comment created.
+Error starting at line : 205 in command -
+COMMENT ON COLUMN MANIFEST.ship_id IS 'ship number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE MANIFEST 
   2      ADD CONSTRAINT MANIFEST_PK PRIMARY KEY ( passenger_id, cruise_id ) ;
 
-Table MANIFEST altered.
+Error starting at line : 208 in command -
+ALTER TABLE MANIFEST 
+    ADD CONSTRAINT MANIFEST_PK PRIMARY KEY ( passenger_id, cruise_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE OPERATOR 
   2      ( 
   3       operator_id        NUMBER (7)  NOT NULL , 
   4       operator_name      VARCHAR2 (50)  NOT NULL , 
-  5       operator_ceo_fname VARCHAR2 (50)  NOT NULL , 
-  6       operator_ceo_lname VARCHAR2 (50)  NOT NULL 
+  5       operator_ceo_fname VARCHAR2 (50) , 
+  6       operator_ceo_lname VARCHAR2 (50) 
   7      ) 
   8  ;
 
-Table OPERATOR created.
+Error starting at line : 211 in command -
+CREATE TABLE OPERATOR 
+    ( 
+     operator_id        NUMBER (7)  NOT NULL , 
+     operator_name      VARCHAR2 (50)  NOT NULL , 
+     operator_ceo_fname VARCHAR2 (50) , 
+     operator_ceo_lname VARCHAR2 (50) 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN OPERATOR.operator_id IS 'operator number' 
   2  ;
 
-Comment created.
+Error starting at line : 220 in command -
+COMMENT ON COLUMN OPERATOR.operator_id IS 'operator number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN OPERATOR.operator_name IS 'company or operator name' 
   2  ;
 
-Comment created.
+Error starting at line : 223 in command -
+COMMENT ON COLUMN OPERATOR.operator_name IS 'company or operator name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN OPERATOR.operator_ceo_fname IS 'cheif executive officer first  name' 
   2  ;
 
-Comment created.
+Error starting at line : 226 in command -
+COMMENT ON COLUMN OPERATOR.operator_ceo_fname IS 'cheif executive officer first  name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN OPERATOR.operator_ceo_lname IS 'cheif executive officer last  name' 
   2  ;
 
-Comment created.
+Error starting at line : 229 in command -
+COMMENT ON COLUMN OPERATOR.operator_ceo_lname IS 'cheif executive officer last  name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE OPERATOR 
   2      ADD CONSTRAINT OPERATOR_PK PRIMARY KEY ( operator_id ) ;
 
-Table OPERATOR altered.
+Error starting at line : 232 in command -
+ALTER TABLE OPERATOR 
+    ADD CONSTRAINT OPERATOR_PK PRIMARY KEY ( operator_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE PASSENGER 
   2      ( 
   3       passenger_id    NUMBER (7)  NOT NULL , 
-  4       passenger_fname VARCHAR2 (50)  NOT NULL , 
-  5       passenger_lname VARCHAR2 (50)  NOT NULL , 
+  4       passenger_fname VARCHAR2 (50) , 
+  5       passenger_lname VARCHAR2 (50) , 
   6       passenger_dob   DATE  NOT NULL , 
   7       passenger_phone VARCHAR2 (20) , 
   8       guardian_id     NUMBER (7) , 
@@ -415,61 +700,112 @@ SQL> CREATE TABLE PASSENGER
  11      ) 
  12  ;
 
-Table PASSENGER created.
+Error starting at line : 235 in command -
+CREATE TABLE PASSENGER 
+    ( 
+     passenger_id    NUMBER (7)  NOT NULL , 
+     passenger_fname VARCHAR2 (50) , 
+     passenger_lname VARCHAR2 (50) , 
+     passenger_dob   DATE  NOT NULL , 
+     passenger_phone VARCHAR2 (20) , 
+     guardian_id     NUMBER (7) , 
+     address_id      NUMBER (7)  NOT NULL , 
+     gender_id       NUMBER (3)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.passenger_id IS 'passenger number' 
   2  ;
 
-Comment created.
+Error starting at line : 248 in command -
+COMMENT ON COLUMN PASSENGER.passenger_id IS 'passenger number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.passenger_fname IS 'passenger first name' 
   2  ;
 
-Comment created.
+Error starting at line : 251 in command -
+COMMENT ON COLUMN PASSENGER.passenger_fname IS 'passenger first name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.passenger_lname IS 'passenger last name' 
   2  ;
 
-Comment created.
+Error starting at line : 254 in command -
+COMMENT ON COLUMN PASSENGER.passenger_lname IS 'passenger last name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.passenger_dob IS 'passenger date of birth' 
   2  ;
 
-Comment created.
+Error starting at line : 257 in command -
+COMMENT ON COLUMN PASSENGER.passenger_dob IS 'passenger date of birth'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.passenger_phone IS 'passenger phone number' 
   2  ;
 
-Comment created.
+Error starting at line : 260 in command -
+COMMENT ON COLUMN PASSENGER.passenger_phone IS 'passenger phone number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.guardian_id IS 'passenger number' 
   2  ;
 
-Comment created.
+Error starting at line : 263 in command -
+COMMENT ON COLUMN PASSENGER.guardian_id IS 'passenger number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.address_id IS 'address identifier (surrogate key)' 
   2  ;
 
-Comment created.
+Error starting at line : 266 in command -
+COMMENT ON COLUMN PASSENGER.address_id IS 'address identifier (surrogate key)'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER.gender_id IS 'auto generated number for different gender' 
   2  ;
 
-Comment created.
+Error starting at line : 269 in command -
+COMMENT ON COLUMN PASSENGER.gender_id IS 'auto generated number for different gender'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PASSENGER 
   2      ADD CONSTRAINT PASSENGER_PK PRIMARY KEY ( passenger_id ) ;
 
-Table PASSENGER altered.
+Error starting at line : 272 in command -
+ALTER TABLE PASSENGER 
+    ADD CONSTRAINT PASSENGER_PK PRIMARY KEY ( passenger_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE PASSENGER_GENDER 
@@ -479,25 +815,46 @@ SQL> CREATE TABLE PASSENGER_GENDER
   5      ) 
   6  ;
 
-Table PASSENGER_GENDER created.
+Error starting at line : 275 in command -
+CREATE TABLE PASSENGER_GENDER 
+    ( 
+     gender_id   NUMBER (3)  NOT NULL , 
+     gender_type VARCHAR2 (50)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER_GENDER.gender_id IS 'auto generated number for different gender' 
   2  ;
 
-Comment created.
+Error starting at line : 282 in command -
+COMMENT ON COLUMN PASSENGER_GENDER.gender_id IS 'auto generated number for different gender'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PASSENGER_GENDER.gender_type IS ' gender' 
   2  ;
 
-Comment created.
+Error starting at line : 285 in command -
+COMMENT ON COLUMN PASSENGER_GENDER.gender_type IS ' gender'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PASSENGER_GENDER 
   2      ADD CONSTRAINT PASSENGER_GENDER_PK PRIMARY KEY ( gender_id ) ;
 
-Table PASSENGER_GENDER altered.
+Error starting at line : 288 in command -
+ALTER TABLE PASSENGER_GENDER 
+    ADD CONSTRAINT PASSENGER_GENDER_PK PRIMARY KEY ( gender_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE PORT 
@@ -510,43 +867,79 @@ SQL> CREATE TABLE PORT
   8      ) 
   9  ;
 
-Table PORT created.
+Error starting at line : 291 in command -
+CREATE TABLE PORT 
+    ( 
+     port_code      CHAR (5)  NOT NULL , 
+     port_name      VARCHAR2 (50)  NOT NULL , 
+     port_latitude  NUMBER (8,6)  NOT NULL , 
+     port_longitude NUMBER (9,6)  NOT NULL , 
+     country_code   CHAR (3)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PORT.port_code IS 'port number' 
   2  ;
 
-Comment created.
+Error starting at line : 301 in command -
+COMMENT ON COLUMN PORT.port_code IS 'port number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PORT.port_name IS 'port name' 
   2  ;
 
-Comment created.
+Error starting at line : 304 in command -
+COMMENT ON COLUMN PORT.port_name IS 'port name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PORT.port_latitude IS 'latitude of the port' 
   2  ;
 
-Comment created.
+Error starting at line : 307 in command -
+COMMENT ON COLUMN PORT.port_latitude IS 'latitude of the port'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PORT.port_longitude IS 'longitude of the port' 
   2  ;
 
-Comment created.
+Error starting at line : 310 in command -
+COMMENT ON COLUMN PORT.port_longitude IS 'longitude of the port'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN PORT.country_code IS 'country code' 
   2  ;
 
-Comment created.
+Error starting at line : 313 in command -
+COMMENT ON COLUMN PORT.country_code IS 'country code'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PORT 
   2      ADD CONSTRAINT PORT_PK PRIMARY KEY ( port_code ) ;
 
-Table PORT altered.
+Error starting at line : 316 in command -
+ALTER TABLE PORT 
+    ADD CONSTRAINT PORT_PK PRIMARY KEY ( port_code )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> CREATE TABLE SHIP 
@@ -561,55 +954,101 @@ SQL> CREATE TABLE SHIP
  10      ) 
  11  ;
 
-Table SHIP created.
+Error starting at line : 319 in command -
+CREATE TABLE SHIP 
+    ( 
+     ship_id          NUMBER (7)  NOT NULL , 
+     ship_name        VARCHAR2 (50)  NOT NULL , 
+     ship_commisioned DATE  NOT NULL , 
+     ship_tonnage     NUMBER (8,2)  NOT NULL , 
+     ship_capacity    NUMBER (7)  NOT NULL , 
+     operator_id      NUMBER (7)  NOT NULL , 
+     country_code     CHAR (3)  NOT NULL 
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.ship_id IS 'ship number' 
   2  ;
 
-Comment created.
+Error starting at line : 331 in command -
+COMMENT ON COLUMN SHIP.ship_id IS 'ship number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.ship_name IS 'ship name' 
   2  ;
 
-Comment created.
+Error starting at line : 334 in command -
+COMMENT ON COLUMN SHIP.ship_name IS 'ship name'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.ship_commisioned IS 'the date of the ship being commisioned' 
   2  ;
 
-Comment created.
+Error starting at line : 337 in command -
+COMMENT ON COLUMN SHIP.ship_commisioned IS 'the date of the ship being commisioned'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.ship_tonnage IS 'the ship tonnage' 
   2  ;
 
-Comment created.
+Error starting at line : 340 in command -
+COMMENT ON COLUMN SHIP.ship_tonnage IS 'the ship tonnage'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.ship_capacity IS 'the maximum capacity of the ship' 
   2  ;
 
-Comment created.
+Error starting at line : 343 in command -
+COMMENT ON COLUMN SHIP.ship_capacity IS 'the maximum capacity of the ship'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.operator_id IS 'operator number' 
   2  ;
 
-Comment created.
+Error starting at line : 346 in command -
+COMMENT ON COLUMN SHIP.operator_id IS 'operator number'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> COMMENT ON COLUMN SHIP.country_code IS 'country code' 
   2  ;
 
-Comment created.
+Error starting at line : 349 in command -
+COMMENT ON COLUMN SHIP.country_code IS 'country code'
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE SHIP 
   2      ADD CONSTRAINT SHIP_PK PRIMARY KEY ( ship_id ) ;
 
-Table SHIP altered.
+Error starting at line : 352 in command -
+ALTER TABLE SHIP 
+    ADD CONSTRAINT SHIP_PK PRIMARY KEY ( ship_id )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ADDRESS 
@@ -623,7 +1062,19 @@ SQL> ALTER TABLE ADDRESS
   9      ) 
  10  ;
 
-Table ADDRESS altered.
+Error starting at line : 355 in command -
+ALTER TABLE ADDRESS 
+    ADD CONSTRAINT address_country_fk FOREIGN KEY 
+    ( 
+     country_code
+    ) 
+    REFERENCES COUNTRY 
+    ( 
+     country_code
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PASSENGER 
@@ -637,7 +1088,19 @@ SQL> ALTER TABLE PASSENGER
   9      ) 
  10  ;
 
-Table PASSENGER altered.
+Error starting at line : 366 in command -
+ALTER TABLE PASSENGER 
+    ADD CONSTRAINT address_passenger_fk FOREIGN KEY 
+    ( 
+     address_id
+    ) 
+    REFERENCES ADDRESS 
+    ( 
+     address_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE MANIFEST 
@@ -653,7 +1116,21 @@ SQL> ALTER TABLE MANIFEST
  11      ) 
  12  ;
 
-Table MANIFEST altered.
+Error starting at line : 377 in command -
+ALTER TABLE MANIFEST 
+    ADD CONSTRAINT cabin_manifest_fk FOREIGN KEY 
+    ( 
+     cabin_id,
+     ship_id
+    ) 
+    REFERENCES CABIN 
+    ( 
+     cabin_id,
+     ship_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PORT 
@@ -667,7 +1144,19 @@ SQL> ALTER TABLE PORT
   9      ) 
  10  ;
 
-Table PORT altered.
+Error starting at line : 390 in command -
+ALTER TABLE PORT 
+    ADD CONSTRAINT country_port_fk FOREIGN KEY 
+    ( 
+     country_code
+    ) 
+    REFERENCES COUNTRY 
+    ( 
+     country_code
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE SHIP 
@@ -681,7 +1170,19 @@ SQL> ALTER TABLE SHIP
   9      ) 
  10  ;
 
-Table SHIP altered.
+Error starting at line : 401 in command -
+ALTER TABLE SHIP 
+    ADD CONSTRAINT country_ship_fk FOREIGN KEY 
+    ( 
+     country_code
+    ) 
+    REFERENCES COUNTRY 
+    ( 
+     country_code
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ITINERARY 
@@ -695,7 +1196,19 @@ SQL> ALTER TABLE ITINERARY
   9      ) 
  10  ;
 
-Table ITINERARY altered.
+Error starting at line : 412 in command -
+ALTER TABLE ITINERARY 
+    ADD CONSTRAINT cruise_itinerary_fk FOREIGN KEY 
+    ( 
+     cruise_id
+    ) 
+    REFERENCES CRUISE 
+    ( 
+     cruise_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE MANIFEST 
@@ -709,7 +1222,19 @@ SQL> ALTER TABLE MANIFEST
   9      ) 
  10  ;
 
-Table MANIFEST altered.
+Error starting at line : 423 in command -
+ALTER TABLE MANIFEST 
+    ADD CONSTRAINT cruise_manifest_fk FOREIGN KEY 
+    ( 
+     cruise_id
+    ) 
+    REFERENCES CRUISE 
+    ( 
+     cruise_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE SHIP 
@@ -723,7 +1248,19 @@ SQL> ALTER TABLE SHIP
   9      ) 
  10  ;
 
-Table SHIP altered.
+Error starting at line : 434 in command -
+ALTER TABLE SHIP 
+    ADD CONSTRAINT operator_ship_fk FOREIGN KEY 
+    ( 
+     operator_id
+    ) 
+    REFERENCES OPERATOR 
+    ( 
+     operator_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PASSENGER 
@@ -737,7 +1274,19 @@ SQL> ALTER TABLE PASSENGER
   9      ) 
  10  ;
 
-Table PASSENGER altered.
+Error starting at line : 445 in command -
+ALTER TABLE PASSENGER 
+    ADD CONSTRAINT passenger_gender_passenger_fk FOREIGN KEY 
+    ( 
+     gender_id
+    ) 
+    REFERENCES PASSENGER_GENDER 
+    ( 
+     gender_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE MANIFEST 
@@ -751,7 +1300,19 @@ SQL> ALTER TABLE MANIFEST
   9      ) 
  10  ;
 
-Table MANIFEST altered.
+Error starting at line : 456 in command -
+ALTER TABLE MANIFEST 
+    ADD CONSTRAINT passenger_manifest_fk FOREIGN KEY 
+    ( 
+     passenger_id
+    ) 
+    REFERENCES PASSENGER 
+    ( 
+     passenger_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE PASSENGER 
@@ -765,7 +1326,19 @@ SQL> ALTER TABLE PASSENGER
   9      ) 
  10  ;
 
-Table PASSENGER altered.
+Error starting at line : 467 in command -
+ALTER TABLE PASSENGER 
+    ADD CONSTRAINT passenger_passenger_fk FOREIGN KEY 
+    ( 
+     guardian_id
+    ) 
+    REFERENCES PASSENGER 
+    ( 
+     passenger_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE ITINERARY 
@@ -779,7 +1352,19 @@ SQL> ALTER TABLE ITINERARY
   9      ) 
  10  ;
 
-Table ITINERARY altered.
+Error starting at line : 478 in command -
+ALTER TABLE ITINERARY 
+    ADD CONSTRAINT port_itinerary_fk FOREIGN KEY 
+    ( 
+     port_code
+    ) 
+    REFERENCES PORT 
+    ( 
+     port_code
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE CABIN 
@@ -793,7 +1378,19 @@ SQL> ALTER TABLE CABIN
   9      ) 
  10  ;
 
-Table CABIN altered.
+Error starting at line : 489 in command -
+ALTER TABLE CABIN 
+    ADD CONSTRAINT ship_cabin_fk FOREIGN KEY 
+    ( 
+     ship_id
+    ) 
+    REFERENCES SHIP 
+    ( 
+     ship_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> ALTER TABLE CRUISE 
@@ -807,7 +1404,19 @@ SQL> ALTER TABLE CRUISE
   9      ) 
  10  ;
 
-Table CRUISE altered.
+Error starting at line : 500 in command -
+ALTER TABLE CRUISE 
+    ADD CONSTRAINT ship_cruise_fk FOREIGN KEY 
+    ( 
+     ship_id
+    ) 
+    REFERENCES SHIP 
+    ( 
+     ship_id
+    )
+Error report -
+ORA-17008: Closed connection
+https://docs.oracle.com/error-help/db/ora-17008/
 
 SQL> 
 SQL> 
@@ -856,4 +1465,4 @@ SQL> --
 SQL> -- ERRORS                                   0
 SQL> -- WARNINGS                                 0
 SQL> 
-SQL> SPOOL off
+SQL> SPOOL OFF

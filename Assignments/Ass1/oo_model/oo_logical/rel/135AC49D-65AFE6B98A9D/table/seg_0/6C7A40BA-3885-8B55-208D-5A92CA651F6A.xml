@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0F1C57CE-F286-0460-48D1-3D1154B3F4DD" name="COUNTRY">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6C7A40BA-3885-8B55-208D-5A92CA651F6A" name="COUNTRY">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <generatorID>EFD03616-6762-DEF8-7323-9E28989D9370</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="country_code" id="FE02D7D1-9AF3-0032-4CC8-828AE1140F74">
+<Column name="country_code" id="5B652F97-6502-1621-8037-8E8D574B9071">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
 <generatorID>5E788C5F-8298-4B78-ED12-16C5403A1F20</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -21,9 +21,9 @@
 <ownDataTypeParameters>3,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="country_name" id="D0D82229-DAAA-86B1-480B-59838181AA40">
+<Column name="country_name" id="F15D5813-D40E-06D2-C7AA-1B63F5702192">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[country name]]></commentInRDBMS>
 <generatorID>DCCEFDC9-754E-2113-2B05-30FB8A3D1CD0</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -36,16 +36,16 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="657EB3AC-01C2-5128-608E-40014D7186C0" name="COUNTRY_PK">
+<ind_PK_UK id="20BE829A-7ED2-7A65-8111-F86DA99FF15C" name="COUNTRY_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <generatorID>F1A8A9A5-D213-776D-DE6F-1D0239543883</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="FE02D7D1-9AF3-0032-4CC8-828AE1140F74"/>
+<colUsage columnID="5B652F97-6502-1621-8037-8E8D574B9071"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

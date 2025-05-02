@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_1" id="4B5F5E5D-EA9F-BC58-F939-AA63C3F73FD0" name="SHIP">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="79B10E4D-8A28-869E-980B-FB8772AAA3C2" name="SHIP">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <generatorID>E7401286-92A0-1A4F-07FF-62A4291BAA92</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="ship_id" id="D66D446B-6202-6945-1CE3-32E8DF2C7472">
+<Column name="ship_id" id="76DFA3F5-76E3-5FF0-7BA8-F36F698921C8">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[ship number]]></commentInRDBMS>
 <generatorID>4A5E6B2E-8F93-829E-A07D-9F808F97BA63</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -21,9 +21,9 @@
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="ship_name" id="3F6579CE-6C0D-3D72-92A4-F66F4F65B5A3">
+<Column name="ship_name" id="690AE975-527F-6901-8D72-0939A65669C3">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[ship name]]></commentInRDBMS>
 <generatorID>F1049E76-1573-D657-DA79-FAD183AC5099</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -34,9 +34,9 @@
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="ship_commisioned" id="B50280DC-45DE-0DF8-44AB-FCB85BC515E2">
+<Column name="ship_commisioned" id="4A044C31-BB0A-DBCA-753F-042C14977A00">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[the date of the ship being commisioned]]></commentInRDBMS>
 <generatorID>196D865F-6ACC-24EE-094C-78DEA8660831</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -46,9 +46,9 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="ship_tonnage" id="1382AA8B-AE9E-F5FD-409C-9711B0C2FA40">
+<Column name="ship_tonnage" id="5FE4614D-AC31-64E5-5CA1-886A460652F4">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[the ship tonnage]]></commentInRDBMS>
 <generatorID>128E55CE-ADFE-5459-E380-D6E36D713B6B</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -60,9 +60,9 @@
 <ownDataTypeParameters>,8,2</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="ship_capacity" id="CB14F1A3-9CFE-1F0A-FF12-3F9C436350D3">
+<Column name="ship_capacity" id="EB82D755-B83E-2189-4D77-52F27C6881C5">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[the maximum capacity of the ship]]></commentInRDBMS>
 <generatorID>B9D2CD6B-4FC6-75BD-427E-0EAD04E89A35</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -73,9 +73,9 @@
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="operator_id" id="1BF45793-533E-1404-6F13-19D68232B273">
+<Column name="operator_id" id="29BE8E2E-CE51-D32C-5F52-D4BA5A6CCEC5">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[operator number]]></commentInRDBMS>
 <generatorID>709EACDE-9D2B-74AF-2DAF-06A4C8F51153</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -87,12 +87,12 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="5B199715-98F5-9E85-4C05-A6B8A0E94E4C" referredColumn="9457C086-7120-FEF8-0E28-E4C5F0B83424"/>
+<colAssociation fkAssociation="D773D029-6222-C2EE-9B40-522B4B86F184" referredColumn="457A6436-D450-43BC-1AED-49A9A910790D"/>
 </associations>
 </Column>
-<Column name="country_code" id="42E52FAD-DFA4-64F4-DA49-7383947BC415">
+<Column name="country_code" id="05419B26-184F-6D37-FA0F-30B3F70B3D7B">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
 <generatorID>23EE8ECE-52E0-EA1B-14D9-7EFABB7E111D</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -104,43 +104,43 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="577407C3-3073-B543-0AE9-774BEB0747D1" referredColumn="FE02D7D1-9AF3-0032-4CC8-828AE1140F74"/>
+<colAssociation fkAssociation="F3AE0BC5-3E48-8EC3-DB7E-9222680A3F64" referredColumn="5B652F97-6502-1621-8037-8E8D574B9071"/>
 </associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="5BAFEDDF-A75F-BC26-1744-BC9E4D49CEB0" name="SHIP_PK">
+<ind_PK_UK id="69641BCA-E44C-7A3E-55D6-AB6DB5F35646" name="SHIP_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <generatorID>204F69E2-038E-869D-DA1C-DACEBEC81D3D</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="D66D446B-6202-6945-1CE3-32E8DF2C7472"/>
+<colUsage columnID="76DFA3F5-76E3-5FF0-7BA8-F36F698921C8"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="888A681D-7FC5-593F-FE79-85A9DE9DE4E5" name="country_ship_fk">
+<ind_PK_UK id="F09BB1D8-7910-6DFE-8A59-3496CFA03A96" name="country_ship_fk">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:37 UTC</createdTime>
 <generatorID>51B7F4F6-8111-0B3B-889A-D5AF43FA58AA</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="42E52FAD-DFA4-64F4-DA49-7383947BC415"/>
+<colUsage columnID="05419B26-184F-6D37-FA0F-30B3F70B3D7B"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="FD825B79-192F-C797-8CFC-AE0E435BFD20" name="operator_ship_fk">
+<ind_PK_UK id="C38A28EB-A9B9-99C8-466E-0F60EEC73039" name="operator_ship_fk">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:37 UTC</createdTime>
 <generatorID>C6C55106-D4F6-7970-EC3E-59774EB1F007</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="1BF45793-533E-1404-6F13-19D68232B273"/>
+<colUsage columnID="29BE8E2E-CE51-D32C-5F52-D4BA5A6CCEC5"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

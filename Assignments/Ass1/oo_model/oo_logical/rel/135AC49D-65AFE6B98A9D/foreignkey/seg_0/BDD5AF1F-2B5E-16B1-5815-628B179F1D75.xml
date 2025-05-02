@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BDD5AF1F-2B5E-16B1-5815-628B179F1D75" containerWithKeyObject="B033665B-FAD6-3FD5-6F9D-459BD0C6C1DE" localFKIndex="CD368CE0-6964-8B3C-C838-70B94329E915" name="passenger_gender_passenger_fk">
+<createdBy>HP</createdBy>
+<createdTime>2025-05-02 04:06:37 UTC</createdTime>
+<generatorID>1001B83F-5955-070F-DCA5-0B540055E06E</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>PASSENGER_GENDER</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F8BDEFC4-3E9D-058A-B8D6-A71528AF614C</referredTableID>
+<keyObject>A5B0841A-4205-EB6C-C96B-E8628555E2DE</keyObject>
+<referredKeyID>A5B0841A-4205-EB6C-C96B-E8628555E2DE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>gender_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

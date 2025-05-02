@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A5DE5FB0-FB66-97B8-848E-EE92EE85A771" name="CABIN">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F229B688-042A-814C-1DB0-C74E59310602" name="CABIN">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <generatorID>FF7D98ED-9FE6-F084-C1B9-34EFB1795155</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="ship_id" id="28C64CCA-A128-E1C5-A053-F694799E14DF">
+<Column name="ship_id" id="D9CB688B-8B8E-F227-832E-AFE0323962AD">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[ship number]]></commentInRDBMS>
 <generatorID>E2DF0227-6FA9-E3B8-780E-38F07D8465BF</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -22,12 +22,12 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="4D3EDDCD-C5A7-FBC1-B6EA-FDEBBF0FAFFA" referredColumn="D66D446B-6202-6945-1CE3-32E8DF2C7472"/>
+<colAssociation fkAssociation="3747425F-E01C-64E9-5070-D22A5D4AEEF4" referredColumn="76DFA3F5-76E3-5FF0-7BA8-F36F698921C8"/>
 </associations>
 </Column>
-<Column name="cabin_id" id="9EF1BC39-2136-C76D-6E4A-7841725C7AAD">
+<Column name="cabin_id" id="3897B3E9-0003-08CB-C400-8729C91C9B30">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[cabin number]]></commentInRDBMS>
 <generatorID>C646A453-7FA9-13E2-BC2D-9976A75F3A6D</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -38,9 +38,9 @@
 <ownDataTypeParameters>7,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="cabin_class" id="4B716748-BF42-9E3E-2970-8DD3AC7410E3">
+<Column name="cabin_class" id="1B5986F5-F846-3A87-048D-4E3F318FDD17">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[cabin class includes interior(I), ocean view(O), balcony(B) and suite(S)]]></commentInRDBMS>
 <generatorID>02C0731D-77D7-2AB7-C4B3-7517D62BAE6A</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -58,9 +58,9 @@
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="cabin_capacity" id="51A53BCE-8DA8-6DBD-7149-1C70C978128A">
+<Column name="cabin_capacity" id="5507167B-2F70-7B69-61B9-A16391F2F7C4">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <commentInRDBMS><![CDATA[cabin sleeping capacity]]></commentInRDBMS>
 <generatorID>A69AFF27-19FE-B90B-88FA-26560592A8A2</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -73,28 +73,28 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="5F9686A5-0C87-C622-16F1-0D0A6174B550" name="CABIN_PK">
+<ind_PK_UK id="06CDAB68-0779-88C9-B532-FEFDAB501F57" name="CABIN_PK">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:36 UTC</createdTime>
 <generatorID>D1391D7B-0AC7-1B6B-5B48-6AE0A655F17A</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="9EF1BC39-2136-C76D-6E4A-7841725C7AAD"/>
-<colUsage columnID="28C64CCA-A128-E1C5-A053-F694799E14DF"/>
+<colUsage columnID="3897B3E9-0003-08CB-C400-8729C91C9B30"/>
+<colUsage columnID="D9CB688B-8B8E-F227-832E-AFE0323962AD"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="1BCBEEB6-FBFF-C87D-01D3-CB73DFA0D1D3" name="ship_cabin_fk">
+<ind_PK_UK id="9FBFC6ED-5AB8-D128-2A48-E9CF56CC986D" name="ship_cabin_fk">
 <createdBy>HP</createdBy>
-<createdTime>2025-05-01 07:02:57 UTC</createdTime>
+<createdTime>2025-05-02 04:06:37 UTC</createdTime>
 <generatorID>EFD1BEBA-63DD-4CF8-781D-B3B0924037A1</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="28C64CCA-A128-E1C5-A053-F694799E14DF"/>
+<colUsage columnID="D9CB688B-8B8E-F227-832E-AFE0323962AD"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
