@@ -118,41 +118,7 @@ alter table entry add constraint entry_fk1 FOREIGN key(event_id)
 references event(event_id);
 
 --TEAM
-CREATE TABLE team (
-    team_id    NUMBER(3) NOT NULL,
-    team_name  VARCHAR(30) NOT NULL,
-    carn_date  DATE NOT NULL,
-    event_id   NUMBER(6) NOT NULL,
-    entry_no   NUMBER(5) NOT NULL
-);
 
-COMMENT ON COLUMN team.team_id IS
-    'Team identifier (unique)';
-
-COMMENT ON COLUMN team.team_name IS
-    'Team name';
-
-COMMENT ON COLUMN team.carn_date IS
-    'Carnival date for the team';
-
-COMMENT ON COLUMN team.event_id IS
-    'Event identifier (unique)';
-
-COMMENT ON COLUMN team.entry_no IS
-    'Entry number (unique only within an event)';
-
-/* Add TEAM constraints here */
-alter table team add constraint team_pk primary key(team_id)
-alter table team add constraint team_un UNIQUE(team_name, carn_date)
-
-alter table team add constraint team_fk1 FOREIGN key(carn_date)
-references carnival(carn_date);
-
-alter table team add constraint team_fk2 FOREIGN key(event_id)
-references event(event_id);
-
-alter table team add constraint team_fk3 FOREIGN key(entry_no)
-references entry(entry_no)
 
 
 -- Add all missing FK Constraints below here
