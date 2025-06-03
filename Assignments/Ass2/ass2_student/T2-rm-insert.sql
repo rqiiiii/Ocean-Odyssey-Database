@@ -1,8 +1,8 @@
 /*****PLEASE ENTER YOUR DETAILS BELOW*****/
 --T2-rm-insert.sql
 
---Student ID:
---Student Name:
+--Student ID: 33521204
+--Student Name: Gan Ruiqi
 
 /* Comments for your marker:
 
@@ -19,14 +19,889 @@
 -- =======================================
 
 
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (1,
+             'Alice',
+             'Tan',
+             'F',
+             TO_DATE('2000-03-15', 'YYYY-MM-DD'),
+             'alice.tan@example.com',
+             'Y',
+             '0123456789');
+
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (2,
+             'Nicholas',
+             'Ho',
+             'M',
+             TO_DATE('2003-05-11', 'YYYY-MM-DD'),
+             'nicHo@gmail.com',
+             'Y',
+             '0123201778');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (3,
+             'Qiaoxin',
+             'Ang',
+             'F',
+             TO_DATE('2004-10-30', 'YYYY-MM-DD'),
+             'qang@gmail.com',
+             'Y',
+             '0122201248');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (4,
+             'Jade',
+             'Siau',
+             'F',
+             TO_DATE('2004-03-17', 'YYYY-MM-DD'),
+             'jsiau@gmail.com',
+             'Y',
+             '0164207995');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (5,
+             'Chris',
+             'Chai',
+             'M',
+             TO_DATE('2004-01-06', 'YYYY-MM-DD'),
+             'cchai@gmail.com',
+             'Y',
+             '0163204182');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (6,
+             'Yunru',
+             'Liew',
+             'F',
+             TO_DATE('2004-07-10', 'YYYY-MM-DD'),
+             'yunliew@gmail.com',
+             'N',
+             '0174201120');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (7,
+             'Michael',
+             'Lee',
+             'M',
+             TO_DATE('1990-12-03', 'YYYY-MM-DD'),
+             'michaellee@gmail.com',
+             'N',
+             '0192207897');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (8,
+             'Jacob',
+             'Tan',
+             'M',
+             TO_DATE('1985-04-15', 'YYYY-MM-DD'),
+             'jacobtan@gmail.com',
+             'N',
+             '0104201101');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (9,
+             'Emily',
+             'Anderson',
+             'F',
+             TO_DATE('1991-12-01', 'YYYY-MM-DD'),
+             'emilyanderson@gmail.com',
+             'N',
+             '0131641954');
+
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (10,
+             'Sarah',
+             'Evans',
+             'F',
+             TO_DATE('1995-08-31', 'YYYY-MM-DD'),
+             'evansarah@gmail.com',
+             'N',
+             '0168204156');
+
+INSERT INTO competitor(
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    )VALUES (11,
+             'Daniel', 
+             'Ng', 
+             'M', 
+             TO_DATE('2002-09-22', 'YYYY-MM-DD'), 
+             'danielng@gmail.com', 
+             'Y', 
+             '0128231123');
+
+
+INSERT INTO competitor(
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    ) VALUES (12,
+              'Mei',
+              'Wong', 
+              'F', 
+              TO_DATE('2003-02-19', 'YYYY-MM-DD'), 
+              'meiwong@gmail.com', 
+              'Y', 
+              '0112311222');
+
+INSERT INTO competitor(
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    ) VALUES (13, 
+          'Liam',
+          'Chong', 
+          'M',
+          TO_DATE('1999-06-10', 'YYYY-MM-DD'), 
+          'liamchong@gmail.com', 
+          'N', 
+          '0183004123');
+
+INSERT INTO competitor(
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    ) VALUES (14, 
+              'Sophia', 
+              'Lim', 
+              'F', 
+              TO_DATE('2001-01-25', 'YYYY-MM-DD'), 
+              'sophialim@gmail.com', 
+              'Y', 
+              '0121236789');
+
+INSERT INTO competitor(
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+    ) VALUES (15, 
+              'Jason', 
+              'Teh', 
+              'M', 
+              TO_DATE('1998-11-30', 'YYYY-MM-DD'), 
+              'jasonteh@gmail.com', 
+              'N', 
+              '0178890023');
+
 
 -- =======================================
 -- ENTRY
 -- =======================================
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    )VALUES (1, 
+             1,
+             TO_DATE('08:00:00', 'HH24:MI:SS'),
+             TO_DATE('08:40:21', 'HH24:MI:SS'),
+             TO_DATE('00:40:21', 'HH24:MI:SS'),
+             1,
+             null,
+             3);
+
+INSERT INTO entry (
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    )VALUES (9, 
+             1,
+             TO_DATE('08:00:00', 'HH24:MI:SS'),
+             TO_DATE('10:33:34', 'HH24:MI:SS'),
+             TO_DATE('02:33:34', 'HH24:MI:SS'),
+             4,
+             null,
+             2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (5, 
+              1,  
+              TO_DATE('08:00:00', 'HH24:MI:SS'), 
+              TO_DATE('08:22:14', 'HH24:MI:SS'), 
+              TO_DATE('00:22:14', 'HH24:MI:SS'),
+              4,
+              null,
+              1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (2, 
+              1,  
+              TO_DATE('08:30:00', 'HH24:MI:SS'), 
+              TO_DATE('09:12:11', 'HH24:MI:SS'), 
+              TO_DATE('00:42:11', 'HH24:MI:SS'),
+              3,
+              null,
+              2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (9, 
+              2,  
+              TO_DATE('08:00:00', 'HH24:MI:SS'), 
+              TO_DATE('11:21:11', 'HH24:MI:SS'), 
+              TO_DATE('03:21:11', 'HH24:MI:SS'),
+              3,
+              null,
+              2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (1, 
+              2,  
+              TO_DATE('08:30:00', 'HH24:MI:SS'), 
+              TO_DATE('09:21:34', 'HH24:MI:SS'),
+              TO_DATE('00:51:34', 'HH24:MI:SS'),
+              6,
+              null,
+              4);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (5, 
+              2,  
+              TO_DATE('08:00:00', 'HH24:MI:SS'), 
+              TO_DATE('10:42:21', 'HH24:MI:SS'), 
+              TO_DATE('02:42:21', 'HH24:MI:SS'),
+              3,
+              null,
+              2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (1, 
+              3,  
+              TO_DATE('09:30:00', 'HH24:MI:SS'), 
+              TO_DATE('09:58:51', 'HH24:MI:SS'), 
+              TO_DATE('00:28:51', 'HH24:MI:SS'),
+              2,
+              null,
+              2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+    ) VALUES (1, 
+              4,  
+              TO_DATE('09:30:00', 'HH24:MI:SS'), 
+              TO_DATE('09:58:51', 'HH24:MI:SS'),
+              TO_DATE('00:28:51', 'HH24:MI:SS'),
+              11,
+              null,
+              1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (2, 
+          2,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:47:42', 'HH24:MI:SS'), 
+          TO_DATE('01:17:42', 'HH24:MI:SS'),
+          5,
+          null,
+          3);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (4, 
+          1,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:59:28', 'HH24:MI:SS'), 
+          TO_DATE('01:29:28', 'HH24:MI:SS'),
+          6,
+          null,
+          1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (6, 
+          1,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:57:15', 'HH24:MI:SS'), 
+          TO_DATE('00:27:15', 'HH24:MI:SS'),
+          7,
+          null,
+          3);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (7, 
+          1,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:59:48', 'HH24:MI:SS'), 
+          TO_DATE('00:29:48', 'HH24:MI:SS'),
+          8,
+          null,
+          1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (6, 
+          2,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:03:12', 'HH24:MI:SS'), 
+          TO_DATE('00:33:12', 'HH24:MI:SS'),
+          9,
+          null,
+          4);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (2, 
+          3,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:37:18', 'HH24:MI:SS'), 
+          TO_DATE('01:07:18', 'HH24:MI:SS'),
+          10,
+          null,
+          1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (5, 
+          3,  
+          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('11:18:14', 'HH24:MI:SS'), 
+          TO_DATE('03:18:14', 'HH24:MI:SS'),
+          11,
+          null,
+          3);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (9, 
+          3,  
+          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('10:57:36', 'HH24:MI:SS'), 
+          TO_DATE('03:57:36', 'HH24:MI:SS'), 
+          12,
+          null,
+          2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (4, 
+          2,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:27:59', 'HH24:MI:SS'), 
+          TO_DATE('00:57:59', 'HH24:MI:SS'),
+          13,
+          null,
+          4);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (6, 
+          3,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:02:17', 'HH24:MI:SS'), 
+          TO_DATE('00:32:17', 'HH24:MI:SS'),
+          14,
+          null,
+          1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (4, 
+          3,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:02:17', 'HH24:MI:SS'), 
+          TO_DATE('00:32:17', 'HH24:MI:SS'),
+          8,
+          null,
+          3);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (9, 
+          4,  
+          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('10:54:48', 'HH24:MI:SS'), 
+          TO_DATE('02:54:48', 'HH24:MI:SS'),
+          1,
+          null,
+          2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (2, 
+          4,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:28:27', 'HH24:MI:SS'), 
+          TO_DATE('00:58:27', 'HH24:MI:SS'),
+          12,
+          null,
+          1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (2, 
+          5,  
+          null, 
+          null, 
+          null,
+          12,
+          null,
+          2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (5, 
+          4,  
+          null, 
+          null, 
+          null,
+          2,
+          null,
+          4);
 
 
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (6, 
+          4,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:51:16', 'HH24:MI:SS'), 
+          TO_DATE('00:21:16', 'HH24:MI:SS'),
+          2,
+          null,
+          2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (2, 
+          6,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:07:54', 'HH24:MI:SS'), 
+          TO_DATE('00:37:54', 'HH24:MI:SS'),
+          8,
+          null,
+          3);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (4, 
+          4,  
+          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('09:41:02', 'HH24:MI:SS'), 
+          TO_DATE('01:11:02', 'HH24:MI:SS'),
+          1,
+          null,
+          2);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (9, 
+          5,  
+          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('11:11:13', 'HH24:MI:SS'), 
+          TO_DATE('03:11:13', 'HH24:MI:SS'),
+          11,
+          null,
+          1);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (5, 
+          5,  
+          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('11:04:11', 'HH24:MI:SS'), 
+          TO_DATE('03:04:11', 'HH24:MI:SS'),
+          2,
+          null,
+          4);
+
+INSERT INTO entry(
+    event_id,
+    entry_no,
+    entry_starttime,
+    entry_finishtime,
+    entry_elapsedtime,
+    comp_no,
+    team_id,
+    char_id
+) VALUES (9, 
+          6,  
+          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('11:19:34', 'HH24:MI:SS'), 
+          TO_DATE('03:19:34', 'HH24:MI:SS'),
+          14,
+          null,
+          1);
 
 -- =======================================
 -- TEAM
 -- =======================================
+INSERT INTO team (
+    team_id,
+    team_name,
+    carn_date,
+    event_id,
+    entry_no
+    )VALUES (1,
+             'Miles of Smiles',
+             TO_DATE('2024-09-22', 'YYYY-MM-DD'),
+             1,
+             1);
 
+INSERT INTO team (
+    team_id,
+    team_name,
+    carn_date,
+    event_id,
+    entry_no
+    )VALUES (2,
+             'Chasing Dreams',
+             TO_DATE('2024-09-22', 'YYYY-MM-DD'),
+             2,
+             5);
+
+INSERT INTO team (
+    team_id,
+    team_name,
+    carn_date,
+    event_id,
+    entry_no
+    )VALUES (3,
+             'Road Runners',
+             TO_DATE('2024-10-05', 'YYYY-MM-DD'),
+             5,
+             1);
+
+INSERT INTO team (
+    team_id,
+    team_name,
+    carn_date,
+    event_id,
+    entry_no
+    )VALUES (4,
+             'Road Runners',
+             TO_DATE('2025-02-02', 'YYYY-MM-DD'),
+             9,
+             3);
+
+
+UPDATE entry
+SET team_id = 1
+WHERE entry_no = 1 AND event_id = 1;
+
+UPDATE entry
+SET team_id = 2
+WHERE entry_no = 2 AND event_id = 5;
+
+UPDATE entry
+SET team_id = 3
+WHERE entry_no = 1  AND event_id = 4;
+
+UPDATE entry
+SET team_id = 4
+WHERE entry_no = 4 AND event_id = 9;
+
+COMMIT;
