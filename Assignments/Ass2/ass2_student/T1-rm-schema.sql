@@ -64,7 +64,7 @@ COMMENT ON COLUMN competitor.comp_phone IS
 
 /* Add COMPETITOR constraints here */
 alter table competitor add constraint chk_compgender CHECK(comp_gender IN ('M','F','U'));
-alter table competitor add constraint chk_compunistatus CHECK(comp_unistatus IN ('Y','N'))
+alter table competitor add constraint chk_compunistatus CHECK(comp_unistatus IN ('Y','N'));
 alter table competitor add constraint competitor_pk PRIMARY key(comp_no);
 alter table competitor add CONSTRAINT competitor_un UNIQUE(comp_email, comp_phone);
 
@@ -107,18 +107,6 @@ COMMENT ON COLUMN entry.char_id IS
 /* Add ENTRY constraints here */
 alter table entry add constraint entry_pk primary key(event_id, entry_no);
 
-alter table entry add constraint entry_fk1 FOREIGN key(comp_no)
-references competitor(comp_no);
-
-alter table entry add constraint entry_fk2 FOREIGN key(team_id)
-references team(team_id);
-
-alter table entry add constraint entry_fk3 FOREIGN key(char_id)
-references charity(char_id);
-
-alter table entry add constraint entry_fk4 FOREIGN key(event_id)
-references event(event_id);
-
 --TEAM
 CREATE TABLE team (
     team_id    NUMBER(3) NOT NULL,
@@ -144,17 +132,26 @@ COMMENT ON COLUMN team.entry_no IS
     'Entry number (unique only within an event)';
 
 /* Add TEAM constraints here */
-alter table team add constraint team_pk primary key(team_id)
-alter table team add constraint team_un UNIQUE(team_name, carn_date)
+alter table team add constraint team_pk primary key(team_id);
+alter table team add constraint team_un UNIQUE(team_name, carn_date);
+
+
+
+-- Add all missing FK Constraints below here
+alter table entry add constraint entry_fk1 FOREIGN key(comp_no)
+references competitor(comp_no);
+
+alter table entry add constraint entry_fk2 FOREIGN key(team_id)
+references team(team_id);
+
+alter table entry add constraint entry_fk3 FOREIGN key(char_id)
+references charity(char_id);
+
+alter table entry add constraint entry_fk4 FOREIGN key(event_id)
+references event(event_id);
 
 alter table team add constraint team_fk1 FOREIGN key(carn_date)
 references carnival(carn_date);
 
--- alter table team add constraint team_fk2 FOREIGN key(event_id)
--- references event(event_id);
-
-alter table team add constraint team_fk3 FOREIGN key(event_id, entry_no)
-references entry(event_id, entry_no)
-
-
--- Add all missing FK Constraints below here
+alter table team add constraint team_fk2 FOREIGN key(event_id, entry_no)
+references entry(event_id, entry_no);
