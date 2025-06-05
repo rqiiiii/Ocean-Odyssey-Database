@@ -887,7 +887,7 @@ INSERT INTO team (
              9,
              3);
 
-
+/* Update Group Leader */
 UPDATE entry
 SET team_id = 1
 WHERE entry_no = 1 AND event_id = 1;
@@ -903,5 +903,42 @@ WHERE entry_no = 1  AND event_id = 4;
 UPDATE entry
 SET team_id = 4
 WHERE entry_no = 4 AND event_id = 9;
+
+/*
+Update Group Member
+*/
+UPDATE entry
+SET team_id = 1
+WHERE entry_no = 1 AND event_id = 2;
+
+UPDATE entry
+SET team_id = 1
+WHERE entry_no = 2 AND event_id = 1;
+
+UPDATE entry
+SET team_id = 1
+WHERE entry_no = 2 AND event_id = 2;
+
+UPDATE entry
+SET team_id = 2
+WHERE entry_no = 1 AND event_id = 5;
+
+UPDATE entry
+SET team_id = 2
+WHERE entry_no = 3 AND event_id = 4;
+
+UPDATE entry
+SET team_id = 2
+WHERE entry_no = 4 AND event_id = 4;
+
+
+UPDATE entry
+SET team_id = 3
+WHERE entry_no = 2 AND event_id = 4;
+
+UPDATE entry
+SET team_id = 4
+WHERE entry_no = 1 AND event_id = 9;
+
 
 COMMIT;
