@@ -306,9 +306,9 @@ INSERT INTO entry(
     char_id
     )VALUES (1, 
              1,
-             TO_DATE('08:00:00', 'HH24:MI:SS'),
+             TO_DATE('08:01:33', 'HH24:MI:SS'),
              TO_DATE('08:40:21', 'HH24:MI:SS'),
-             TO_DATE('00:40:21', 'HH24:MI:SS'),
+             TO_DATE('00:38:48', 'HH24:MI:SS'),
              1,
              null,
              3);
@@ -324,9 +324,9 @@ INSERT INTO entry (
     char_id
     )VALUES (9, 
              1,
-             TO_DATE('08:00:00', 'HH24:MI:SS'),
+             TO_DATE('08:02:11', 'HH24:MI:SS'),
              TO_DATE('10:33:34', 'HH24:MI:SS'),
-             TO_DATE('02:33:34', 'HH24:MI:SS'),
+             TO_DATE('02:31:23', 'HH24:MI:SS'),
              4,
              null,
              2);
@@ -342,9 +342,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (5, 
               1,  
-              TO_DATE('08:00:00', 'HH24:MI:SS'), 
-              TO_DATE('08:22:14', 'HH24:MI:SS'), 
-              TO_DATE('00:22:14', 'HH24:MI:SS'),
+              TO_DATE('08:01:49', 'HH24:MI:SS'), 
+              TO_DATE('10:22:14', 'HH24:MI:SS'), 
+              TO_DATE('02:20:25', 'HH24:MI:SS'),
               4,
               null,
               1);
@@ -360,9 +360,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (2, 
               1,  
-              TO_DATE('08:30:00', 'HH24:MI:SS'), 
+              TO_DATE('08:31:16', 'HH24:MI:SS'), 
               TO_DATE('09:12:11', 'HH24:MI:SS'), 
-              TO_DATE('00:42:11', 'HH24:MI:SS'),
+              TO_DATE('00:40:55', 'HH24:MI:SS'),
               3,
               null,
               2);
@@ -378,9 +378,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (9, 
               2,  
-              TO_DATE('08:00:00', 'HH24:MI:SS'), 
+              TO_DATE('08:02:21', 'HH24:MI:SS'), 
               TO_DATE('11:21:11', 'HH24:MI:SS'), 
-              TO_DATE('03:21:11', 'HH24:MI:SS'),
+              TO_DATE('03:18:50', 'HH24:MI:SS'),
               3,
               null,
               2);
@@ -396,9 +396,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (1, 
               2,  
-              TO_DATE('08:30:00', 'HH24:MI:SS'), 
+              TO_DATE('08:30:50', 'HH24:MI:SS'), 
               TO_DATE('09:21:34', 'HH24:MI:SS'),
-              TO_DATE('00:51:34', 'HH24:MI:SS'),
+              TO_DATE('00:50:44', 'HH24:MI:SS'),
               6,
               null,
               4);
@@ -414,9 +414,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (5, 
               2,  
-              TO_DATE('08:00:00', 'HH24:MI:SS'), 
+              TO_DATE('08:02:25', 'HH24:MI:SS'), 
               TO_DATE('10:42:21', 'HH24:MI:SS'), 
-              TO_DATE('02:42:21', 'HH24:MI:SS'),
+              TO_DATE('02:39:56', 'HH24:MI:SS'),
               3,
               null,
               2);
@@ -432,9 +432,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (1, 
               3,  
-              TO_DATE('09:30:00', 'HH24:MI:SS'), 
+              TO_DATE('09:31:51', 'HH24:MI:SS'), 
               TO_DATE('09:58:51', 'HH24:MI:SS'), 
-              TO_DATE('00:28:51', 'HH24:MI:SS'),
+              TO_DATE('00:27:00', 'HH24:MI:SS'),
               2,
               null,
               2);
@@ -450,9 +450,9 @@ INSERT INTO entry(
     char_id
     ) VALUES (1, 
               4,  
-              TO_DATE('09:30:00', 'HH24:MI:SS'), 
+              TO_DATE('09:31:53', 'HH24:MI:SS'), 
               TO_DATE('09:58:51', 'HH24:MI:SS'),
-              TO_DATE('00:28:51', 'HH24:MI:SS'),
+              TO_DATE('00:26:58', 'HH24:MI:SS'),
               11,
               null,
               1);
@@ -468,9 +468,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (2, 
           2,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:32:17', 'HH24:MI:SS'), 
           TO_DATE('09:47:42', 'HH24:MI:SS'), 
-          TO_DATE('01:17:42', 'HH24:MI:SS'),
+          TO_DATE('01:15:25', 'HH24:MI:SS'),
           5,
           null,
           3);
@@ -486,9 +486,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (4, 
           1,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:32:31', 'HH24:MI:SS'), 
           TO_DATE('09:59:28', 'HH24:MI:SS'), 
-          TO_DATE('01:29:28', 'HH24:MI:SS'),
+          TO_DATE('01:26:57', 'HH24:MI:SS'),
           6,
           null,
           1);
@@ -504,9 +504,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (6, 
           1,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:02', 'HH24:MI:SS'), 
           TO_DATE('08:57:15', 'HH24:MI:SS'), 
-          TO_DATE('00:27:15', 'HH24:MI:SS'),
+          TO_DATE('00:26:13', 'HH24:MI:SS'),
           7,
           null,
           3);
@@ -522,9 +522,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (7, 
           1,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:00', 'HH24:MI:SS'), 
           TO_DATE('08:59:48', 'HH24:MI:SS'), 
-          TO_DATE('00:29:48', 'HH24:MI:SS'),
+          TO_DATE('00:28:48', 'HH24:MI:SS'),
           8,
           null,
           1);
@@ -540,9 +540,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (6, 
           2,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:07', 'HH24:MI:SS'), 
           TO_DATE('09:03:12', 'HH24:MI:SS'), 
-          TO_DATE('00:33:12', 'HH24:MI:SS'),
+          TO_DATE('00:32:05', 'HH24:MI:SS'),
           9,
           null,
           4);
@@ -558,9 +558,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (2, 
           3,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:30:50', 'HH24:MI:SS'), 
           TO_DATE('09:37:18', 'HH24:MI:SS'), 
-          TO_DATE('01:07:18', 'HH24:MI:SS'),
+          TO_DATE('01:06:28', 'HH24:MI:SS'),
           10,
           null,
           1);
@@ -576,9 +576,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (5, 
           3,  
-          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('08:02:12', 'HH24:MI:SS'), 
           TO_DATE('11:18:14', 'HH24:MI:SS'), 
-          TO_DATE('03:18:14', 'HH24:MI:SS'),
+          TO_DATE('03:16:02', 'HH24:MI:SS'),
           11,
           null,
           3);
@@ -594,9 +594,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (9, 
           3,  
-          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('08:01:13', 'HH24:MI:SS'), 
           TO_DATE('10:57:36', 'HH24:MI:SS'), 
-          TO_DATE('03:57:36', 'HH24:MI:SS'), 
+          TO_DATE('02:56:23', 'HH24:MI:SS'), 
           12,
           null,
           2);
@@ -612,9 +612,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (4, 
           2,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:14', 'HH24:MI:SS'), 
           TO_DATE('09:27:59', 'HH24:MI:SS'), 
-          TO_DATE('00:57:59', 'HH24:MI:SS'),
+          TO_DATE('00:56:45', 'HH24:MI:SS'),
           13,
           null,
           4);
@@ -630,9 +630,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (6, 
           3,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:30:41', 'HH24:MI:SS'), 
           TO_DATE('09:02:17', 'HH24:MI:SS'), 
-          TO_DATE('00:32:17', 'HH24:MI:SS'),
+          TO_DATE('00:31:36', 'HH24:MI:SS'),
           14,
           null,
           1);
@@ -648,9 +648,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (4, 
           3,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:06', 'HH24:MI:SS'), 
           TO_DATE('09:02:17', 'HH24:MI:SS'), 
-          TO_DATE('00:32:17', 'HH24:MI:SS'),
+          TO_DATE('00:31:11', 'HH24:MI:SS'),
           8,
           null,
           3);
@@ -666,9 +666,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (9, 
           4,  
-          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('08:01:24', 'HH24:MI:SS'), 
           TO_DATE('10:54:48', 'HH24:MI:SS'), 
-          TO_DATE('02:54:48', 'HH24:MI:SS'),
+          TO_DATE('02:53:24', 'HH24:MI:SS'),
           1,
           null,
           2);
@@ -684,9 +684,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (2, 
           4,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:02', 'HH24:MI:SS'), 
           TO_DATE('09:28:27', 'HH24:MI:SS'), 
-          TO_DATE('00:58:27', 'HH24:MI:SS'),
+          TO_DATE('00:57:25', 'HH24:MI:SS'),
           12,
           null,
           1);
@@ -739,9 +739,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (6, 
           4,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:51', 'HH24:MI:SS'), 
           TO_DATE('08:51:16', 'HH24:MI:SS'), 
-          TO_DATE('00:21:16', 'HH24:MI:SS'),
+          TO_DATE('00:19:25', 'HH24:MI:SS'),
           2,
           null,
           2);
@@ -757,9 +757,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (2, 
           6,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:31:37', 'HH24:MI:SS'), 
           TO_DATE('09:07:54', 'HH24:MI:SS'), 
-          TO_DATE('00:37:54', 'HH24:MI:SS'),
+          TO_DATE('00:36:17', 'HH24:MI:SS'),
           8,
           null,
           3);
@@ -775,9 +775,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (4, 
           4,  
-          TO_DATE('08:30:00', 'HH24:MI:SS'), 
+          TO_DATE('08:32:01', 'HH24:MI:SS'), 
           TO_DATE('09:41:02', 'HH24:MI:SS'), 
-          TO_DATE('01:11:02', 'HH24:MI:SS'),
+          TO_DATE('01:09:01', 'HH24:MI:SS'),
           1,
           null,
           2);
@@ -793,9 +793,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (9, 
           5,  
-          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('08:01:15', 'HH24:MI:SS'), 
           TO_DATE('11:11:13', 'HH24:MI:SS'), 
-          TO_DATE('03:11:13', 'HH24:MI:SS'),
+          TO_DATE('03:09:58', 'HH24:MI:SS'),
           11,
           null,
           1);
@@ -811,9 +811,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (5, 
           5,  
-          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('08:01:13', 'HH24:MI:SS'), 
           TO_DATE('11:04:11', 'HH24:MI:SS'), 
-          TO_DATE('03:04:11', 'HH24:MI:SS'),
+          TO_DATE('03:02:58', 'HH24:MI:SS'),
           2,
           null,
           4);
@@ -829,9 +829,9 @@ INSERT INTO entry(
     char_id
 ) VALUES (9, 
           6,  
-          TO_DATE('08:00:00', 'HH24:MI:SS'), 
+          TO_DATE('08:01:41', 'HH24:MI:SS'), 
           TO_DATE('11:19:34', 'HH24:MI:SS'), 
-          TO_DATE('03:19:34', 'HH24:MI:SS'),
+          TO_DATE('03:17:53', 'HH24:MI:SS'),
           14,
           null,
           1);
@@ -942,3 +942,5 @@ WHERE entry_no = 1 AND event_id = 9;
 
 
 COMMIT;
+
+
