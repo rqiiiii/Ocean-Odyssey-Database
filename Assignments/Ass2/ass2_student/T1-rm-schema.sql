@@ -66,7 +66,7 @@ COMMENT ON COLUMN competitor.comp_phone IS
 alter table competitor add constraint chk_compgender CHECK(comp_gender IN ('M','F','U'));
 alter table competitor add constraint chk_compunistatus CHECK(comp_unistatus IN ('Y','N'));
 alter table competitor add constraint competitor_pk PRIMARY key(comp_no);
-alter table competitor add CONSTRAINT competitor_un UNIQUE(comp_email, comp_phone);
+alter table competitor add CONSTRAINT competitor_uq UNIQUE(comp_email,comp_phone);
 
 --ENTRY
 CREATE TABLE entry (
@@ -106,6 +106,7 @@ COMMENT ON COLUMN entry.char_id IS
 
 /* Add ENTRY constraints here */
 alter table entry add constraint entry_pk primary key(event_id, entry_no);
+alter table entry add constraint chk_entry_no Check(entry_no > 0);
 
 --TEAM
 CREATE TABLE team (
@@ -133,25 +134,95 @@ COMMENT ON COLUMN team.entry_no IS
 
 /* Add TEAM constraints here */
 alter table team add constraint team_pk primary key(team_id);
-alter table team add constraint team_un UNIQUE(team_name, carn_date);
+alter table team add constraint team_nk UNIQUE(team_name, carn_date);
+/*check constraint for more than one in entry no*/
 
 
 
 -- Add all missing FK Constraints below here
-alter table entry add constraint entry_fk1 FOREIGN key(comp_no)
+alter table entry add constraint competitor_entry_fk FOREIGN key(comp_no)
 references competitor(comp_no);
 
-alter table entry add constraint entry_fk2 FOREIGN key(team_id)
+alter table entry add constraint team_entry_fk FOREIGN key(team_id)
 references team(team_id);
 
-alter table entry add constraint entry_fk3 FOREIGN key(char_id)
+alter table entry add constraint charity_entry_fk FOREIGN key(char_id)
 references charity(char_id);
 
-alter table entry add constraint entry_fk4 FOREIGN key(event_id)
+alter table entry add constraint event_entry_fk FOREIGN key(event_id)
 references event(event_id);
 
-alter table team add constraint team_fk1 FOREIGN key(carn_date)
+alter table team add constraint carnival_team_fk FOREIGN key(carn_date)
 references carnival(carn_date);
 
-alter table team add constraint team_fk2 FOREIGN key(event_id, entry_no)
+alter table team add constraint entry_team_fk FOREIGN key(event_id, entry_no)
 references entry(event_id, entry_no);
+
+
+-- SELECT * FROM competitor;
+-- SELECT * FROM entry;
+-- SELECT * FROM team;
+
+-- SELECT * FROM CARNIVAL;
+-- SELECT * FROM event;
+-- SELECT * FROM COMPETITOR;
+-- SELECT * FROM eventtype;
+-- SELECT * FROM charity;
+
+-- SELECT constraint_name, table_name, constraint_type
+-- FROM user_constraints
+-- WHERE table_name IN ('COMPETITOR', 'ENTRY', 'TEAM');
+
+-- -- Check constraints
+-- SELECT constraint_name, table_name, constraint_type
+-- FROM user_constraints
+-- WHERE table_name IN ('COMPETITOR', 'ENTRY', 'TEAM');
+
+-- SELECT constraint_name, table_name, constraint_type
+-- FROM user_constraints
+-- WHERE table_name IN ('CARNIVAL', 'CHARITY', 'EVENT','EVENTTYPE');
+
+
+
+-- SELECT
+--     username,
+--     sid,
+--     serial#,
+--     status,
+--     state,
+--     to_char(logon_time, 'MONdd hh24:mi') AS "Logon Time"
+-- FROM
+--     v$session
+-- WHERE
+--         type = 'USER'
+--     AND username = user
+--     AND upper(osuser)!= 'ORACLE'
+-- ORDER BY
+--     "Logon Time";
+
+
+-- DECLARE
+--     sid     NUMBER;
+--     serial# NUMBER;
+--     CURSOR inactive_sessions IS
+--     SELECT
+--         sid,
+--         serial#
+--     FROM
+--         v$session
+--     WHERE
+--         type = 'USER'
+--         AND username = user
+--         AND upper(osuser) != 'ORACLE'
+--         AND status = 'INACTIVE';
+-- BEGIN
+--     OPEN inactive_sessions;
+--     LOOP
+--         FETCH inactive_sessions INTO sid, serial#;
+--         EXIT WHEN inactive_sessions%notfound;
+--         kill_own_session(sid, serial#);
+--     END LOOP;
+
+--     CLOSE inactive_sessions;
+-- END;
+-- /
