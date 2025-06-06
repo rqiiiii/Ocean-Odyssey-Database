@@ -135,9 +135,6 @@ COMMENT ON COLUMN team.entry_no IS
 /* Add TEAM constraints here */
 alter table team add constraint team_pk primary key(team_id);
 alter table team add constraint team_nk UNIQUE(team_name, carn_date);
-/*check constraint for more than one in entry no*/
-
-
 
 -- Add all missing FK Constraints below here
 alter table entry add constraint competitor_entry_fk FOREIGN key(comp_no)

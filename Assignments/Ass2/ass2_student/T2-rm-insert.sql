@@ -887,6 +887,18 @@ INSERT INTO team (
              9,
              3);
 
+INSERT INTO team (
+    team_id,
+    team_name,
+    carn_date,
+    event_id,
+    entry_no
+    )VALUES (5,
+             'Road Runners',
+             TO_DATE('2024-09-22', 'YYYY-MM-DD'),
+             2,
+             3);
+
 /* Update Group Leader */
 UPDATE entry
 SET team_id = 1
@@ -904,6 +916,9 @@ UPDATE entry
 SET team_id = 4
 WHERE entry_no = 4 AND event_id = 9;
 
+UPDATE entry
+SET team_id = 5
+WHERE entry_no = 3 AND event_id = 2;
 /*
 Update Group Member
 */

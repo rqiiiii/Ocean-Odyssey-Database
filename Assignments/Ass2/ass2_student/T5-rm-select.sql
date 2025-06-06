@@ -83,40 +83,49 @@ ORDER BY et.eventtype_desc, co.comp_no;
 -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
+
 SELECT 
-    ca.carn_name, 
-    to_char(ca.carn_date, 'DD Mon YYYY') AS carnival_date, 
-    et.eventtype_desc, 
-    COUNT(en.event_id) AS number_of_entries,
+    ca.carn_name as "Carnival Name", 
+    to_char(ca.carn_date, 'DD Mon YYYY') AS "Carnival Date", 
+    et.eventtype_desc AS "Event Description", 
     CASE 
-        WHEN te.total_entries > 0 
-        THEN (COUNT(en.event_id) * 100.0) / te.total_entries
-        ELSE 0
-    END AS percentage_of_entries
+        WHEN COUNT(en.event_id) > 0 
+        THEN LPAD(TO_CHAR(COUNT(en.event_id)), 15, ' ')
+        ELSE 'Not offered'
+    END AS "Number of Entries",
+    CASE 
+        WHEN COUNT(en.event_id) > 0 AND te.total_entries > 0 
+        THEN LPAD(TO_CHAR(ROUND((COUNT(en.event_id) * 100.0) / te.total_entries, 2)), 20, ' ')
+        ELSE ' '
+    END AS "% of Carnival Entries"
 FROM carnival ca
-JOIN event ev ON ev.carn_date = ca.carn_date
-JOIN eventtype et ON ev.eventtype_code = et.eventtype_code
-LEFT JOIN entry en ON ev.event_id = en.event_id
-JOIN (
+CROSS JOIN eventtype et
+LEFT JOIN event ev 
+    ON ev.carn_date = ca.carn_date AND ev.eventtype_code = et.eventtype_code
+LEFT JOIN entry en 
+    ON ev.event_id = en.event_id
+LEFT JOIN (
     SELECT 
         ca2.carn_name,
         ca2.carn_date,
         COUNT(en2.event_id) AS total_entries
     FROM carnival ca2
-    JOIN event ev2 ON ev2.carn_date = ca2.carn_date
-    LEFT JOIN entry en2 ON ev2.event_id = en2.event_id
+    LEFT JOIN event ev2 
+        ON ev2.carn_date = ca2.carn_date
+    LEFT JOIN entry en2 
+        ON ev2.event_id = en2.event_id
     GROUP BY ca2.carn_name, ca2.carn_date
-) te ON te.carn_name = ca.carn_name AND te.carn_date = ca.carn_date
+) te 
+    ON te.carn_name = ca.carn_name AND te.carn_date = ca.carn_date
 GROUP BY 
     ca.carn_name, 
     ca.carn_date, 
     et.eventtype_desc, 
     te.total_entries
 ORDER BY 
-    ca.carn_name, 
-    carnival_date, 
-    et.eventtype_desc;
-
-
-
-
+    ca.carn_date, 
+    CASE 
+        WHEN COUNT(en.event_id) > 0 THEN 1
+        ELSE 0
+    END, 
+    et.eventtype_desc DESC;
