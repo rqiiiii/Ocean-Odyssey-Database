@@ -31,7 +31,7 @@ INSERT INTO competitor(
     ) VALUES (comp_no_seq.nextval,
               'Keith',
               'Rose', 
-              'F', 
+              'F',
               TO_DATE('2002-06-28', 'YYYY-MM-DD'), 
               'keirose@gmail.com', 
               'Y', 
@@ -118,7 +118,6 @@ SET team_id =
     from team
     where upper(team_name) = upper('Super Runners')
 )
-
 WHERE entry_no = 
 (
     Select entry_no
@@ -266,8 +265,6 @@ WHERE entry_no =
     Where upper(et.EVENTTYPE_DESC) = upper('10 km run')
     AND upper(ca.CARN_NAME) = upper('RM WINTER SERIES CAULFIELD 2025')
  );
-
-COMMIT;
 
 --(d)
 
