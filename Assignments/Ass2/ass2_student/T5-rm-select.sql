@@ -1,8 +1,8 @@
 /*****PLEASE ENTER YOUR DETAILS BELOW*****/
 --T5-rm-select.sql
 
---Student ID:
---Student Name:
+--Student ID: 33521204
+--Student Name: Gan Ruiqi
 
 
 /* Comments for your marker:

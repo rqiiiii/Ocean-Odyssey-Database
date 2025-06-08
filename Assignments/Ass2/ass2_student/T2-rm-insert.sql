@@ -5,10 +5,14 @@
 --Student Name: Gan Ruiqi
 
 /* Comments for your marker:
+Assumption:
+Marathons often exprience delays and do not start on timme due to various factors. For instance,
+a ceremony or speech that might take longer than planned, or large crowd of participants.
 
-
-
-
+AI Assistance Declaration:
+1. Tool Used: Chat gpt
+2. How I Used It: Generated the average time taken for each event.
+3. Modification: Made sure that the time given actually makes sense.
 */
 
 -- Task 2 Load the COMPETITOR, ENTRY and TEAM tables with your own
@@ -919,6 +923,7 @@ WHERE entry_no = 4 AND event_id = 9;
 UPDATE entry
 SET team_id = 5
 WHERE entry_no = 3 AND event_id = 2;
+
 /*
 Update Group Member
 */
@@ -946,7 +951,6 @@ UPDATE entry
 SET team_id = 2
 WHERE entry_no = 4 AND event_id = 4;
 
-
 UPDATE entry
 SET team_id = 3
 WHERE entry_no = 2 AND event_id = 4;
@@ -954,6 +958,10 @@ WHERE entry_no = 2 AND event_id = 4;
 UPDATE entry
 SET team_id = 4
 WHERE entry_no = 1 AND event_id = 9;
+
+UPDATE entry
+SET team_id = 5
+WHERE entry_no = 4 AND event_id = 1; 
 
 
 COMMIT;

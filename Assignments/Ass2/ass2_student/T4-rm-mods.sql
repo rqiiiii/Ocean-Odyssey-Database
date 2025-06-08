@@ -34,7 +34,6 @@ DROP TABLE entrycharity CASCADE CONSTRAINTS PURGE;
 DROP SEQUENCE entrycharity_id_seq;
 CREATE SEQUENCE entrycharity_id_seq START WITH 1 INCREMENT BY 1;
 
-
 CREATE TABLE entrycharity (
     entrycharity_id NUMBER(3) NOT NULL,
     entry_no NUMBER(5) NOT NULL,
@@ -82,7 +81,6 @@ FROM
 WHERE 
     char_id IS NOT NULL; 
 
-
 ALTER TABLE entry DROP COLUMN char_id;
 
 UPDATE entrycharity
@@ -95,14 +93,14 @@ WHERE entry_no =
     Where co.comp_phone = 0422412524
 )
 AND event_id = 
- (
+(
     Select event_id
     from event ev
     Join eventtype et on et.EVENTTYPE_CODE = ev.EVENTTYPE_CODE
     Join carnival ca on ca.carn_date = ev.carn_date
     Where upper(et.EVENTTYPE_DESC) = upper('5 km run')
     AND upper(ca.CARN_NAME) = upper('RM WINTER SERIES CAULFIELD 2025')
- )
+)
 AND char_id = 
 (
     SELECT char_id

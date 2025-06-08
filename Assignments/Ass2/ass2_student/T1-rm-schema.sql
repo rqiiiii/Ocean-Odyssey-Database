@@ -66,7 +66,7 @@ COMMENT ON COLUMN competitor.comp_phone IS
 alter table competitor add constraint chk_compgender CHECK(comp_gender IN ('M','F','U'));
 alter table competitor add constraint chk_compunistatus CHECK(comp_unistatus IN ('Y','N'));
 alter table competitor add constraint competitor_pk PRIMARY key(comp_no);
-alter table competitor add CONSTRAINT competitor_uq UNIQUE(comp_email,comp_phone);
+alter table competitor add constraint competitor_uq UNIQUE(comp_email,comp_phone);
 
 --ENTRY
 CREATE TABLE entry (
@@ -159,7 +159,6 @@ references entry(event_id, entry_no);
 -- SELECT * FROM competitor;
 -- SELECT * FROM entry;
 -- SELECT * FROM team;
-
 -- SELECT * FROM CARNIVAL;
 -- SELECT * FROM event;
 -- SELECT * FROM COMPETITOR;
