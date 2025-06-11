@@ -1,0 +1,2574 @@
+SQL> --========================== START RUN =====================================---
+SQL> -- Running rm-schema-insert.sql
+SQL> set echo off
+SQL> ------------- Task 1 Create Tables -----------------------------------------
+SQL> @T1-rm-schema.sql
+SQL> /*****PLEASE ENTER YOUR DETAILS BELOW*****/
+SQL> --T1-rm-schema.sql
+SQL> 
+SQL> --Student ID: Gan Ruiqi
+SQL> --Student Name: 33521204
+SQL> 
+SQL> /* Comments for your marker:
+SQL>*/
+SQL> 
+SQL> /* drop table statements - do not remove*/
+SQL> 
+SQL> DROP TABLE competitor CASCADE CONSTRAINTS PURGE;
+
+Table COMPETITOR dropped.
+
+SQL> 
+SQL> DROP TABLE entry CASCADE CONSTRAINTS PURGE;
+
+Table ENTRY dropped.
+
+SQL> 
+SQL> DROP TABLE team CASCADE CONSTRAINTS PURGE;
+
+Table TEAM dropped.
+
+SQL> 
+SQL> /* end of drop table statements*/
+SQL> 
+SQL> -- Task 1 Add Create table statements for the Missing TABLES below.
+SQL> -- Ensure all column comments, and constraints (other than FK's)are included.
+SQL> -- FK constraints are to be added at the end of this script
+SQL> 
+SQL> -- COMPETITOR
+SQL> CREATE TABLE competitor (
+  2      comp_no        NUMBER(5) NOT NULL,
+  3      comp_fname     VARCHAR(30),
+  4      comp_lname     VARCHAR(30),
+  5      comp_gender    CHAR(1) NOT NULL,
+  6      comp_dob       DATE NOT NULL,
+  7      comp_email     VARCHAR(50) NOT NULL,
+  8      comp_unistatus CHAR(1) NOT NULL,
+  9      comp_phone     CHAR(10) NOT NULL
+ 10  );
+
+Table COMPETITOR created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_no IS
+  2      'Unique identifier for a competitor';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_fname IS
+  2      'Competitor''s first name';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_lname IS
+  2      'Competitor''s last name';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_gender IS
+  2      'Competitor''s gender (''M'' for male, ''F'' for female, or ''U'' for ''Undisclosed'')'
+  3  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_dob IS
+  2      'Competitor''s date of birth';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_email IS
+  2      'Competitor''s email - unique for each competitor';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_unistatus IS
+  2      'Competitor is a university student or staff(''Y'' for Yes or ''N'' for No)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_phone IS
+  2      'Competitor''s phone number - unique for each competitor';
+
+Comment created.
+
+SQL> 
+SQL> /* Add COMPETITOR constraints here */
+SQL> ALTER TABLE competitor
+  2      ADD CONSTRAINT chk_compgender
+  3          CHECK ( comp_gender IN ( 'M',
+  4                                   'F',
+  5                                   'U' ) );
+
+Table COMPETITOR altered.
+
+SQL> ALTER TABLE competitor
+  2      ADD CONSTRAINT chk_compunistatus CHECK ( comp_unistatus IN ( 'Y',
+  3                                                                   'N' ) );
+
+Table COMPETITOR altered.
+
+SQL> ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
+
+Table COMPETITOR altered.
+
+SQL> ALTER TABLE competitor ADD CONSTRAINT competitor_uq UNIQUE ( comp_email,
+  2                                                               comp_phone );
+
+Table COMPETITOR altered.
+
+SQL> 
+SQL> --ENTRY
+SQL> CREATE TABLE entry (
+  2      event_id          NUMBER(6) NOT NULL,
+  3      entry_no          NUMBER(5) NOT NULL,
+  4      entry_starttime   DATE,
+  5      entry_finishtime  DATE,
+  6      entry_elapsedtime DATE,
+  7      comp_no           NUMBER(5) NOT NULL,
+  8      team_id           NUMBER(3),
+  9      char_id           NUMBER(3)
+ 10  );
+
+Table ENTRY created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.event_id IS
+  2      'Event identifier (unique)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.entry_no IS
+  2      'Entry number (unique only within an event)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.entry_starttime IS
+  2      'The entrant''s start time (time only), stored using the format of hh24:mi:ss';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.entry_finishtime IS
+  2      'The entrant''s finish time (time only), stored using the format of hh24:mi:ss';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.entry_elapsedtime IS
+  2      'The time the entrant took to complete the event, stored using format of hh24:mi:ss (e.g. 01:25:30 for 1 hour 25 minutes and 30 seconds)'
+  3  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.comp_no IS
+  2      'Unique identifier for a competitor';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.team_id IS
+  2      'Team identifier (unique)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entry.char_id IS
+  2      'Charity identifier (unique)';
+
+Comment created.
+
+SQL> 
+SQL> /* Add ENTRY constraints here */
+SQL> ALTER TABLE entry ADD CONSTRAINT entry_pk PRIMARY KEY ( event_id,
+  2                                                          entry_no );
+
+Table ENTRY altered.
+
+SQL> ALTER TABLE entry ADD CONSTRAINT chk_entry_no CHECK ( entry_no > 0 );
+
+Table ENTRY altered.
+
+SQL> 
+SQL> --TEAM
+SQL> CREATE TABLE team (
+  2      team_id   NUMBER(3) NOT NULL,
+  3      team_name VARCHAR(30) NOT NULL,
+  4      carn_date DATE NOT NULL,
+  5      event_id  NUMBER(6) NOT NULL,
+  6      entry_no  NUMBER(5) NOT NULL
+  7  );
+
+Table TEAM created.
+
+SQL> 
+SQL> COMMENT ON COLUMN team.team_id IS
+  2      'Team identifier (unique)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN team.team_name IS
+  2      'Team name';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN team.carn_date IS
+  2      'Carnival date for the team';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN team.event_id IS
+  2      'Event identifier (unique)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN team.entry_no IS
+  2      'Entry number (unique only within an event)';
+
+Comment created.
+
+SQL> 
+SQL> /* Add TEAM constraints here */
+SQL> ALTER TABLE team ADD CONSTRAINT team_pk PRIMARY KEY ( team_id );
+
+Table TEAM altered.
+
+SQL> ALTER TABLE team ADD CONSTRAINT team_nk UNIQUE ( team_name,
+  2                                                   carn_date );
+
+Table TEAM altered.
+
+SQL> 
+SQL> -- Add all missing FK Constraints below here
+SQL> ALTER TABLE entry
+  2      ADD CONSTRAINT competitor_entry_fk FOREIGN KEY ( comp_no )
+  3          REFERENCES competitor ( comp_no );
+
+Table ENTRY altered.
+
+SQL> 
+SQL> ALTER TABLE entry
+  2      ADD CONSTRAINT team_entry_fk FOREIGN KEY ( team_id )
+  3          REFERENCES team ( team_id );
+
+Table ENTRY altered.
+
+SQL> 
+SQL> ALTER TABLE entry
+  2      ADD CONSTRAINT charity_entry_fk FOREIGN KEY ( char_id )
+  3          REFERENCES charity ( char_id );
+
+Table ENTRY altered.
+
+SQL> 
+SQL> ALTER TABLE entry
+  2      ADD CONSTRAINT event_entry_fk FOREIGN KEY ( event_id )
+  3          REFERENCES event ( event_id );
+
+Table ENTRY altered.
+
+SQL> 
+SQL> ALTER TABLE team
+  2      ADD CONSTRAINT carnival_team_fk FOREIGN KEY ( carn_date )
+  3          REFERENCES carnival ( carn_date );
+
+Table TEAM altered.
+
+SQL> 
+SQL> ALTER TABLE team
+  2      ADD CONSTRAINT entry_team_fk
+  3          FOREIGN KEY ( event_id,
+  4                        entry_no )
+  5              REFERENCES entry ( event_id,
+  6                                 entry_no );
+
+Table TEAM altered.
+
+SQL> 
+SQL> ------------- COMPETITOR ------------------------------------------
+SQL> describe COMPETITOR
+Name           Null?    Type         
+-------------- -------- ------------ 
+COMP_NO        NOT NULL NUMBER(5)    
+COMP_FNAME              VARCHAR2(30) 
+COMP_LNAME              VARCHAR2(30) 
+COMP_GENDER    NOT NULL CHAR(1)      
+COMP_DOB       NOT NULL DATE         
+COMP_EMAIL     NOT NULL VARCHAR2(50) 
+COMP_UNISTATUS NOT NULL CHAR(1)      
+COMP_PHONE     NOT NULL CHAR(10)     
+SQL> ------------- ENTRY --------------------------------------------
+SQL> describe ENTRY
+Name              Null?    Type      
+----------------- -------- --------- 
+EVENT_ID          NOT NULL NUMBER(6) 
+ENTRY_NO          NOT NULL NUMBER(5) 
+ENTRY_STARTTIME            DATE      
+ENTRY_FINISHTIME           DATE      
+ENTRY_ELAPSEDTIME          DATE      
+COMP_NO           NOT NULL NUMBER(5) 
+TEAM_ID                    NUMBER(3) 
+CHAR_ID                    NUMBER(3) 
+SQL> ------------- TEAM --------------------------------------------
+SQL> describe TEAM
+Name      Null?    Type         
+--------- -------- ------------ 
+TEAM_ID   NOT NULL NUMBER(3)    
+TEAM_NAME NOT NULL VARCHAR2(30) 
+CARN_DATE NOT NULL DATE         
+EVENT_ID  NOT NULL NUMBER(6)    
+ENTRY_NO  NOT NULL NUMBER(5)    
+SQL> 
+SQL> ------------- Task 2 Load Student Data  -------------------------------------
+SQL> @T2-rm-insert.sql
+SQL> /*****PLEASE ENTER YOUR DETAILS BELOW*****/
+SQL> --T2-rm-insert.sql
+SQL> 
+SQL> --Student ID: 33521204
+SQL> --Student Name: Gan Ruiqi
+SQL> 
+SQL> /* Comments for your marker:
+SQL>Assumption:
+SQL>Marathons often exprience delays and do not start on timme due to various factors. For instance,
+SQL>a ceremony or speech that might take longer than planned, or large crowd of participants.
+SQL>
+SQL>AI Assistance Declaration:
+SQL>1. Tool Used: Chat gpt
+SQL>2. How I Used It: Generated the average time taken for each event.
+SQL>3. Modification: Made sure that the time given actually makes sense.
+SQL>*/
+SQL> 
+SQL> -- Task 2 Load the COMPETITOR, ENTRY and TEAM tables with your own
+SQL> -- test data following the data requirements expressed in the brief
+SQL> 
+SQL> -- =======================================
+SQL> -- COMPETITOR
+SQL> -- =======================================
+SQL> 
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 1,
+ 11             'Alice',
+ 12             'Tan',
+ 13             'F',
+ 14             TO_DATE('2000-03-15','YYYY-MM-DD'),
+ 15             'alice.tan@example.com',
+ 16             'Y',
+ 17             '0123456789' );
+
+1 row inserted.
+
+SQL> 
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 2,
+ 11             'Nicholas',
+ 12             'Ho',
+ 13             'M',
+ 14             TO_DATE('2003-05-11','YYYY-MM-DD'),
+ 15             'nicHo@gmail.com',
+ 16             'Y',
+ 17             '0123201778' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 3,
+ 11             'Qiaoxin',
+ 12             'Ang',
+ 13             'F',
+ 14             TO_DATE('2004-10-30','YYYY-MM-DD'),
+ 15             'qang@gmail.com',
+ 16             'Y',
+ 17             '0122201248' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 4,
+ 11             'Jade',
+ 12             'Siau',
+ 13             'F',
+ 14             TO_DATE('2004-03-17','YYYY-MM-DD'),
+ 15             'jsiau@gmail.com',
+ 16             'Y',
+ 17             '0164207995' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 5,
+ 11             'Chris',
+ 12             'Chai',
+ 13             'M',
+ 14             TO_DATE('2004-01-06','YYYY-MM-DD'),
+ 15             'cchai@gmail.com',
+ 16             'Y',
+ 17             '0163204182' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 6,
+ 11             'Yunru',
+ 12             'Liew',
+ 13             'F',
+ 14             TO_DATE('2004-07-10','YYYY-MM-DD'),
+ 15             'yunliew@gmail.com',
+ 16             'N',
+ 17             '0174201120' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 7,
+ 11             'Michael',
+ 12             'Lee',
+ 13             'M',
+ 14             TO_DATE('1990-12-03','YYYY-MM-DD'),
+ 15             'michaellee@gmail.com',
+ 16             'N',
+ 17             '0192207897' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 8,
+ 11             'Jacob',
+ 12             'Tan',
+ 13             'M',
+ 14             TO_DATE('1985-04-15','YYYY-MM-DD'),
+ 15             'jacobtan@gmail.com',
+ 16             'N',
+ 17             '0104201101' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 9,
+ 11             'Emily',
+ 12             'Anderson',
+ 13             'F',
+ 14             TO_DATE('1991-12-01','YYYY-MM-DD'),
+ 15             'emilyanderson@gmail.com',
+ 16             'N',
+ 17             '0131641954' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 10,
+ 11             'Sarah',
+ 12             'Evans',
+ 13             'F',
+ 14             TO_DATE('1995-08-31','YYYY-MM-DD'),
+ 15             'evansarah@gmail.com',
+ 16             'N',
+ 17             '0168204156' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 11,
+ 11             'Daniel',
+ 12             'Ng',
+ 13             'M',
+ 14             TO_DATE('2002-09-22','YYYY-MM-DD'),
+ 15             'danielng@gmail.com',
+ 16             'Y',
+ 17             '0128231123' );
+
+1 row inserted.
+
+SQL> 
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 12,
+ 11             'Mei',
+ 12             'Wong',
+ 13             'F',
+ 14             TO_DATE('2003-02-19','YYYY-MM-DD'),
+ 15             'meiwong@gmail.com',
+ 16             'Y',
+ 17             '0112311222' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 13,
+ 11             'Liam',
+ 12             'Chong',
+ 13             'M',
+ 14             TO_DATE('1999-06-10','YYYY-MM-DD'),
+ 15             'liamchong@gmail.com',
+ 16             'N',
+ 17             '0183004123' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 14,
+ 11             'Sophia',
+ 12             'Lim',
+ 13             'F',
+ 14             TO_DATE('2001-01-25','YYYY-MM-DD'),
+ 15             'sophialim@gmail.com',
+ 16             'Y',
+ 17             '0121236789' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( 15,
+ 11             'Jason',
+ 12             'Teh',
+ 13             'M',
+ 14             TO_DATE('1998-11-30','YYYY-MM-DD'),
+ 15             'jasonteh@gmail.com',
+ 16             'N',
+ 17             '0178890023' );
+
+1 row inserted.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> -- =======================================
+SQL> -- ENTRY
+SQL> -- =======================================
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 1,
+ 11             1,
+ 12             TO_DATE('08:01:33','HH24:MI:SS'),
+ 13             TO_DATE('08:40:21','HH24:MI:SS'),
+ 14             TO_DATE('00:38:48','HH24:MI:SS'),
+ 15             1,
+ 16             NULL,
+ 17             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 9,
+ 11             1,
+ 12             TO_DATE('08:02:11','HH24:MI:SS'),
+ 13             TO_DATE('10:33:34','HH24:MI:SS'),
+ 14             TO_DATE('02:31:23','HH24:MI:SS'),
+ 15             4,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 5,
+ 11             1,
+ 12             TO_DATE('08:01:49','HH24:MI:SS'),
+ 13             TO_DATE('10:22:14','HH24:MI:SS'),
+ 14             TO_DATE('02:20:25','HH24:MI:SS'),
+ 15             4,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 2,
+ 11             1,
+ 12             TO_DATE('08:31:16','HH24:MI:SS'),
+ 13             TO_DATE('09:12:11','HH24:MI:SS'),
+ 14             TO_DATE('00:40:55','HH24:MI:SS'),
+ 15             3,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 9,
+ 11             2,
+ 12             TO_DATE('08:02:21','HH24:MI:SS'),
+ 13             TO_DATE('11:21:11','HH24:MI:SS'),
+ 14             TO_DATE('03:18:50','HH24:MI:SS'),
+ 15             3,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 1,
+ 11             2,
+ 12             TO_DATE('08:30:50','HH24:MI:SS'),
+ 13             TO_DATE('09:21:34','HH24:MI:SS'),
+ 14             TO_DATE('00:50:44','HH24:MI:SS'),
+ 15             6,
+ 16             NULL,
+ 17             4 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 5,
+ 11             2,
+ 12             TO_DATE('08:02:25','HH24:MI:SS'),
+ 13             TO_DATE('10:42:21','HH24:MI:SS'),
+ 14             TO_DATE('02:39:56','HH24:MI:SS'),
+ 15             3,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 1,
+ 11             3,
+ 12             TO_DATE('09:31:51','HH24:MI:SS'),
+ 13             TO_DATE('09:58:51','HH24:MI:SS'),
+ 14             TO_DATE('00:27:00','HH24:MI:SS'),
+ 15             2,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 1,
+ 11             4,
+ 12             TO_DATE('09:31:53','HH24:MI:SS'),
+ 13             TO_DATE('09:58:51','HH24:MI:SS'),
+ 14             TO_DATE('00:26:58','HH24:MI:SS'),
+ 15             11,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 2,
+ 11             2,
+ 12             TO_DATE('08:32:17','HH24:MI:SS'),
+ 13             TO_DATE('09:47:42','HH24:MI:SS'),
+ 14             TO_DATE('01:15:25','HH24:MI:SS'),
+ 15             5,
+ 16             NULL,
+ 17             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 4,
+ 11             1,
+ 12             TO_DATE('08:32:31','HH24:MI:SS'),
+ 13             TO_DATE('09:59:28','HH24:MI:SS'),
+ 14             TO_DATE('01:26:57','HH24:MI:SS'),
+ 15             6,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 6,
+ 11             1,
+ 12             TO_DATE('08:31:02','HH24:MI:SS'),
+ 13             TO_DATE('08:57:15','HH24:MI:SS'),
+ 14             TO_DATE('00:26:13','HH24:MI:SS'),
+ 15             7,
+ 16             NULL,
+ 17             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 7,
+ 11             1,
+ 12             TO_DATE('08:31:00','HH24:MI:SS'),
+ 13             TO_DATE('08:59:48','HH24:MI:SS'),
+ 14             TO_DATE('00:28:48','HH24:MI:SS'),
+ 15             8,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 6,
+ 11             2,
+ 12             TO_DATE('08:31:07','HH24:MI:SS'),
+ 13             TO_DATE('09:03:12','HH24:MI:SS'),
+ 14             TO_DATE('00:32:05','HH24:MI:SS'),
+ 15             9,
+ 16             NULL,
+ 17             4 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 2,
+ 11             3,
+ 12             TO_DATE('08:30:50','HH24:MI:SS'),
+ 13             TO_DATE('09:37:18','HH24:MI:SS'),
+ 14             TO_DATE('01:06:28','HH24:MI:SS'),
+ 15             10,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 5,
+ 11             3,
+ 12             TO_DATE('08:02:12','HH24:MI:SS'),
+ 13             TO_DATE('11:18:14','HH24:MI:SS'),
+ 14             TO_DATE('03:16:02','HH24:MI:SS'),
+ 15             11,
+ 16             NULL,
+ 17             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 9,
+ 11             3,
+ 12             TO_DATE('08:01:13','HH24:MI:SS'),
+ 13             TO_DATE('10:57:36','HH24:MI:SS'),
+ 14             TO_DATE('02:56:23','HH24:MI:SS'),
+ 15             12,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 4,
+ 11             2,
+ 12             TO_DATE('08:31:14','HH24:MI:SS'),
+ 13             TO_DATE('09:27:59','HH24:MI:SS'),
+ 14             TO_DATE('00:56:45','HH24:MI:SS'),
+ 15             13,
+ 16             NULL,
+ 17             4 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 6,
+ 11             3,
+ 12             TO_DATE('08:30:41','HH24:MI:SS'),
+ 13             TO_DATE('09:02:17','HH24:MI:SS'),
+ 14             TO_DATE('00:31:36','HH24:MI:SS'),
+ 15             14,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 4,
+ 11             3,
+ 12             TO_DATE('08:31:06','HH24:MI:SS'),
+ 13             TO_DATE('09:02:17','HH24:MI:SS'),
+ 14             TO_DATE('00:31:11','HH24:MI:SS'),
+ 15             8,
+ 16             NULL,
+ 17             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 9,
+ 11             4,
+ 12             TO_DATE('08:01:24','HH24:MI:SS'),
+ 13             TO_DATE('10:54:48','HH24:MI:SS'),
+ 14             TO_DATE('02:53:24','HH24:MI:SS'),
+ 15             1,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 2,
+ 11             4,
+ 12             TO_DATE('08:31:02','HH24:MI:SS'),
+ 13             TO_DATE('09:28:27','HH24:MI:SS'),
+ 14             TO_DATE('00:57:25','HH24:MI:SS'),
+ 15             12,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 2,
+ 11             5,
+ 12             NULL,
+ 13             NULL,
+ 14             NULL,
+ 15             12,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 5,
+ 11             4,
+ 12             NULL,
+ 13             NULL,
+ 14             NULL,
+ 15             2,
+ 16             NULL,
+ 17             4 );
+
+1 row inserted.
+
+SQL> 
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 6,
+ 11             4,
+ 12             TO_DATE('08:31:51','HH24:MI:SS'),
+ 13             TO_DATE('08:51:16','HH24:MI:SS'),
+ 14             TO_DATE('00:19:25','HH24:MI:SS'),
+ 15             2,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 2,
+ 11             6,
+ 12             TO_DATE('08:31:37','HH24:MI:SS'),
+ 13             TO_DATE('09:07:54','HH24:MI:SS'),
+ 14             TO_DATE('00:36:17','HH24:MI:SS'),
+ 15             8,
+ 16             NULL,
+ 17             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 4,
+ 11             4,
+ 12             TO_DATE('08:32:01','HH24:MI:SS'),
+ 13             TO_DATE('09:41:02','HH24:MI:SS'),
+ 14             TO_DATE('01:09:01','HH24:MI:SS'),
+ 15             1,
+ 16             NULL,
+ 17             2 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 9,
+ 11             5,
+ 12             TO_DATE('08:01:15','HH24:MI:SS'),
+ 13             TO_DATE('11:11:13','HH24:MI:SS'),
+ 14             TO_DATE('03:09:58','HH24:MI:SS'),
+ 15             11,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 5,
+ 11             5,
+ 12             TO_DATE('08:01:13','HH24:MI:SS'),
+ 13             TO_DATE('11:04:11','HH24:MI:SS'),
+ 14             TO_DATE('03:02:58','HH24:MI:SS'),
+ 15             2,
+ 16             NULL,
+ 17             4 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( 9,
+ 11             6,
+ 12             TO_DATE('08:01:41','HH24:MI:SS'),
+ 13             TO_DATE('11:19:34','HH24:MI:SS'),
+ 14             TO_DATE('03:17:53','HH24:MI:SS'),
+ 15             14,
+ 16             NULL,
+ 17             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> -- =======================================
+SQL> -- TEAM
+SQL> -- =======================================
+SQL> INSERT INTO team (
+  2      team_id,
+  3      team_name,
+  4      carn_date,
+  5      event_id,
+  6      entry_no
+  7  ) VALUES ( 1,
+  8             'Miles of Smiles',
+  9             (
+ 10                 SELECT carn_date
+ 11                 FROM event
+ 12                 WHERE event_id = 1
+ 13             ),
+ 14             1,
+ 15             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> 
+SQL> INSERT INTO team (
+  2      team_id,
+  3      team_name,
+  4      carn_date,
+  5      event_id,
+  6      entry_no
+  7  ) VALUES ( 2,
+  8             'Chasing Dreams',
+  9             (
+ 10                 SELECT carn_date
+ 11                 FROM event
+ 12                 WHERE event_id = 2
+ 13             ),
+ 14             2,
+ 15             5 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO team (
+  2      team_id,
+  3      team_name,
+  4      carn_date,
+  5      event_id,
+  6      entry_no
+  7  ) VALUES ( 3,
+  8             'Road Runners',
+  9             (
+ 10                 SELECT carn_date
+ 11                 FROM event
+ 12                 WHERE event_id = 5
+ 13             ),
+ 14             5,
+ 15             1 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO team (
+  2      team_id,
+  3      team_name,
+  4      carn_date,
+  5      event_id,
+  6      entry_no
+  7  ) VALUES ( 4,
+  8             'Road Runners',
+  9             (
+ 10                 SELECT carn_date
+ 11                 FROM event
+ 12                 WHERE event_id = 9
+ 13             ),
+ 14             9,
+ 15             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO team (
+  2      team_id,
+  3      team_name,
+  4      carn_date,
+  5      event_id,
+  6      entry_no
+  7  ) VALUES ( 5,
+  8             'Road Runners',
+  9             (
+ 10                 SELECT carn_date
+ 11                 FROM event
+ 12                 WHERE event_id = 2
+ 13             ),
+ 14             2,
+ 15             3 );
+
+1 row inserted.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> /* Update Group Leader */
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 1
+  4  WHERE entry_no = 1
+  5        AND event_id = 1;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 2
+  4  WHERE entry_no = 2
+  5        AND event_id = 5;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 3
+  4  WHERE entry_no = 1
+  5        AND event_id = 4;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 4
+  4  WHERE entry_no = 4
+  5        AND event_id = 9;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 5
+  4  WHERE entry_no = 3
+  5        AND event_id = 2;
+
+1 row updated.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> /*
+SQL>Update Group Member
+SQL>*/
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 1
+  4  WHERE entry_no = 1
+  5        AND event_id = 2;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 1
+  4  WHERE entry_no = 2
+  5        AND event_id = 1;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 1
+  4  WHERE entry_no = 2
+  5        AND event_id = 2;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 2
+  4  WHERE entry_no = 1
+  5        AND event_id = 5;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 2
+  4  WHERE entry_no = 3
+  5        AND event_id = 4;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 2
+  4  WHERE entry_no = 4
+  5        AND event_id = 4;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 3
+  4  WHERE entry_no = 2
+  5        AND event_id = 4;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 4
+  4  WHERE entry_no = 1
+  5        AND event_id = 9;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 4
+  4  WHERE entry_no = 5
+  5        AND event_id = 9;
+
+1 row updated.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = 5
+  4  WHERE entry_no = 4
+  5        AND event_id = 1;
+
+1 row updated.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> ---------------------- Task 3 DML -----------------------------------------
+SQL> @T3-rm-dm.sql
+SQL> --****PLEASE ENTER YOUR DETAILS BELOW****
+SQL> --T3-rm-dm.sql
+SQL> 
+SQL> --Student ID: 33521204
+SQL> --Student Name: Gan Ruiqi
+SQL> 
+SQL> /* Comments for your marker:
+SQL>
+SQL>*/
+SQL> 
+SQL> --(a)
+SQL> DROP SEQUENCE comp_no_seq;
+
+Sequence COMP_NO_SEQ dropped.
+
+SQL> DROP SEQUENCE team_id_seq;
+
+Sequence TEAM_ID_SEQ dropped.
+
+SQL> 
+SQL> CREATE SEQUENCE comp_no_seq START WITH 100 INCREMENT BY 5;
+
+Sequence COMP_NO_SEQ created.
+
+SQL> CREATE SEQUENCE team_id_seq START WITH 100 INCREMENT BY 5;
+
+Sequence TEAM_ID_SEQ created.
+
+SQL> 
+SQL> 
+SQL> --(b)
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( comp_no_seq.NEXTVAL,
+ 11             'Keith',
+ 12             'Rose',
+ 13             'F',
+ 14             TO_DATE('2002-06-28','YYYY-MM-DD'),
+ 15             'keirose@gmail.com',
+ 16             'Y',
+ 17             '0422141112' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( (
+ 11      SELECT event_id
+ 12      FROM event ev
+ 13      JOIN eventtype et
+ 14      ON ev.eventtype_code = et.eventtype_code
+ 15      JOIN carnival ca
+ 16      ON ev.carn_date = ca.carn_date
+ 17      WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 18            AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 19  ),
+ 20             (
+ 21                 SELECT nvl(
+ 22                     max(entry_no),
+ 23                     0
+ 24                 ) + 1
+ 25                 FROM entry en
+ 26                 WHERE en.event_id = (
+ 27                     SELECT event_id
+ 28                     FROM event ev
+ 29                     JOIN eventtype et
+ 30                     ON ev.eventtype_code = et.eventtype_code
+ 31                     JOIN carnival ca
+ 32                     ON ev.carn_date = ca.carn_date
+ 33                     WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 34                           AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025'
+ 35                           )
+ 36                 )
+ 37             ),
+ 38             NULL,
+ 39             NULL,
+ 40             NULL,
+ 41             comp_no_seq.CURRVAL,
+ 42             NULL,
+ 43             (
+ 44                 SELECT char_id
+ 45                 FROM charity
+ 46                 WHERE upper(char_name) = upper('Salvation Army')
+ 47             ) );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO team (
+  2      team_id,
+  3      team_name,
+  4      carn_date,
+  5      event_id,
+  6      entry_no
+  7  ) VALUES ( (
+  8      SELECT MAX(team_id) + 1
+  9      FROM team
+ 10  ),
+ 11             'Super Runners',
+ 12             TO_DATE('2025-06-29','YYYY-MM-DD'),
+ 13             (
+ 14                 SELECT event_id
+ 15                 FROM event ev
+ 16                 JOIN eventtype et
+ 17                 ON ev.eventtype_code = et.eventtype_code
+ 18                 JOIN carnival ca
+ 19                 ON ev.carn_date = ca.carn_date
+ 20                 WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 21                       AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025'
+ 22                       )
+ 23             ),
+ 24             (
+ 25                 SELECT entry_no
+ 26                 FROM entry en
+ 27                 JOIN competitor co
+ 28                 ON co.comp_no = en.comp_no
+ 29                 JOIN event ev
+ 30                 ON ev.event_id = en.event_id
+ 31                 JOIN carnival ca
+ 32                 ON ca.carn_date = ev.carn_date
+ 33                 JOIN eventtype et
+ 34                 ON et.eventtype_code = ev.eventtype_code
+ 35                 WHERE co.comp_phone = 0422141112
+ 36                       AND upper(et.eventtype_desc) = upper('10 km run')
+ 37                       AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025'
+ 38                       )
+ 39             ) );
+
+1 row inserted.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = (
+  4          SELECT team_id
+  5          FROM team
+  6          WHERE upper(team_name) = upper('Super Runners')
+  7      )
+  8  WHERE entry_no = (
+  9          SELECT entry_no
+ 10          FROM entry en
+ 11          JOIN competitor co
+ 12          ON en.comp_no = co.comp_no
+ 13          WHERE co.comp_phone = 0422141112
+ 14      )
+ 15        AND event_id = (
+ 16      SELECT event_id
+ 17      FROM event ev
+ 18      JOIN eventtype et
+ 19      ON et.eventtype_code = ev.eventtype_code
+ 20      JOIN carnival ca
+ 21      ON ca.carn_date = ev.carn_date
+ 22      WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 23            AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 24  );
+
+1 row updated.
+
+SQL> 
+SQL> 
+SQL> INSERT INTO competitor (
+  2      comp_no,
+  3      comp_fname,
+  4      comp_lname,
+  5      comp_gender,
+  6      comp_dob,
+  7      comp_email,
+  8      comp_unistatus,
+  9      comp_phone
+ 10  ) VALUES ( comp_no_seq.NEXTVAL,
+ 11             'Jackson',
+ 12             'Bull',
+ 13             'M',
+ 14             TO_DATE('2001-01-16','YYYY-MM-DD'),
+ 15             'jacksonb@gmail.com',
+ 16             'Y',
+ 17             '0422412524' );
+
+1 row inserted.
+
+SQL> 
+SQL> INSERT INTO entry (
+  2      event_id,
+  3      entry_no,
+  4      entry_starttime,
+  5      entry_finishtime,
+  6      entry_elapsedtime,
+  7      comp_no,
+  8      team_id,
+  9      char_id
+ 10  ) VALUES ( (
+ 11      SELECT event_id
+ 12      FROM event ev
+ 13      JOIN eventtype et
+ 14      ON ev.eventtype_code = et.eventtype_code
+ 15      JOIN carnival ca
+ 16      ON ev.carn_date = ca.carn_date
+ 17      WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 18            AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 19  ),
+ 20             (
+ 21                 SELECT nvl(
+ 22                     max(entry_no),
+ 23                     0
+ 24                 ) + 1
+ 25                 FROM entry en
+ 26                 WHERE en.event_id = (
+ 27                     SELECT event_id
+ 28                     FROM event ev
+ 29                     JOIN eventtype et
+ 30                     ON ev.eventtype_code = et.eventtype_code
+ 31                     JOIN carnival ca
+ 32                     ON ev.carn_date = ca.carn_date
+ 33                     WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 34                           AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025'
+ 35                           )
+ 36                 )
+ 37             ),
+ 38             NULL,
+ 39             NULL,
+ 40             NULL,
+ 41             comp_no_seq.CURRVAL,
+ 42             NULL,
+ 43             (
+ 44                 SELECT char_id
+ 45                 FROM charity
+ 46                 WHERE upper(char_name) = upper('RSPCA')
+ 47             ) );
+
+1 row inserted.
+
+SQL> 
+SQL> UPDATE entry
+  2  SET
+  3      team_id = (
+  4          SELECT team_id
+  5          FROM team
+  6          WHERE upper(team_name) = upper('Super Runners')
+  7      )
+  8  WHERE entry_no = (
+  9          SELECT entry_no
+ 10          FROM entry en
+ 11          JOIN competitor co
+ 12          ON en.comp_no = co.comp_no
+ 13          WHERE co.comp_phone = 0422412524
+ 14      )
+ 15        AND event_id = (
+ 16      SELECT event_id
+ 17      FROM event ev
+ 18      JOIN eventtype et
+ 19      ON et.eventtype_code = ev.eventtype_code
+ 20      JOIN carnival ca
+ 21      ON ca.carn_date = ev.carn_date
+ 22      WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 23            AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 24  );
+
+1 row updated.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> --(c)
+SQL> UPDATE entry
+  2  SET event_id = (
+  3      SELECT event_id
+  4      FROM event ev
+  5      JOIN eventtype et
+  6      ON et.eventtype_code = ev.eventtype_code
+  7      JOIN carnival ca
+  8      ON ca.carn_date = ev.carn_date
+  9      WHERE upper(et.eventtype_desc) = upper('5 km run')
+ 10            AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 11  ),
+ 12      entry_no = (
+ 13          SELECT nvl(
+ 14              max(entry_no),
+ 15              0
+ 16          ) + 1
+ 17          FROM entry en
+ 18          WHERE en.event_id = (
+ 19              SELECT event_id
+ 20              FROM event ev
+ 21              JOIN eventtype et
+ 22              ON ev.eventtype_code = et.eventtype_code
+ 23              JOIN carnival c
+ 24              ON ev.carn_date = c.carn_date
+ 25              WHERE upper(et.eventtype_desc) = upper('5 km run')
+ 26                    AND upper(c.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 27          )
+ 28      ),
+ 29      char_id = (
+ 30          SELECT char_id
+ 31          FROM charity
+ 32          WHERE upper(char_name) = upper('Beyond Blue')
+ 33      )
+ 34  WHERE entry_no = (
+ 35          SELECT entry_no
+ 36          FROM entry en
+ 37          JOIN competitor co
+ 38          ON en.comp_no = co.comp_no
+ 39          WHERE co.comp_phone = 0422412524
+ 40      )
+ 41        AND event_id = (
+ 42      SELECT event_id
+ 43      FROM event ev
+ 44      JOIN eventtype et
+ 45      ON et.eventtype_code = ev.eventtype_code
+ 46      JOIN carnival ca
+ 47      ON ca.carn_date = ev.carn_date
+ 48      WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 49            AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 50  );
+
+1 row updated.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> --(d)
+SQL> UPDATE entry
+  2  SET
+  3      team_id = NULL
+  4  WHERE team_id = (
+  5      SELECT team_id
+  6      FROM team
+  7      WHERE upper(team_name) = upper('Super Runners')
+  8  );
+
+2 rows updated.
+
+SQL> 
+SQL> DELETE FROM team
+  2  WHERE team_id = (
+  3      SELECT team_id
+  4      FROM team
+  5      WHERE upper(team_name) = upper('Super Runners')
+  6  );
+
+1 row deleted.
+
+SQL> 
+SQL> DELETE FROM entry
+  2  WHERE event_id = (
+  3          SELECT event_id
+  4          FROM event ev
+  5          JOIN eventtype et
+  6          ON et.eventtype_code = ev.eventtype_code
+  7          JOIN carnival ca
+  8          ON ca.carn_date = ev.carn_date
+  9          WHERE upper(et.eventtype_desc) = upper('10 km run')
+ 10                AND upper(ca.carn_name) = upper('RM WINTER SERIES CAULFIELD 2025')
+ 11      )
+ 12        AND entry_no = (
+ 13      SELECT entry_no
+ 14      FROM entry en
+ 15      JOIN competitor co
+ 16      ON en.comp_no = co.comp_no
+ 17      WHERE co.comp_phone = 0422141112
+ 18  );
+
+1 row deleted.
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> ------------- Task 4 ALTER ------------------------------------------------
+SQL> @T4-rm-mods.sql
+SQL> --****PLEASE ENTER YOUR DETAILS BELOW****
+SQL> --T4-rm-mods.sql
+SQL> 
+SQL> --Student ID: 33521204
+SQL> --Student Name: Gan Ruiqi
+SQL> 
+SQL> /* Comments for your marker:
+SQL>
+SQL>
+SQL>
+SQL>
+SQL>*/
+SQL> 
+SQL> --(a)
+SQL> ALTER TABLE competitor ADD comp_completed_events NUMBER(3);
+
+Table COMPETITOR altered.
+
+SQL> 
+SQL> COMMENT ON COLUMN competitor.comp_completed_events IS
+  2      'Number of completed events for the competitor';
+
+Comment created.
+
+SQL> 
+SQL> UPDATE competitor
+  2  SET
+  3      comp_completed_events = (
+  4          SELECT COUNT(e.event_id)
+  5          FROM entry e
+  6          WHERE e.comp_no = competitor.comp_no
+  7                AND e.entry_finishtime IS NOT NULL
+  8      );
+
+17 rows updated.
+
+SQL> 
+SQL> DESC competitor
+Name                  Null?    Type         
+--------------------- -------- ------------ 
+COMP_NO               NOT NULL NUMBER(5)    
+COMP_FNAME                     VARCHAR2(30) 
+COMP_LNAME                     VARCHAR2(30) 
+COMP_GENDER           NOT NULL CHAR(1)      
+COMP_DOB              NOT NULL DATE         
+COMP_EMAIL            NOT NULL VARCHAR2(50) 
+COMP_UNISTATUS        NOT NULL CHAR(1)      
+COMP_PHONE            NOT NULL CHAR(10)     
+COMP_COMPLETED_EVENTS          NUMBER(3)    
+SQL> 
+SQL> SELECT comp_no,
+  2         comp_fname,
+  3         comp_lname,
+  4         comp_completed_events
+  5  FROM competitor;
+
+   COMP_NO COMP_FNAME                     COMP_LNAME                     COMP_COMPLETED_EVENTS
+---------- ------------------------------ ------------------------------ ---------------------
+         1 Alice                          Tan                                                3
+         2 Nicholas                       Ho                                                 3
+         3 Qiaoxin                        Ang                                                3
+         4 Jade                           Siau                                               2
+         5 Chris                          Chai                                               1
+         6 Yunru                          Liew                                               2
+         7 Michael                        Lee                                                1
+         8 Jacob                          Tan                                                3
+         9 Emily                          Anderson                                           1
+        10 Sarah                          Evans                                              1
+        11 Daniel                         Ng                                                 3
+        12 Mei                            Wong                                               2
+        13 Liam                           Chong                                              1
+        14 Sophia                         Lim                                                2
+        15 Jason                          Teh                                                0
+       100 Keith                          Rose                                               0
+       105 Jackson                        Bull                                               0
+
+17 rows selected. 
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> --(b)
+SQL> DROP TABLE entrycharity CASCADE CONSTRAINTS PURGE;
+
+Table ENTRYCHARITY dropped.
+
+SQL> 
+SQL> DROP SEQUENCE entrycharity_id_seq;
+
+Sequence ENTRYCHARITY_ID_SEQ dropped.
+
+SQL> CREATE SEQUENCE entrycharity_id_seq START WITH 1 INCREMENT BY 1;
+
+Sequence ENTRYCHARITY_ID_SEQ created.
+
+SQL> 
+SQL> CREATE TABLE entrycharity (
+  2      entrycharity_id         NUMBER(3) NOT NULL,
+  3      entry_no                NUMBER(5) NOT NULL,
+  4      event_id                NUMBER(5) NOT NULL,
+  5      char_id                 NUMBER(3) NOT NULL,
+  6      entrycharity_percentage NUMBER(3) NOT NULL
+  7  );
+
+Table ENTRYCHARITY created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entrycharity.entrycharity_id IS
+  2      'Entry charity identifier (unique)';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entrycharity.entry_no IS
+  2      'Entry number supporting the charity';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entrycharity.char_id IS
+  2      'Charity supported by the entrant';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN entrycharity.entrycharity_percentage IS
+  2      'Percentage of funds allocated to each charity chosen by the entrant';
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE entrycharity
+  2      ADD CONSTRAINT chk_entrycharity_percentage CHECK ( entrycharity_percentage BETWEEN
+  3      0 AND 100 );
+
+Table ENTRYCHARITY altered.
+
+SQL> ALTER TABLE entrycharity ADD CONSTRAINT entrycharity_pk PRIMARY KEY ( entrycharity_id
+  2  );
+
+Table ENTRYCHARITY altered.
+
+SQL> ALTER TABLE entrycharity
+  2      ADD CONSTRAINT entrycharity_nk UNIQUE ( event_id,
+  3                                              entry_no,
+  4                                              char_id );
+
+Table ENTRYCHARITY altered.
+
+SQL> 
+SQL> ALTER TABLE entrycharity
+  2      ADD CONSTRAINT entry_entrycharity_fk
+  3          FOREIGN KEY ( entry_no,
+  4                        event_id )
+  5              REFERENCES entry ( entry_no,
+  6                                 event_id );
+
+Table ENTRYCHARITY altered.
+
+SQL> 
+SQL> ALTER TABLE entrycharity
+  2      ADD CONSTRAINT charity_entrycharity_fk FOREIGN KEY ( char_id )
+  3          REFERENCES charity ( char_id );
+
+Table ENTRYCHARITY altered.
+
+SQL> 
+SQL> INSERT INTO entrycharity (
+  2      entrycharity_id,
+  3      entry_no,
+  4      event_id,
+  5      char_id,
+  6      entrycharity_percentage
+  7  )
+  8      SELECT entrycharity_id_seq.NEXTVAL,
+  9             entry_no,
+ 10             event_id,
+ 11             char_id,
+ 12             100
+ 13      FROM entry
+ 14      WHERE char_id IS NOT NULL;
+
+31 rows inserted.
+
+SQL> 
+SQL> ALTER TABLE entry DROP COLUMN char_id;
+
+Table ENTRY altered.
+
+SQL> 
+SQL> DESC entry
+Name              Null?    Type      
+----------------- -------- --------- 
+EVENT_ID          NOT NULL NUMBER(6) 
+ENTRY_NO          NOT NULL NUMBER(5) 
+ENTRY_STARTTIME            DATE      
+ENTRY_FINISHTIME           DATE      
+ENTRY_ELAPSEDTIME          DATE      
+COMP_NO           NOT NULL NUMBER(5) 
+TEAM_ID                    NUMBER(3) 
+SQL> DESC entrycharity
+Name                    Null?    Type      
+----------------------- -------- --------- 
+ENTRYCHARITY_ID         NOT NULL NUMBER(3) 
+ENTRY_NO                NOT NULL NUMBER(5) 
+EVENT_ID                NOT NULL NUMBER(5) 
+CHAR_ID                 NOT NULL NUMBER(3) 
+ENTRYCHARITY_PERCENTAGE NOT NULL NUMBER(3) 
+SQL> 
+SQL> SELECT *
+  2  FROM entry;
+
+  EVENT_ID   ENTRY_NO ENTRY_ST ENTRY_FI ENTRY_EL    COMP_NO    TEAM_ID
+---------- ---------- -------- -------- -------- ---------- ----------
+         1          1 01/06/25 01/06/25 01/06/25          1          1
+         9          1 01/06/25 01/06/25 01/06/25          4          4
+         5          1 01/06/25 01/06/25 01/06/25          4          2
+         2          1 01/06/25 01/06/25 01/06/25          3          1
+         9          2 01/06/25 01/06/25 01/06/25          3           
+         1          2 01/06/25 01/06/25 01/06/25          6          1
+         5          2 01/06/25 01/06/25 01/06/25          3          2
+         1          3 01/06/25 01/06/25 01/06/25          2           
+         1          4 01/06/25 01/06/25 01/06/25         11          5
+         2          2 01/06/25 01/06/25 01/06/25          5          1
+         4          1 01/06/25 01/06/25 01/06/25          6          3
+         6          1 01/06/25 01/06/25 01/06/25          7           
+         7          1 01/06/25 01/06/25 01/06/25          8           
+         6          2 01/06/25 01/06/25 01/06/25          9           
+         2          3 01/06/25 01/06/25 01/06/25         10          5
+         5          3 01/06/25 01/06/25 01/06/25         11           
+         9          3 01/06/25 01/06/25 01/06/25         12           
+         4          2 01/06/25 01/06/25 01/06/25         13          3
+         6          3 01/06/25 01/06/25 01/06/25         14           
+         4          3 01/06/25 01/06/25 01/06/25          8          2
+         9          4 01/06/25 01/06/25 01/06/25          1          4
+         2          4 01/06/25 01/06/25 01/06/25         12           
+         2          5                                    12           
+         5          4                                     2           
+         6          4 01/06/25 01/06/25 01/06/25          2           
+         2          6 01/06/25 01/06/25 01/06/25          8           
+         4          4 01/06/25 01/06/25 01/06/25          1          2
+         9          5 01/06/25 01/06/25 01/06/25         11          4
+         5          5 01/06/25 01/06/25 01/06/25          2           
+         9          6 01/06/25 01/06/25 01/06/25         14           
+        12          1                                   105           
+
+31 rows selected. 
+
+SQL> 
+SQL> SELECT *
+  2  FROM entrycharity;
+
+ENTRYCHARITY_ID   ENTRY_NO   EVENT_ID    CHAR_ID ENTRYCHARITY_PERCENTAGE
+--------------- ---------- ---------- ---------- -----------------------
+              1          1          1          3                     100
+              2          1          9          2                     100
+              3          1          5          1                     100
+              4          1          2          2                     100
+              5          2          9          2                     100
+              6          2          1          4                     100
+              7          2          5          2                     100
+              8          3          1          2                     100
+              9          4          1          1                     100
+             10          2          2          3                     100
+             11          1          4          1                     100
+             12          1          6          3                     100
+             13          1          7          1                     100
+             14          2          6          4                     100
+             15          3          2          1                     100
+             16          3          5          3                     100
+             17          3          9          2                     100
+             18          2          4          4                     100
+             19          3          6          1                     100
+             20          3          4          3                     100
+             21          4          9          2                     100
+             22          4          2          1                     100
+             23          5          2          2                     100
+             24          4          5          4                     100
+             25          4          6          2                     100
+             26          6          2          3                     100
+             27          4          4          2                     100
+             28          5          9          1                     100
+             29          5          5          4                     100
+             30          6          9          1                     100
+             31          1         12          2                     100
+
+31 rows selected. 
+
+SQL> 
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> 
+SQL> ------------- Task 5 SQL SELECT --------------------------------------------
+SQL> @T5-rm-select.sql
+SQL> /*****PLEASE ENTER YOUR DETAILS BELOW*****/
+SQL> --T5-rm-select.sql
+SQL> 
+SQL> --Student ID: 33521204
+SQL> --Student Name: Gan Ruiqi
+SQL> 
+SQL> 
+SQL> /* Comments for your marker:
+SQL>*/
+SQL> 
+SQL> 
+SQL> /* (a) */
+SQL> -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
+SQL> -- ENSURE that your query is formatted and has a semicolon
+SQL> -- (;) at the end of this answer
+SQL> SELECT t.team_name,
+  2         to_char(
+  3             t.carn_date,
+  4             'DD-Mon-YYYY'
+  5         ) AS carnival_date,
+  6         TRIM(co.comp_fname)
+  7         || ' '
+  8         || TRIM(co.comp_lname) AS teamleader,
+  9         (
+ 10             SELECT COUNT(*)
+ 11             FROM entry en2
+ 12             WHERE en2.team_id = t.team_id
+ 13         ) AS team_no_members
+ 14  FROM team t
+ 15  JOIN entry en
+ 16  ON t.entry_no = en.entry_no
+ 17     AND t.event_id = en.event_id
+ 18  JOIN competitor co
+ 19  ON co.comp_no = en.comp_no
+ 20  WHERE t.team_name = (
+ 21          SELECT team_name
+ 22          FROM team
+ 23          GROUP BY team_name
+ 24          HAVING COUNT(*) = (
+ 25              SELECT MAX(name_count)
+ 26              FROM (
+ 27                  SELECT COUNT(*) AS name_count
+ 28                  FROM team
+ 29                  GROUP BY team_name
+ 30              )
+ 31              WHERE t.carn_date < sysdate
+ 32          )
+ 33      )
+ 34        AND t.carn_date < sysdate
+ 35  GROUP BY t.team_name,
+ 36           t.carn_date,
+ 37           co.comp_fname,
+ 38           co.comp_lname,
+ 39           t.team_id
+ 40  ORDER BY t.team_name,
+ 41           t.carn_date;
+
+TEAM_NAME                      CARNIVAL_DATE        TEAMLEADER                                                    TEAM_NO_MEMBERS
+------------------------------ -------------------- ------------------------------------------------------------- ---------------
+Road Runners                   22-Sep-2024          Sarah Evans                                                                 2
+Road Runners                   05-Oct-2024          Jade Siau                                                                   2
+Road Runners                   02-Feb-2025          Mei Wong                                                                    3
+
+SQL> 
+SQL> 
+SQL> /* (b) */
+SQL> -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
+SQL> -- ENSURE that your query is formatted and has a semicolon
+SQL> -- (;) at the end of this answer
+SQL> SELECT et.eventtype_desc AS "Event",
+  2         ca.carn_name
+  3         || ' '
+  4         || to_char(
+  5             ca.carn_date,
+  6             'Dy DD-Mon-YYYY'
+  7         ) AS "Carnival",
+  8         to_char(
+  9             en.entry_elapsedtime,
+ 10             'hh24:mi:ss'
+ 11         ) AS "Current Record",
+ 12         to_char(
+ 13             co.comp_no,
+ 14             '00000'
+ 15         )
+ 16         || ' '
+ 17         || TRIM(co.comp_fname)
+ 18         || ' '
+ 19         || TRIM(co.comp_lname) AS "Competitor No and Name",
+ 20         floor(months_between(
+ 21             ca.carn_date,
+ 22             co.comp_dob
+ 23         ) / 12) AS "Age at Carnival"
+ 24  FROM entry en
+ 25  JOIN event ev
+ 26  ON en.event_id = ev.event_id
+ 27  JOIN eventtype et
+ 28  ON ev.eventtype_code = et.eventtype_code
+ 29  JOIN carnival ca
+ 30  ON ev.carn_date = ca.carn_date
+ 31  JOIN competitor co
+ 32  ON en.comp_no = co.comp_no
+ 33  WHERE en.entry_elapsedtime = (
+ 34      SELECT MIN(en2.entry_elapsedtime)
+ 35      FROM entry en2
+ 36      JOIN event ev2
+ 37      ON en2.event_id = ev2.event_id
+ 38      WHERE ev2.eventtype_code = ev.eventtype_code
+ 39  )
+ 40  ORDER BY et.eventtype_desc,
+ 41           co.comp_no;
+
+Event                                              Carnival                                                                             Current  Competitor No and Name                                               Age at Carnival
+-------------------------------------------------- ------------------------------------------------------------------------------------ -------- -------------------------------------------------------------------- ---------------
+10 Km Run                                          RM Spring Series Caulfield 2024 Sat 05-Oct-2024                                      00:31:11  00008 Jacob Tan                                                                  39
+21.1 Km Half Marathon                              RM Spring Series Caulfield 2024 Sat 05-Oct-2024                                      02:20:25  00004 Jade Siau                                                                  20
+3 Km Community Run/Walk                            RM Summer Series Caulfield 2025 Sun 02-Feb-2025                                      00:19:25  00002 Nicholas Ho                                                                21
+5 Km Run                                           RM Spring Series Clayton 2024 Sun 22-Sep-2024                                        00:26:58  00011 Daniel Ng                                                                  22
+
+SQL> 
+SQL> 
+SQL> 
+SQL> 
+SQL> 
+SQL> /* (c) */
+SQL> -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
+SQL> -- ENSURE that your query is formatted and has a semicolon
+SQL> -- (;) at the end of this answer
+SQL> 
+SQL> SELECT ca.carn_name AS "Carnival Name",
+  2         to_char(
+  3             ca.carn_date,
+  4             'DD Mon YYYY'
+  5         ) AS "Carnival Date",
+  6         et.eventtype_desc AS "Event Description",
+  7         CASE
+  8             WHEN COUNT(en.event_id) > 0 THEN
+  9                 lpad(
+ 10                     to_char(count(en.event_id)),
+ 11                     15,
+ 12                     ' '
+ 13                 )
+ 14             ELSE
+ 15                 'Not offered'
+ 16         END AS "Number of Entries",
+ 17         CASE
+ 18             WHEN COUNT(en.event_id) > 0
+ 19                  AND te.total_entries > 0 THEN
+ 20                 lpad(
+ 21                     to_char(round(
+ 22                         (count(en.event_id) * 100.0) / te.total_entries,
+ 23                         2
+ 24                     )),
+ 25                     20,
+ 26                     ' '
+ 27                 )
+ 28             ELSE
+ 29                 ' '
+ 30         END AS "% of Carnival Entries"
+ 31  FROM carnival ca
+ 32  CROSS JOIN eventtype et
+ 33  LEFT JOIN event ev
+ 34  ON ev.carn_date = ca.carn_date
+ 35     AND ev.eventtype_code = et.eventtype_code
+ 36  LEFT JOIN entry en
+ 37  ON ev.event_id = en.event_id
+ 38  LEFT JOIN (
+ 39      SELECT ca2.carn_name,
+ 40             ca2.carn_date,
+ 41             COUNT(en2.event_id) AS total_entries
+ 42      FROM carnival ca2
+ 43      LEFT JOIN event ev2
+ 44      ON ev2.carn_date = ca2.carn_date
+ 45      LEFT JOIN entry en2
+ 46      ON ev2.event_id = en2.event_id
+ 47      GROUP BY ca2.carn_name,
+ 48               ca2.carn_date
+ 49  ) te
+ 50  ON te.carn_name = ca.carn_name
+ 51     AND te.carn_date = ca.carn_date
+ 52  GROUP BY ca.carn_name,
+ 53           ca.carn_date,
+ 54           et.eventtype_desc,
+ 55           te.total_entries
+ 56  ORDER BY ca.carn_date,
+ 57           CASE
+ 58               WHEN COUNT(en.event_id) > 0 THEN
+ 59                   1
+ 60               ELSE
+ 61                   0
+ 62           END,
+ 63           et.eventtype_desc DESC;
+
+Carnival Name                                      Carnival Date        Event Description                                  Number of Entri % of Carnival Entrie
+-------------------------------------------------- -------------------- -------------------------------------------------- --------------- --------------------
+RM Spring Series Clayton 2024                      22 Sep 2024          42.2 Km Marathon                                   Not offered                         
+RM Spring Series Clayton 2024                      22 Sep 2024          3 Km Community Run/Walk                            Not offered                         
+RM Spring Series Clayton 2024                      22 Sep 2024          21.1 Km Half Marathon                              Not offered                         
+RM Spring Series Clayton 2024                      22 Sep 2024          5 Km Run                                                         4                   40
+RM Spring Series Clayton 2024                      22 Sep 2024          10 Km Run                                                        6                   60
+RM Spring Series Caulfield 2024                    05 Oct 2024          5 Km Run                                           Not offered                         
+RM Spring Series Caulfield 2024                    05 Oct 2024          42.2 Km Marathon                                   Not offered                         
+RM Spring Series Caulfield 2024                    05 Oct 2024          3 Km Community Run/Walk                            Not offered                         
+RM Spring Series Caulfield 2024                    05 Oct 2024          21.1 Km Half Marathon                                            5                55.56
+RM Spring Series Caulfield 2024                    05 Oct 2024          10 Km Run                                                        4                44.44
+RM Summer Series Caulfield 2025                    02 Feb 2025          42.2 Km Marathon                                   Not offered                         
+RM Summer Series Caulfield 2025                    02 Feb 2025          10 Km Run                                          Not offered                         
+RM Summer Series Caulfield 2025                    02 Feb 2025          5 Km Run                                                         1                 9.09
+RM Summer Series Caulfield 2025                    02 Feb 2025          3 Km Community Run/Walk                                          4                36.36
+RM Summer Series Caulfield 2025                    02 Feb 2025          21.1 Km Half Marathon                                            6                54.55
+RM Autumn Series Clayton 2025                      15 Mar 2025          5 Km Run                                           Not offered                         
+RM Autumn Series Clayton 2025                      15 Mar 2025          42.2 Km Marathon                                   Not offered                         
+RM Autumn Series Clayton 2025                      15 Mar 2025          3 Km Community Run/Walk                            Not offered                         
+RM Autumn Series Clayton 2025                      15 Mar 2025          21.1 Km Half Marathon                              Not offered                         
+RM Autumn Series Clayton 2025                      15 Mar 2025          10 Km Run                                          Not offered                         
+RM Winter Series Caulfield 2025                    29 Jun 2025          42.2 Km Marathon                                   Not offered                         
+RM Winter Series Caulfield 2025                    29 Jun 2025          3 Km Community Run/Walk                            Not offered                         
+RM Winter Series Caulfield 2025                    29 Jun 2025          21.1 Km Half Marathon                              Not offered                         
+RM Winter Series Caulfield 2025                    29 Jun 2025          10 Km Run                                          Not offered                         
+RM Winter Series Caulfield 2025                    29 Jun 2025          5 Km Run                                                         1                  100
+
+25 rows selected. 
+
+SQL> 
+SQL> ------------- Task 6 MongoDB (a) --------------------------------------------
+SQL> @T6-rm-json.sql
+SQL> /*****PLEASE ENTER YOUR DETAILS BELOW*****/
+SQL> --T6-rm-json.sql
+SQL> 
+SQL> --Student ID: 33521204
+SQL> --Student Name: Gan Ruiqi
+SQL> 
+SQL> 
+SQL> /* Comments for your marker:
+SQL>
+SQL>*/
+SQL> 
+SQL> 
+SQL> -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
+SQL> -- ENSURE that your query is formatted and has a semicolon
+SQL> -- (;) at the end of this answer
+SQL> 
+SQL> 
+SQL> SELECT JSON_OBJECT(
+  2      '_id' VALUE t.team_id,
+  3      'carn_name' VALUE ca.carn_name,
+  4      'carn_date' VALUE to_char(t.carn_date,'DD-Mon-YYYY'),
+  5      'team_name' VALUE t.team_name,
+  6      'team_leader' VALUE JSON_OBJECT(
+  7          'name' VALUE CASE
+  8              WHEN co.comp_fname IS NULL and co.comp_lname IS NULL THEN '-'
+  9              WHEN co.comp_fname IS NULL THEN trim(co.comp_lname)
+ 10              WHEN co.comp_lname IS NULL THEN trim(co.comp_fname)
+ 11              ELSE trim(co.comp_fname) ||' '|| trim(co.comp_lname)
+ 12          END,
+ 13          'phone' VALUE co.comp_phone,
+ 14          'email' VALUE co.comp_email
+ 15      ),
+ 16      'team_no_of_members' VALUE count(en2.comp_no),
+ 17      'team_members' VALUE JSON_ARRAYAGG(
+ 18          JSON_OBJECT(
+ 19              'competitor_name' VALUE CASE
+ 20                  WHEN co2.comp_fname IS NULL and co2.comp_lname IS NULL THEN '-'
+ 21                  WHEN co2.comp_fname IS NULL THEN trim(co2.comp_lname)
+ 22                  WHEN co2.comp_lname IS NULL THEN trim(co2.comp_fname)
+ 23                  ELSE trim(co2.comp_fname) ||' '|| trim(co2.comp_lname)
+ 24              END,
+ 25              'competitor_phone' VALUE co2.comp_phone,
+ 26              'event_type' VALUE et2.eventtype_desc,
+ 27              'entry_no' VALUE en2.entry_no,
+ 28              'starttime' VALUE nvl(TO_CHAR(en2.entry_starttime, 'HH24:MI:SS'),'-'),
+ 29              'finishtime' VALUE nvl(TO_CHAR(en2.entry_finishtime, 'HH24:MI:SS'),'-'),
+ 30              'elapsedtime' VALUE nvl(TO_CHAR(en2.entry_elapsedtime, 'HH24:MI:SS'),'-')
+ 31          )
+ 32      )FORMAT JSON)
+ 33  ||','
+ 34  FROM team t
+ 35  JOIN entry en ON t.event_id = en.event_id and en.entry_no = t.ENTRY_NO
+ 36  JOIN competitor co ON en.comp_no = co.comp_no
+ 37  JOIN carnival ca ON ca.carn_date = t.carn_date
+ 38  
+ 39  JOIN entry en2 on t.team_id = en2.team_id
+ 40  JOIN competitor co2 on co2.comp_no = en2.comp_no
+ 41  JOIN event ev2 on ev2.event_id = en2.event_id  
+ 42  JOIN eventtype et2 on et2.EVENTTYPE_CODE = ev2.EVENTTYPE_CODE
+ 43  GROUP BY 
+ 44      t.team_id,
+ 45      t.team_name,
+ 46      ca.carn_name,
+ 47      t.carn_date, 
+ 48      co.comp_fname, 
+ 49      co.comp_lname,
+ 50      co.comp_phone, 
+ 51      co.comp_email;
+
+JSON_OBJECT('_ID'VALUET.TEAM_ID,'CARN_NAME'VALUECA.CARN_NAME,'CARN_DATE'VALUETO_CHAR(T.CARN_DATE,'DD-MON-YYYY'),'TEAM_NAME'VALUET.TEAM_NAME,'TEAM_LEADER'VALUEJSON_OBJECT('NAME'VALUECASEWHENCO.COMP_FNAMEISNULLANDCO.COMP_LNAMEISNULLTHEN'-'WHENCO.COMP_FN                                                                                                                                                                                                                                                                                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+{"_id":1,"carn_name":"RM Spring Series Clayton 2024","carn_date":"22-Sep-2024","team_name":"Miles of Smiles","team_leader":{"name":"Alice Tan","phone":"0123456789","email":"alice.tan@example.com"},"team_no_of_members":4,"team_members":[{"competitor_name":"Alice Tan","competitor_phone":"0123456789","event_type":"5 Km Run","entry_no":1,"starttime":"08:01:33","finishtime":"08:40:21","elapsedtime":"00:38:48"},{"competitor_name":"Yunru Liew","competitor_phone":"0174201120","event_type":"5 Km Run","entry_no":2,"starttime":"08:30:50","finishtime":"09:21:34","elapsedtime":"00:50:44"},{"competitor_name
+":"Chris Chai","competitor_phone":"0163204182","event_type":"10 Km Run","entry_no":2,"starttime":"08:32:17","finishtime":"09:47:42","elapsedtime":"01:15:25"},{"competitor_name":"Qiaoxin Ang","competitor_phone":"0122201248","event_type":"10 Km Run","entry_no":1,"starttime":"08:31:16","finishtime":"09:12:11","elapsedtime":"00:40:55"}]},
+
+{"_id":2,"carn_name":"RM Spring Series Clayton 2024","carn_date":"22-Sep-2024","team_name":"Chasing Dreams","team_leader":{"name":"Mei Wong","phone":"0112311222","email":"meiwong@gmail.com"},"team_no_of_members":4,"team_members":[{"competitor_name":"Alice Tan","competitor_phone":"0123456789","event_type":"10 Km Run","entry_no":4,"starttime":"08:32:01","finishtime":"09:41:02","elapsedtime":"01:09:01"},{"competitor_name":"Jacob Tan","competitor_phone":"0104201101","event_type":"10 Km Run","entry_no":3,"starttime":"08:31:06","finishtime":"09:02:17","elapsedtime":"00:31:11"},{"competitor_name":"Ja
+de Siau","competitor_phone":"0164207995","event_type":"21.1 Km Half Marathon","entry_no":1,"starttime":"08:01:49","finishtime":"10:22:14","elapsedtime":"02:20:25"},{"competitor_name":"Qiaoxin Ang","competitor_phone":"0122201248","event_type":"21.1 Km Half Marathon","entry_no":2,"starttime":"08:02:25","finishtime":"10:42:21","elapsedtime":"02:39:56"}]},
+
+{"_id":3,"carn_name":"RM Spring Series Caulfield 2024","carn_date":"05-Oct-2024","team_name":"Road Runners","team_leader":{"name":"Jade Siau","phone":"0164207995","email":"jsiau@gmail.com"},"team_no_of_members":2,"team_members":[{"competitor_name":"Yunru Liew","competitor_phone":"0174201120","event_type":"10 Km Run","entry_no":1,"starttime":"08:32:31","finishtime":"09:59:28","elapsedtime":"01:26:57"},{"competitor_name":"Liam Chong","competitor_phone":"0183004123","event_type":"10 Km Run","entry_no":2,"starttime":"08:31:14","finishtime":"09:27:59","elapsedtime":"00:56:45"}]},
+{"_id":4,"carn_name":"RM Summer Series Caulfield 2025","carn_date":"02-Feb-2025","team_name":"Road Runners","team_leader":{"name":"Mei Wong","phone":"0112311222","email":"meiwong@gmail.com"},"team_no_of_members":3,"team_members":[{"competitor_name":"Alice Tan","competitor_phone":"0123456789","event_type":"21.1 Km Half Marathon","entry_no":4,"starttime":"08:01:24","finishtime":"10:54:48","elapsedtime":"02:53:24"},{"competitor_name":"Daniel Ng","competitor_phone":"0128231123","event_type":"21.1 Km Half Marathon","entry_no":5,"starttime":"08:01:15","finishtime":"11:11:13","elapsedtime":"03:09:58"
+},{"competitor_name":"Jade Siau","competitor_phone":"0164207995","event_type":"21.1 Km Half Marathon","entry_no":1,"starttime":"08:02:11","finishtime":"10:33:34","elapsedtime":"02:31:23"}]},
+
+{"_id":5,"carn_name":"RM Spring Series Clayton 2024","carn_date":"22-Sep-2024","team_name":"Road Runners","team_leader":{"name":"Sarah Evans","phone":"0168204156","email":"evansarah@gmail.com"},"team_no_of_members":2,"team_members":[{"competitor_name":"Sarah Evans","competitor_phone":"0168204156","event_type":"10 Km Run","entry_no":3,"starttime":"08:30:50","finishtime":"09:37:18","elapsedtime":"01:06:28"},{"competitor_name":"Daniel Ng","competitor_phone":"0128231123","event_type":"5 Km Run","entry_no":4,"starttime":"09:31:53","finishtime":"09:58:51","elapsedtime":"00:26:58"}]},
+
+SQL> 
+SQL> --============================== END RUN ======================================---
+SQL> set echo off
